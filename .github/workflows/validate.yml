@@ -58,6 +58,23 @@ jobs:
           chapterAnswerCounts.forEach((counts, i) => assert.ok(counts.every(n => n >= 3 && n <= 4), 'answer position imbalance in chapter '+(i+1)));
           console.log('Validated 150 original bilingual questions: 15/chapter, 5 Normal + 5 Medium + 5 Hard, unique prompts/options, balanced correct-answer positions, answer keys and explanations.');
           NODE
+      - name: Validate starter and recall answer positions
+        run: |
+          node <<'NODE'
+          const assert = require('node:assert/strict');
+          const html = require('node:fs').readFileSync('index.html', 'utf8');
+          const script = html.match(/<script>([\\s\\S]*?)<\\/script>/)?.[1] || '';
+          const starter = [...script.matchAll(/add\\((\\d+),'[^']*','[^']*',\\[[^\\]]+\\],(\\d+),/g)].map(m=>({chapter:+m[1],answer:+m[2]}));
+          const recall = [...script.matchAll(/addPaper\\('([^']+)',\\s*(\\d+),'[^']*','[^']*',\\[[^\\]]+\\],(\\d+),/g)].map(m=>({chapter:+m[2],answer:+m[3]}));
+          assert.equal(starter.length, 50, 'expected 50 starter questions');
+          assert.equal(recall.length, 40, 'expected 40 memory-based recall questions');
+          const all = starter.concat(recall);
+          const answerCounts = [0,0,0,0], byChapter = Array.from({length:10},()=>[0,0,0,0]);
+          all.forEach(q=>{answerCounts[q.answer]++;byChapter[q.chapter][q.answer]++;});
+          assert.ok(answerCounts.every(n=>n>=22&&n<=23), 'starter/recall answer positions should be balanced');
+          byChapter.forEach((counts,i)=>assert.ok(counts.every(n=>n>=1&&n<=4), 'answer positions unbalanced in chapter '+(i+1)));
+          console.log('Validated 50 starter + 40 recall prompts; correct answers balanced across positions and chapters.');
+          NODE
       - name: Validate daily contest data
         run: |
           node <<'NODE'
