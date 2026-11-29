@@ -31,13 +31,13 @@ jobs:
           global.window = global;
           require('./question-bank.js');
           const qs = window.BYTEBLOOM_EXTRA_QUESTIONS;
-          assert.equal(qs.length, 100, 'expected 100 new questions');
+          assert.equal(qs.length, 150, 'expected 150 original syllabus-based questions');
           const chapters = Array.from({length: 10}, (_, i) => qs.filter(q => q.chapter === i));
           chapters.forEach((items, i) => {
-            assert.equal(items.length, 10, 'chapter '+(i+1)+' should have 10 new questions');
-            assert.equal(items.filter(q => q.difficulty === 'Normal').length, 3);
-            assert.equal(items.filter(q => q.difficulty === 'Medium').length, 4);
-            assert.equal(items.filter(q => q.difficulty === 'Hard').length, 3);
+            assert.equal(items.length, 15, 'chapter '+(i+1)+' should have 15 new questions');
+            assert.equal(items.filter(q => q.difficulty === 'Normal').length, 5);
+            assert.equal(items.filter(q => q.difficulty === 'Medium').length, 5);
+            assert.equal(items.filter(q => q.difficulty === 'Hard').length, 5);
           });
           const seen = new Set();
           for (const q of qs) {
@@ -49,7 +49,7 @@ jobs:
             assert.ok(!seen.has(key), 'duplicate English question: '+q.en);
             seen.add(key);
           }
-          console.log('Validated 100 bilingual questions: 10/chapter, 3 Normal + 4 Medium + 3 Hard, four options, answer keys, explanations, unique English prompts.');
+          console.log('Validated 150 original bilingual questions: 15/chapter, 5 Normal + 5 Medium + 5 Hard, four options, answer keys, explanations, unique English prompts.');
           NODE
       - name: Validate daily contest data
         run: |
