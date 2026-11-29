@@ -63,9 +63,9 @@ jobs:
           node <<'NODE'
           const assert = require('node:assert/strict');
           const html = require('node:fs').readFileSync('index.html', 'utf8');
-          const script = html.match(/<script>([\\s\\S]*?)<\\/script>/)?.[1] || '';
-          const starter = [...script.matchAll(/add\\((\\d+),'[^']*','[^']*',\\[[^\\]]+\\],(\\d+),/g)].map(m=>({chapter:+m[1],answer:+m[2]}));
-          const recall = [...script.matchAll(/addPaper\\('([^']+)',\\s*(\\d+),'[^']*','[^']*',\\[[^\\]]+\\],(\\d+),/g)].map(m=>({chapter:+m[2],answer:+m[3]}));
+          const script = html.match(/<script>([\s\S]*?)<\/script>/)?.[1] || '';
+          const starter = [...script.matchAll(/add\((\d+),'[^']*','[^']*',\[[^\]]+\],(\d+),/g)].map(m=>({chapter:+m[1],answer:+m[2]}));
+          const recall = [...script.matchAll(/addPaper\('([^']+)',\s*(\d+),'[^']*','[^']*',\[[^\]]+\],(\d+),/g)].map(m=>({chapter:+m[2],answer:+m[3]}));
           assert.equal(starter.length, 50, 'expected 50 starter questions');
           assert.equal(recall.length, 40, 'expected 40 memory-based recall questions');
           const all = starter.concat(recall);
