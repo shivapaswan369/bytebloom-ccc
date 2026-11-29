@@ -16,24 +16,24 @@
 6. Never invent missing paper questions to make a set look complete.
 
 ## Starter-bank status
-## Daily expansion status — 28 Nov 2026
+## Daily expansion status — 29 Nov 2026
 
-The repository now has 190 questions total: 50 original starter questions, 40 paraphrased September 2026 memory-based recall concepts, and 100 newly authored bilingual syllabus-based practice questions in `question-bank.js`. No new question is claimed as an official PYQ. The bank remains incomplete and is being expanded daily.
+The repository question bank now contains **240 questions**: 50 starter syllabus-practice questions, 40 paraphrased September 2026 memory-based recall concepts, and 150 original bilingual syllabus-based questions in `question-bank.js`. No item is claimed to be an official PYQ.
 
 | Chapter | Total | Normal | Medium | Hard |
 |---|---:|---:|---:|---:|
-| Introduction to Computer | 19 | 8 | 8 | 3 |
-| Introduction to Operating System | 18 | 8 | 7 | 3 |
-| Word Processing | 18 | 8 | 7 | 3 |
-| Spreadsheet | 21 | 8 | 10 | 3 |
-| Presentation | 17 | 8 | 6 | 3 |
-| Internet & WWW | 23 | 8 | 12 | 3 |
-| Email, Social Networking & e-Governance | 18 | 8 | 7 | 3 |
-| Digital Financial Services | 18 | 8 | 7 | 3 |
-| Future Skills & Cyber Security | 20 | 8 | 9 | 3 |
-| Introduction to Artificial Intelligence | 18 | 8 | 7 | 3 |
+| Introduction to Computer | 24 | 10 | 9 | 5 |
+| Introduction to Operating System | 23 | 10 | 8 | 5 |
+| Word Processing | 23 | 10 | 8 | 5 |
+| Spreadsheet | 26 | 10 | 11 | 5 |
+| Presentation | 22 | 10 | 7 | 5 |
+| Internet & WWW | 28 | 10 | 13 | 5 |
+| Email, Social Networking & e-Governance | 23 | 10 | 8 | 5 |
+| Digital Financial Services | 23 | 10 | 8 | 5 |
+| Future Skills & Cyber Security | 25 | 10 | 10 | 5 |
+| Introduction to Artificial Intelligence | 23 | 10 | 8 | 5 |
 
-Each chapter now has direct Normal/Medium/Hard buttons and real counts. New items are original syllabus-based practice; recall items are third-party memory-based paraphrases and are tagged Medium. The 100-question/90-minute timed practice is enabled but currently MCQ-only; NIELIT's candidate instructions include MCQ and True/False, so it is not yet a fully faithful exam-format mock. The repeated-concepts page still contains the 50 starter concepts, with no verified frequency claims.
+Each chapter has direct Normal/Medium/Hard practice buttons and actual counts. The 150 added items are original syllabus-based practice. The 40 recall items remain third-party memory-based paraphrases and are tagged Medium. Chapter 6 (Internet & WWW) has the largest bank at 28; Chapter 5 (Presentation) has 22. **Every chapter remains below the 50-question baseline**, so expansion continues. The 100-question/90-minute mock remains MCQ-only; NIELIT candidate instructions include MCQ and True/False, so this is not a faithful full-format mock.
 
 ## September 2026 recall sources
 - 11 Sep recall page: https://cccwifistudy.com/ccc-previous-exam-question-11-sep-2026-with-pdf/
