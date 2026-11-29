@@ -6,7 +6,7 @@ A bilingual (Hindi + English) CCC practice prototype with a pastel, student-frie
 - Homepage with separate Previous Papers, Chapter Practice, Repeated Concepts, and Leaderboard areas.
 - All 10 CCC Revision 4 syllabus chapters available from the start.
 - 240 bilingual practice questions: 50 starter questions, 40 paraphrased September 2026 memory-based recall concepts, and 150 original syllabus-based questions in `question-bank.js`.
-- Chapter practice filters by Normal / Medium / Hard and displays real available counts; one-question-at-a-time flow with answer explanations. The 150 added syllabus questions have balanced correct-answer positions across options.
+- Chapter practice filters by Normal / Medium / Hard and displays real available counts; one-question-at-a-time flow with answer explanations. Correct-answer positions are balanced across the starter, recall, and 150-question syllabus bank.
 - A 100-question, 90-minute timed mock is enabled (MCQ-only; True/False items are not yet in the bank).
 - Profile name + avatar picker.
 - Local browser progress and local leaderboard demonstration.
