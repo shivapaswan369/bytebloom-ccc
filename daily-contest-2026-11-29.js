@@ -16,7 +16,9 @@ window.BYTEBLOOM_DAILY_CONTEST = {
   "sourceNotes": [
     "NIELIT CCC Revision 4 syllabus (effective 1 October 2023): https://www.nielit.gov.in/sites/default/files/headquarter/pdf/20231006_CCC_Revised_Syllabus.pdf",
     "LibreOffice Writer shortcut reference: https://help.libreoffice.org/latest/en-US/text/swriter/04/01020000.html",
-    "LibreOffice Impress shortcut reference: https://help.libreoffice.org/latest/en-US/text/simpress/04/01020000.html"
+    "LibreOffice Impress shortcut reference: https://help.libreoffice.org/latest/en-US/text/simpress/04/01020000.html",
+    "NPCI RuPay official circular (2026): https://www.npci.org.in/uploads/Ru_Pay_Consolidated_Circular_V1_0_b9a1bd52b3.pdf",
+    "NPCI UPI AutoPay/e-mandate circular: https://www.npci.org.in/uploads/UPI_OC_No_223_FY_2025_26_Enhancement_of_UPI_Autopay_88b38535cb.pdf"
   ],
   "chapters": [
     "Introduction to Computer",
