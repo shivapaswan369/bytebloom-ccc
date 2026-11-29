@@ -40,8 +40,13 @@ jobs:
             assert.equal(items.filter(q => q.difficulty === 'Hard').length, 5);
           });
           const seen = new Set();
+          const answerCounts = [0,0,0,0];
+          const chapterAnswerCounts = chapters.map(() => [0,0,0,0]);
           for (const q of qs) {
             assert.equal(q.opts.length, 4, q.en);
+            assert.equal(new Set(q.opts).size, 4, 'duplicate options: '+q.en);
+            answerCounts[q.correct]++;
+            chapterAnswerCounts[q.chapter][q.correct]++;
             assert.ok(Number.isInteger(q.correct) && q.correct >= 0 && q.correct < 4, q.en);
             assert.ok(q.hi && q.en && q.expHi && q.expEn, q.en);
             assert.equal(q.source, 'Original syllabus-based practice');
@@ -49,7 +54,9 @@ jobs:
             assert.ok(!seen.has(key), 'duplicate English question: '+q.en);
             seen.add(key);
           }
-          console.log('Validated 150 original bilingual questions: 15/chapter, 5 Normal + 5 Medium + 5 Hard, four options, answer keys, explanations, unique English prompts.');
+          assert.deepEqual(answerCounts, [37,38,38,37], 'answer positions must be balanced');
+          chapterAnswerCounts.forEach((counts, i) => assert.ok(counts.every(n => n >= 3 && n <= 4), 'answer position imbalance in chapter '+(i+1)));
+          console.log('Validated 150 original bilingual questions: 15/chapter, 5 Normal + 5 Medium + 5 Hard, unique prompts/options, balanced correct-answer positions, answer keys and explanations.');
           NODE
       - name: Validate daily contest data
         run: |
