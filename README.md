@@ -5,16 +5,16 @@ A bilingual (Hindi + English) CCC practice prototype with a pastel, student-frie
 ## Current prototype
 - Homepage with separate Previous Papers, Chapter Practice, Repeated Concepts, and Leaderboard areas.
 - All 10 CCC Revision 4 syllabus chapters available from the start.
-- 240 bilingual practice questions: 50 starter questions, 40 paraphrased September 2026 memory-based recall concepts, and 150 original syllabus-based questions in `question-bank.js`.
-- Chapter practice filters by Normal / Medium / Hard and displays real available counts; one-question-at-a-time flow with answer explanations. Correct-answer positions are balanced across the starter, recall, and 150-question syllabus bank.
+- 290 bilingual practice questions: 50 starter questions, 40 paraphrased September 2026 memory-based recall concepts, and 200 original syllabus-based questions in `question-bank.js`.
+- Chapter practice filters by Normal / Medium / Hard and displays real available counts; one-question-at-a-time flow with answer explanations. Correct-answer positions are balanced across the starter, recall, and 200-question syllabus bank.
 - A 100-question, 90-minute timed mock is enabled (MCQ-only; True/False items are not yet in the bank).
 - Profile name + avatar picker.
 - Local browser progress and local leaderboard demonstration.
 - Responsive design for phone and desktop.
 
 ## Important limitations (not yet production)
-- Question bank remains incomplete: 240 questions total, currently 22–28 per chapter; continue expanding toward 50 minimum and 100 target per chapter.
-- Difficulty coverage is still below the minimum: 10 Normal, 5 Hard, and 7–13 Medium per chapter (memory-based recall items are Medium).
+- Question bank remains incomplete: 290 questions total, currently 27–33 per chapter; every chapter is still below the 50-question minimum and 100-question target.
+- Difficulty coverage is still below the minimum: 11 Normal, 8 Hard, and 8–14 Medium per chapter (memory-based recall items are Medium).
 - Starter questions are syllabus-based, not official NIELIT paper text.
 - Previous-paper sets are partial research cards. Two third-party September 2026 recall collections (11 Sep and 15 Sep) have been paraphrased into 40 sample questions; these are not official papers or complete exam sets.
 - Repeated-question area currently means common/recurrent concepts; no verified cross-paper frequency counts are claimed.
@@ -65,4 +65,4 @@ This repository is the deployed project source for the project site: `https://sh
 - Local-storage reads now recover from malformed/corrupted JSON instead of crashing on load.
 - Quiz question shuffling uses Fisher–Yates rather than a biased random-sort method.
 - Profile usernames are sanitized before saving.
-- Still not implemented: real accounts/login, server-side student activity tracking, shared leaderboard, secure cloud progress, True/False mock items, and daily contest UI. Daily contest feature also remains to be implemented; scheduled content updates do not by themselves create a contest UI.
+- Still not implemented: real accounts/login, server-side student activity tracking, shared leaderboard, secure cloud progress, or True/False mock items. The daily-contest UI is implemented, but as checked on 30 November the loaded contest data is dated 29 November; today's scheduled contest update is still pending.
