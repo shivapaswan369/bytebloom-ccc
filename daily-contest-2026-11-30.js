@@ -1,7 +1,7 @@
 /* ByteBloom Daily Contest data — 30 November 2026
  * 25 fresh bilingual syllabus-practice MCQs. Not official exam questions or PYQs.
  */
-window.BYTEBLOOM_DAILY_CONTEST = {
+window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = {
   "id": "2026-11-30",
   "date": "30 November 2026",
   "title": "ByteBloom Daily CCC Challenge",
@@ -41,10 +41,10 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "कंप्यूटर में OCR (Optical Character Recognition) का मुख्य कार्य क्या है?",
       "en": "What is the main function of OCR (Optical Character Recognition)?",
       "opts": [
-        "Microphone / माइक्रोफोन",
-        "Webcam / वेबकैम",
-        "Monitor / मॉनिटर",
-        "Plotter / प्लॉटर"
+        "Convert printed text into editable text / छपे text को editable text में बदलना",
+        "Play audio / ऑडियो चलाना",
+        "Compress files / फ़ाइलें compress करना",
+        "Create a video / वीडियो बनाना"
       ],
       "correct": 0,
       "expHi": "OCR printed or scanned text को machine-readable/editable text में बदलने में मदद करता है।",
@@ -92,10 +92,10 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Windows में खुले हुए applications के बीच switch करने के लिए कौन-सा shortcut उपयोग होता है?",
       "en": "Which Windows shortcut switches between open applications?",
       "opts": [
-        "Image file / चित्र फ़ाइल",
-        "Audio file / ऑडियो फ़ाइल",
-        "Plain text / साधारण टेक्स्ट",
-        "Compressed archive / संपीड़ित संग्रह"
+        "Ctrl+Esc / कंट्रोल+एस्केप",
+        "Alt+F4 / ऑल्ट+एफ4",
+        "Win+D / विंडोज+D",
+        "Alt+Tab / ऑल्ट+टैब"
       ],
       "correct": 3,
       "expHi": "Alt+Tab खुले application windows के बीच switch करने देता है।",
@@ -177,10 +177,10 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Calc में scrolling करते समय selected rows या columns को visible रखने के लिए कौन-सी सुविधा उपयोग होती है?",
       "en": "Which Calc feature keeps selected rows or columns visible while you scroll?",
       "opts": [
-        "= / बराबर",
-        "@ / एट",
-        "# / हैश",
-        ": / कोलन"
+        "Freeze Panes / पंक्तियाँ या कॉलम freeze करना",
+        "Sort / क्रमबद्ध करना",
+        "AutoFilter / स्वतः फ़िल्टर",
+        "Merge Cells / सेल मिलाना"
       ],
       "correct": 0,
       "expHi": "Freeze panes scrolling के दौरान चुनी हुई rows या columns को दिखाई देती रखता है।",
