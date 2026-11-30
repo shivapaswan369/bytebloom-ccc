@@ -38,8 +38,8 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 0,
       "difficulty": "Easy",
-      "hi": "कंप्यूटर में आवाज़ को डिजिटल इनपुट के रूप में दर्ज करने के लिए कौन-सा उपकरण उपयोग होता है?",
-      "en": "Which device captures sound as digital input to a computer?",
+      "hi": "कंप्यूटर में OCR (Optical Character Recognition) का मुख्य कार्य क्या है?",
+      "en": "What is the main function of OCR (Optical Character Recognition)?",
       "opts": [
         "Microphone / माइक्रोफोन",
         "Webcam / वेबकैम",
@@ -47,8 +47,8 @@ window.BYTEBLOOM_DAILY_CONTEST = {
         "Plotter / प्लॉटर"
       ],
       "correct": 0,
-      "expHi": "Microphone आवाज़ को input signal के रूप में कंप्यूटर तक पहुँचाता है।",
-      "expEn": "A microphone captures sound and sends it to the computer as input.",
+      "expHi": "OCR printed or scanned text को machine-readable/editable text में बदलने में मदद करता है।",
+      "expEn": "OCR helps convert printed or scanned text into machine-readable, editable text.",
       "id": "BB-20261130-01",
       "sourceLabel": "Official syllabus practice · original question (not an official exam question or PYQ)"
     },
@@ -89,8 +89,8 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 1,
       "difficulty": "Easy",
-      "hi": "File extension .zip सामान्यतः किस प्रकार की file दर्शाता है?",
-      "en": "What type of file does the .zip extension usually indicate?",
+      "hi": "Windows में खुले हुए applications के बीच switch करने के लिए कौन-सा shortcut उपयोग होता है?",
+      "en": "Which Windows shortcut switches between open applications?",
       "opts": [
         "Image file / चित्र फ़ाइल",
         "Audio file / ऑडियो फ़ाइल",
@@ -98,8 +98,8 @@ window.BYTEBLOOM_DAILY_CONTEST = {
         "Compressed archive / संपीड़ित संग्रह"
       ],
       "correct": 3,
-      "expHi": ".zip archive में files को compress करके एक package में रखा जा सकता है।",
-      "expEn": "A .zip archive can package files together, often using compression.",
+      "expHi": "Alt+Tab खुले application windows के बीच switch करने देता है।",
+      "expEn": "Alt+Tab lets you move between currently open application windows.",
       "id": "BB-20261130-04",
       "sourceLabel": "Official syllabus practice · original question (not an official exam question or PYQ)"
     },
@@ -174,8 +174,8 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 3,
       "difficulty": "Easy",
-      "hi": "Calc में formula सामान्यतः किस चिन्ह से शुरू होता है?",
-      "en": "Which symbol normally begins a formula in Calc?",
+      "hi": "Calc में scrolling करते समय selected rows या columns को visible रखने के लिए कौन-सी सुविधा उपयोग होती है?",
+      "en": "Which Calc feature keeps selected rows or columns visible while you scroll?",
       "opts": [
         "= / बराबर",
         "@ / एट",
@@ -183,8 +183,8 @@ window.BYTEBLOOM_DAILY_CONTEST = {
         ": / कोलन"
       ],
       "correct": 0,
-      "expHi": "Calc में formula की शुरुआत सामान्यतः बराबर (=) चिन्ह से होती है।",
-      "expEn": "A Calc formula normally begins with the equals sign (=).",
+      "expHi": "Freeze panes scrolling के दौरान चुनी हुई rows या columns को दिखाई देती रखता है।",
+      "expEn": "Freeze panes keeps selected rows or columns visible while scrolling through the sheet.",
       "id": "BB-20261130-09",
       "sourceLabel": "Official syllabus practice · original question (not an official exam question or PYQ)"
     },
