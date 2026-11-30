@@ -1,7 +1,7 @@
 /* ByteBloom Daily Contest data — 30 November 2026
  * 25 fresh bilingual syllabus-practice MCQs. Not official exam questions or PYQs.
  */
-window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = {
+window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = {
   "id": "2026-11-30",
   "date": "30 November 2026",
   "title": "ByteBloom Daily CCC Challenge",
@@ -39,17 +39,17 @@ window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLO
     {
       "chapter": 0,
       "difficulty": "Easy",
-      "hi": "कंप्यूटर में OCR (Optical Character Recognition) का मुख्य कार्य क्या है?",
-      "en": "What is the main function of OCR (Optical Character Recognition)?",
+      "hi": "कंप्यूटर में आवाज़ को डिजिटल इनपुट के रूप में दर्ज करने के लिए कौन-सा उपकरण उपयोग होता है?",
+      "en": "Which device captures sound as digital input to a computer?",
       "opts": [
-        "Convert printed text into editable text / छपे text को editable text में बदलना",
-        "Play audio / ऑडियो चलाना",
-        "Compress files / फ़ाइलें compress करना",
-        "Create a video / वीडियो बनाना"
+        "Microphone / माइक्रोफोन",
+        "Webcam / वेबकैम",
+        "Monitor / मॉनिटर",
+        "Plotter / प्लॉटर"
       ],
       "correct": 0,
-      "expHi": "OCR printed or scanned text को machine-readable/editable text में बदलने में मदद करता है।",
-      "expEn": "OCR helps convert printed or scanned text into machine-readable, editable text.",
+      "expHi": "Microphone आवाज़ को input signal के रूप में कंप्यूटर तक पहुँचाता है।",
+      "expEn": "A microphone captures sound and sends it to the computer as input.",
       "id": "BB-20261130-01",
       "sourceLabel": "Official syllabus practice · original question (not an official exam question or PYQ)"
     },
