@@ -1,7 +1,7 @@
 /* ByteBloom Daily Contest data — 30 November 2026
  * 25 fresh bilingual syllabus-practice MCQs. Not official exam questions or PYQs.
  */
-window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = {
+window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = {
   "id": "2026-11-30",
   "date": "30 November 2026",
   "title": "ByteBloom Daily CCC Challenge",
@@ -20,7 +20,8 @@ window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = {
     "LibreOffice Impress automatic slideshow repeat: https://books.libreoffice.org/en/IG262/IG26209-SlideShowsPhotoAlbums.html",
     "UMANG official service platform: https://www.umang.gov.in/landing/aboutus",
     "NPCI IMPS official information: https://www.npci.org.in/product/IMPS",
-    "Cisco routing/MAC address concepts: https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/16-8/configuration_guide/rtng/b_168_rtng_9400_cg/b_168_rtng_9400_cg_chapter_01.html"
+    "Cisco routing/MAC address concepts: https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/16-8/configuration_guide/rtng/b_168_rtng_9400_cg/b_168_rtng_9400_cg_chapter_01.html",
+    "MyGov official Poll/Survey platform: https://www.mygov.in/"
   ],
   "chapters": [
     "Introduction to Computer",
@@ -72,17 +73,17 @@ window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 0,
       "difficulty": "Exam-level",
-      "hi": "Binary संख्या 1101 का decimal मान क्या है?",
-      "en": "What is the decimal value of binary 1101?",
+      "hi": "कंप्यूटर में OCR (Optical Character Recognition) का मुख्य कार्य क्या है?",
+      "en": "What is the main function of OCR (Optical Character Recognition)?",
       "opts": [
-        "12 / बारह",
-        "14 / चौदह",
-        "13 / तेरह",
-        "15 / पंद्रह"
+        "Translate text to another language / दूसरी भाषा में अनुवाद करना",
+        "Create audio from text / text से audio बनाना",
+        "Convert printed or scanned text into editable text / छपे या scanned text को editable text बनाना",
+        "Resize a picture / चित्र का आकार बदलना"
       ],
       "correct": 2,
-      "expHi": "1101₂ = 8 + 4 + 0 + 1 = 13₁₀।",
-      "expEn": "1101₂ equals 8 + 4 + 0 + 1, which is 13 in decimal.",
+      "expHi": "OCR printed या scanned text को machine-readable और editable text में बदलने में मदद करता है।",
+      "expEn": "OCR helps convert printed or scanned text into machine-readable, editable text.",
       "id": "BB-20261130-03",
       "sourceLabel": "Official syllabus practice · original question (not an official exam question or PYQ)"
     },
@@ -174,17 +175,17 @@ window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 3,
       "difficulty": "Easy",
-      "hi": "Calc में scrolling करते समय selected rows या columns को visible रखने के लिए कौन-सी सुविधा उपयोग होती है?",
-      "en": "Which Calc feature keeps selected rows or columns visible while you scroll?",
+      "hi": "Calc में Sheet Tab का सामान्य उपयोग क्या है?",
+      "en": "What is a common use of a sheet tab in Calc?",
       "opts": [
-        "Freeze Panes / पंक्तियाँ या कॉलम freeze करना",
-        "Sort / क्रमबद्ध करना",
-        "AutoFilter / स्वतः फ़िल्टर",
-        "Merge Cells / सेल मिलाना"
+        "Switch between worksheets / worksheets के बीच जाना",
+        "Adjust printer ink / printer ink बदलना",
+        "Change CPU speed / CPU speed बदलना",
+        "Automatically encrypt the workbook / workbook को स्वतः encrypt करना"
       ],
       "correct": 0,
-      "expHi": "Freeze panes scrolling के दौरान चुनी हुई rows या columns को दिखाई देती रखता है।",
-      "expEn": "Freeze panes keeps selected rows or columns visible while scrolling through the sheet.",
+      "expHi": "Sheet tabs से workbook की अलग-अलग worksheets पर जाना और उन्हें चुनना आसान होता है।",
+      "expEn": "Sheet tabs let you select and switch between worksheets in a workbook.",
       "id": "BB-20261130-09",
       "sourceLabel": "Official syllabus practice · original question (not an official exam question or PYQ)"
     },
@@ -327,17 +328,17 @@ window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 6,
       "difficulty": "Exam-level",
-      "hi": "UMANG app का मुख्य उद्देश्य क्या है?",
-      "en": "What is the main purpose of the UMANG app?",
+      "hi": "MyGov के Poll/Survey section का सामान्य उपयोग क्या है?",
+      "en": "What is the common use of the Poll/Survey section on MyGov?",
       "opts": [
-        "Only online shopping / केवल ऑनलाइन खरीदारी",
-        "एक platform से अनेक सरकारी सेवाएँ उपलब्ध कराना / Access multiple government services through one platform",
-        "Only private banking / केवल निजी बैंकिंग",
-        "Computer games download / कंप्यूटर गेम डाउनलोड"
+        "File a police complaint / पुलिस शिकायत दर्ज करना",
+        "Share opinions by responding to polls or surveys / polls या surveys में जवाब देकर राय देना",
+        "Download a bank statement / बैंक statement डाउनलोड करना",
+        "Change a computer password / कंप्यूटर password बदलना"
       ],
       "correct": 1,
-      "expHi": "UMANG नागरिकों को एक platform पर कई central, state और अन्य सरकारी सेवाओं तक पहुँच देता है।",
-      "expEn": "UMANG provides access to many central, state, and other government services through one platform.",
+      "expHi": "MyGov Poll/Survey नागरिकों को विभिन्न विषयों पर अपनी राय देने का अवसर देता है।",
+      "expEn": "MyGov Poll/Survey lets citizens share their opinions on different topics.",
       "id": "BB-20261130-18",
       "sourceLabel": "Official syllabus practice · original question (not an official exam question or PYQ)"
     },
@@ -395,17 +396,17 @@ window.BYTEBLOOM_DAILY_CONTEST = window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 8,
       "difficulty": "Moderate",
-      "hi": "यदि आप shared computer छोड़ रहे हैं, तो account सुरक्षा के लिए सबसे अच्छा कदम क्या है?",
-      "en": "What is the best account-security step when leaving a shared computer?",
+      "hi": "Digital footprint का क्या अर्थ है?",
+      "en": "What does a digital footprint mean?",
       "opts": [
-        "Leave account open / account खुला छोड़ना",
-        "Lock the screen or sign out / स्क्रीन lock करें या sign out करें",
-        "Disable antivirus / antivirus बंद करना",
-        "Save password in a public note / सार्वजनिक note में password रखना"
+        "Physical computer parts / कंप्यूटर के भौतिक भाग",
+        "Traces of activity left online / ऑनलाइन गतिविधियों से छोड़े गए निशान",
+        "A software license / सॉफ्टवेयर लाइसेंस",
+        "A backup file / बैकअप फ़ाइल"
       ],
       "correct": 1,
-      "expHi": "Screen lock या sign out करने से कोई दूसरा व्यक्ति आपके खुले account का उपयोग नहीं कर पाता।",
-      "expEn": "Locking the screen or signing out prevents others from using your open account.",
+      "expHi": "Posts, searches, comments और online interactions डिजिटल footprint बना सकते हैं; इन्हें privacy के साथ सोचकर साझा करें।",
+      "expEn": "Posts, searches, comments, and online interactions can form a digital footprint; share thoughtfully with privacy in mind.",
       "id": "BB-20261130-22",
       "sourceLabel": "Official syllabus practice · original question (not an official exam question or PYQ)"
     },
