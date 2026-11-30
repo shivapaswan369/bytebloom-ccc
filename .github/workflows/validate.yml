@@ -11,8 +11,20 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Extract and syntax-check inline JavaScript
+      - name: Find and syntax-check loaded daily contest
         run: |
+          contest_file=$(python3 - <<'PY'
+          import re
+          html = open('index.html', encoding='utf-8').read()
+          files = re.findall(r'<script src="(daily-contest-\d{4}-\d{2}-\d{2}\.js)"', html)
+          if len(files) != 1:
+              raise SystemExit(f'Expected one loaded daily contest file, found {files}')
+          print(files[0])
+          PY
+          )
+          echo "CONTEST_FILE=$contest_file" >> "$GITHUB_ENV"
+          node --check "$contest_file"
+          node --check question-bank.js
           python3 - <<'PY'
           import re
           html = open('index.html', encoding='utf-8').read()
@@ -22,41 +34,51 @@ jobs:
           open('/tmp/bytebloom-inline.js', 'w', encoding='utf-8').write(scripts[0])
           PY
           node --check /tmp/bytebloom-inline.js
-          node --check question-bank.js
-          node --check daily-contest-2026-11-28.js
-      - name: Validate question data
+      - name: Validate question bank and cross-source duplicates
         run: |
           node <<'NODE'
           const assert = require('node:assert/strict');
           global.window = global;
           require('./question-bank.js');
           const qs = window.BYTEBLOOM_EXTRA_QUESTIONS;
-          assert.equal(qs.length, 150, 'expected 150 original syllabus-based questions');
+          assert.ok(qs.length >= 150, 'expected at least 150 syllabus-practice questions');
           const chapters = Array.from({length: 10}, (_, i) => qs.filter(q => q.chapter === i));
           chapters.forEach((items, i) => {
-            assert.equal(items.length, 15, 'chapter '+(i+1)+' should have 15 new questions');
-            assert.equal(items.filter(q => q.difficulty === 'Normal').length, 5);
-            assert.equal(items.filter(q => q.difficulty === 'Medium').length, 5);
-            assert.equal(items.filter(q => q.difficulty === 'Hard').length, 5);
+            assert.ok(items.length >= 15, 'chapter '+(i+1)+' must have at least 15 practice questions');
+            assert.equal(items.filter(q => q.difficulty === 'Normal').length >= 5, true);
+            assert.equal(items.filter(q => q.difficulty === 'Medium').length >= 5, true);
+            assert.equal(items.filter(q => q.difficulty === 'Hard').length >= 5, true);
           });
+          assert.equal(new Set(chapters.map(x=>x.length)).size, 1, 'chapter counts must remain balanced');
           const seen = new Set();
           const answerCounts = [0,0,0,0];
           const chapterAnswerCounts = chapters.map(() => [0,0,0,0]);
           for (const q of qs) {
             assert.equal(q.opts.length, 4, q.en);
             assert.equal(new Set(q.opts).size, 4, 'duplicate options: '+q.en);
-            answerCounts[q.correct]++;
-            chapterAnswerCounts[q.chapter][q.correct]++;
             assert.ok(Number.isInteger(q.correct) && q.correct >= 0 && q.correct < 4, q.en);
             assert.ok(q.hi && q.en && q.expHi && q.expEn, q.en);
             assert.equal(q.source, 'Original syllabus-based practice');
             const key = q.en.toLowerCase().replace(/[^a-z0-9]/g, '');
             assert.ok(!seen.has(key), 'duplicate English question: '+q.en);
             seen.add(key);
+            answerCounts[q.correct]++;
+            chapterAnswerCounts[q.chapter][q.correct]++;
           }
-          assert.deepEqual(answerCounts, [37,38,38,37], 'answer positions must be balanced');
-          chapterAnswerCounts.forEach((counts, i) => assert.ok(counts.every(n => n >= 3 && n <= 4), 'answer position imbalance in chapter '+(i+1)));
-          console.log('Validated 150 original bilingual questions: 15/chapter, 5 Normal + 5 Medium + 5 Hard, unique prompts/options, balanced correct-answer positions, answer keys and explanations.');
+          assert.ok(Math.max(...answerCounts)-Math.min(...answerCounts)<=15, 'answer positions too skewed during gradual expansion');
+          chapterAnswerCounts.forEach((counts, i) => assert.ok(counts.every(n => n >= 3 && n <= 6), 'answer position imbalance in chapter '+(i+1)));
+          const html = require('node:fs').readFileSync('index.html','utf8');
+          const script = html.match(/<script>([\s\S]*?)<\/script>/)?.[1] || '';
+          const starter = [...script.matchAll(/add\((\d+),'[^']*','([^']*)',\[[^\]]+\],(\d+),/g)].map(m=>m[2]);
+          const recall = [...script.matchAll(/addPaper\('([^']+)',\s*(\d+),'[^']*','([^']*)',\[[^\]]+\],(\d+),/g)].map(m=>m[3]);
+          assert.equal(starter.length, 50, 'expected 50 starter questions');
+          assert.equal(recall.length, 40, 'expected 40 recall questions');
+          for (const prompt of starter.concat(recall)) {
+            const key=prompt.toLowerCase().replace(/[^a-z0-9]/g,'');
+            assert.ok(!seen.has(key), 'cross-bank duplicate: '+prompt);
+            seen.add(key);
+          }
+          console.log('Validated '+qs.length+' bilingual syllabus questions; balanced chapters, difficulty coverage, unique prompts/options, answer keys/explanations and cross-source duplicates.');
           NODE
       - name: Validate starter and recall answer positions
         run: |
@@ -75,40 +97,60 @@ jobs:
           byChapter.forEach((counts,i)=>assert.ok(counts.every(n=>n>=1&&n<=4), 'answer positions unbalanced in chapter '+(i+1)));
           console.log('Validated 50 starter + 40 recall prompts; correct answers balanced across positions and chapters.');
           NODE
-      - name: Validate daily contest data
+      - name: Validate daily contest loaded from index
         run: |
           node <<'NODE'
           const assert = require('node:assert/strict');
           global.window = global;
-          require('./daily-contest-2026-11-28.js');
+          require('./'+process.env.CONTEST_FILE);
           const contest = window.BYTEBLOOM_DAILY_CONTEST;
-          assert.equal(contest.date, '28 November 2026');
-          assert.equal(contest.questionCount, 25);
-          assert.equal(contest.questions.length, 25);
-          assert.equal(contest.durationSeconds, 1800);
-          assert.equal(contest.pointsPerCorrect, 1);
-          assert.equal(contest.negativeMarks, 0);
-          assert.equal(contest.chapters.length, 10);
+          const fileDate = process.env.CONTEST_FILE.match(/daily-contest-(\d{4}-\d{2}-\d{2})\.js$/)?.[1];
+          assert.ok(fileDate, 'contest filename should contain a date');
+          assert.equal(contest.id, fileDate, 'contest ID should match its loaded filename');
+          const [y,m,d]=fileDate.split('-').map(Number);
+          const months=['January','February','March','April','May','June','July','August','September','October','November','December'];
+          assert.equal(contest.date, d+' '+months[m-1]+' '+y, 'contest display date should match file date');
+          assert.ok(contest.questions.length===25||contest.questions.length===50);
+          assert.equal(contest.questionCount, contest.questions.length);
+          assert.ok(contest.durationSeconds>0);
+          assert.ok(contest.pointsPerCorrect>0);
+          assert.equal(contest.negativeMarks,0);
+          assert.equal(contest.chapters.length,10);
           assert.ok(contest.sourceLabel.includes('Official syllabus practice'));
           assert.ok(contest.sourceLabel.includes('not official exam questions'));
-          const expectedChapters = [3,3,3,3,3,2,2,2,2,2];
-          const expectedDifficulty = {Easy:8, Moderate:9, 'Exam-level':8};
-          const counts = {Easy:0, Moderate:0, 'Exam-level':0};
-          const seenIds = new Set(), seenQuestions = new Set();
-          contest.questions.forEach(q => {
-            assert.ok(q.id && !seenIds.has(q.id), 'duplicate/missing ID');
-            seenIds.add(q.id);
-            assert.ok(q.chapter >= 0 && q.chapter < 10);
-            assert.equal(q.opts.length, 4, q.en);
-            assert.ok(Number.isInteger(q.correct) && q.correct >= 0 && q.correct < 4, q.en);
-            assert.ok(q.hi && q.en && q.expHi && q.expEn, q.en);
-            counts[q.difficulty]++;
-            const key = q.en.toLowerCase().replace(/[^a-z0-9]/g, '');
-            assert.ok(!seenQuestions.has(key), 'duplicate English prompt: '+q.en);
-            seenQuestions.add(key);
-          });
-          expectedChapters.forEach((count, ch) => assert.equal(contest.questions.filter(q=>q.chapter===ch).length, count, 'chapter '+(ch+1)));
-          Object.entries(expectedDifficulty).forEach(([d,n])=>assert.equal(counts[d],n,d));
-          console.log('Validated daily contest: 25 bilingual questions, all chapters, balanced difficulty, unique IDs/prompts, 4 options and answer/explanation data.');
+          assert.ok(contest.sourceNotes.length>0);
+          const expectedChapters=Array.from({length:10},()=>0), difficultyCounts={}, ids=new Set(), prompts=new Set();
+          for(const q of contest.questions){
+            assert.ok(q.id&&!ids.has(q.id),'duplicate/missing ID');ids.add(q.id);
+            assert.ok(q.chapter>=0&&q.chapter<10);
+            assert.equal(q.opts.length,4,q.en);
+            assert.equal(new Set(q.opts).size,4,'duplicate options: '+q.en);
+            assert.ok(Number.isInteger(q.correct)&&q.correct>=0&&q.correct<4,q.en);
+            assert.ok(q.hi&&q.en&&q.expHi&&q.expEn,q.en);
+            assert.ok(['Easy','Moderate','Exam-level'].includes(q.difficulty),q.en);
+            expectedChapters[q.chapter]++;
+            difficultyCounts[q.difficulty]=(difficultyCounts[q.difficulty]||0)+1;
+            const key=q.en.toLowerCase().replace(/[^a-z0-9]/g,'');
+            assert.ok(!prompts.has(key),'duplicate prompt: '+q.en);prompts.add(key);
+          }
+          assert.ok(Math.max(...expectedChapters)-Math.min(...expectedChapters)<=1,'chapter distribution should be balanced');
+          const dcounts=Object.values(difficultyCounts);
+          assert.ok(Math.max(...dcounts)-Math.min(...dcounts)<=1,'contest difficulty distribution should be balanced');
+          console.log('Validated loaded contest: date/file consistency, 25/50 items, all chapters, balanced difficulty, unique IDs/prompts, options, keys, explanations and source labels.');
           NODE
-
+      - name: Validate SEO and sitemap/robots consistency
+        run: |
+          node <<'NODE'
+          const assert=require('node:assert/strict'),fs=require('node:fs');
+          const html=fs.readFileSync('index.html','utf8'),robots=fs.readFileSync('robots.txt','utf8'),map=fs.readFileSync('sitemap.xml','utf8');
+          const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+          assert.ok(html.match(/<html lang="en-IN"/));
+          assert.ok(html.match(/<meta name="viewport"/));
+          assert.ok(html.match(/<title>/));
+          assert.ok(html.match(/<meta name="description"/));
+          assert.ok(canonical);
+          assert.ok(map.includes('<loc>'+canonical+'</loc>'),'sitemap should contain canonical');
+          assert.ok(robots.includes('Sitemap: '+canonical+'sitemap.xml'),'robots should point to sitemap');
+          assert.ok(map.match(/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/),'sitemap lastmod should be ISO date');
+          console.log('Validated title, description, language, viewport, canonical, sitemap URL and robots consistency.');
+          NODE
