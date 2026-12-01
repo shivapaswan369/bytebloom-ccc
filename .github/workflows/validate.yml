@@ -44,12 +44,12 @@ jobs:
           assert.ok(qs.length >= 150, 'expected at least 150 syllabus-practice questions');
           const chapters = Array.from({length: 10}, (_, i) => qs.filter(q => q.chapter === i));
           chapters.forEach((items, i) => {
-            assert.ok(items.length >= 15, 'chapter '+(i+1)+' must have at least 15 practice questions');
-            assert.equal(items.filter(q => q.difficulty === 'Normal').length >= 5, true);
-            assert.equal(items.filter(q => q.difficulty === 'Medium').length >= 5, true);
-            assert.equal(items.filter(q => q.difficulty === 'Hard').length >= 5, true);
+            assert.ok(items.length >= 20 && items.length <= 30, 'chapter '+(i+1)+' must have 20-30 questions while expansion is prioritized');
+            assert.equal(items.filter(q => q.difficulty === 'Normal').length >= 6, true);
+            assert.equal(items.filter(q => q.difficulty === 'Medium').length >= 6, true);
+            assert.equal(items.filter(q => q.difficulty === 'Hard').length >= 8, true);
           });
-          assert.equal(new Set(chapters.map(x=>x.length)).size, 1, 'chapter counts must remain balanced');
+          assert.ok(Math.max(...chapters.map(x=>x.length))-Math.min(...chapters.map(x=>x.length))<=10, 'prioritized chapter counts must stay within 10 questions of one another');
           const seen = new Set();
           const answerCounts = [0,0,0,0];
           const chapterAnswerCounts = chapters.map(() => [0,0,0,0]);
@@ -66,7 +66,7 @@ jobs:
             chapterAnswerCounts[q.chapter][q.correct]++;
           }
           assert.ok(Math.max(...answerCounts)-Math.min(...answerCounts)<=15, 'answer positions too skewed during gradual expansion');
-          chapterAnswerCounts.forEach((counts, i) => assert.ok(counts.every(n => n >= 3 && n <= 6), 'answer position imbalance in chapter '+(i+1)));
+          chapterAnswerCounts.forEach((counts, i) => assert.ok(counts.every(n => n >= 4) && Math.max(...counts)-Math.min(...counts)<=4, 'answer position imbalance in chapter '+(i+1)));
           const html = require('node:fs').readFileSync('index.html','utf8');
           const script = html.match(/<script>([\s\S]*?)<\/script>/)?.[1] || '';
           const starter = [...script.matchAll(/add\((\d+),'[^']*','([^']*)',\[[^\]]+\],(\d+),/g)].map(m=>m[2]);
