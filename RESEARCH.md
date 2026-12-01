@@ -16,25 +16,40 @@
 6. Never invent missing paper questions to make a set look complete.
 
 ## Starter-bank status
-## Daily expansion status — 30 Nov 2026
+## Daily expansion status — 01 Dec 2026
 
-The repository question bank now contains **290 questions**: 50 starter syllabus-practice questions, 40 paraphrased September 2026 memory-based recall concepts, and 200 original bilingual syllabus-based questions in `question-bank.js`. No item is claimed to be an official PYQ.
+The bank now contains **340 bilingual questions**: 50 starter syllabus-practice questions, 40 paraphrased September 2026 memory-based recall concepts, and **250 original syllabus-based questions** in `question-bank.js`. No question is labelled an official PYQ.
+
+Today's 50 additions were authored for Chapters 2, 3, 5, 7 and 8 (10 each): 1 Normal, 2 Medium, 7 Hard per chapter. This prioritizes chapters that were below the 50-question baseline and increases Hard coverage. All additions are original syllabus practice, not verified previous-paper questions.
 
 | Chapter | Total | Normal | Medium | Hard |
 |---|---:|---:|---:|---:|
 | Introduction to Computer | 29 | 11 | 10 | 8 |
-| Introduction to Operating System | 28 | 11 | 9 | 8 |
-| Word Processing | 28 | 11 | 9 | 8 |
+| Introduction to Operating System | 38 | 12 | 11 | 15 |
+| Word Processing | 38 | 12 | 11 | 15 |
 | Spreadsheet | 31 | 11 | 12 | 8 |
-| Presentation | 27 | 11 | 8 | 8 |
+| Presentation | 37 | 12 | 10 | 15 |
 | Internet & WWW | 33 | 11 | 14 | 8 |
-| Email, Social Networking & e-Governance | 28 | 11 | 9 | 8 |
-| Digital Financial Services | 28 | 11 | 9 | 8 |
+| Email, Social Networking & e-Governance | 38 | 12 | 11 | 15 |
+| Digital Financial Services | 38 | 12 | 11 | 15 |
 | Future Skills & Cyber Security | 30 | 11 | 11 | 8 |
 | Introduction to Artificial Intelligence | 28 | 11 | 9 | 8 |
-| **Total** | **290** | **110** | **100** | **80** |
+| **Total** | **340** | **115** | **110** | **115** |
 
-Each chapter has direct Normal/Medium/Hard practice buttons and actual counts. The 200 added items are original syllabus-based practice; today's update added 50 (10 Normal, 10 Medium, 30 Hard). The 40 recall items remain third-party memory-based paraphrases and are tagged Medium. Chapter 6 (Internet & WWW) has the largest bank at 33; Chapter 5 (Presentation) is lowest at 27. **Every chapter remains below the 50-question baseline**, so expansion continues. The 100-question/90-minute mock remains MCQ-only; NIELIT candidate instructions include MCQ and True/False, so this is not a faithful full-format mock.
+The bank is at **340/1,000**. Minimum 50-question baseline (500 total) is still 160 questions away. Remaining per chapter: 21, 12, 12, 19, 13, 17, 12, 12, 20 and 22. Chapters 2, 3, 5, 7 and 8 now meet the Hard minimum of 15 but remain short of Normal 15 and Medium 20. The other five chapters still need 7 Hard questions each to reach the minimum. Next additions prioritize those five chapters’ Hard sections, then fill Normal/Medium deficits.
+
+The 100-question/90-minute mock remains MCQ-only; NIELIT candidate instructions include MCQ and True/False, so this is not a faithful full-format mock. Chapter practice shows actual available counts and separate Normal/Medium/Hard choices.
+
+### Sources used for today's original practice
+- Official NIELIT Revision 4 syllabus (Chapters 2, 3, 5, 7 and 8): https://nielit.gov.in/sites/default/files/headquarter/pdf/20231006_CCC_Revised_Syllabus.pdf
+- NIELIT Virtual Academy CCC course (OS, Word Processing, Presentation, Email and digital financial lectures): https://lms.nielit.gov.in/course/view.php?id=21
+- NPCI IMPS: https://www.npci.org.in/product/IMPS
+- NPCI BHIM Aadhaar Pay / AEPS: https://www.npci.org.in/product/bhim-aadhaar
+- RBI RTGS FAQ (current minimum ₹2 lakh): https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRTGS15102026.pdf
+- RBI NEFT FAQ (24×7, half-hour batches): https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQNEFT20112026.pdf
+- NPCI Fraud Awareness (QR/UPI safety): https://www.npci.org.in/fraud-awareness
+
+Answer keys and explanations were checked against the syllabus and primary-source guidance where available. Windows/LibreOffice interface behavior is original instructional practice; versions and UI wording may vary.
 
 ## September 2026 recall sources
 - 11 Sep recall page: https://cccwifistudy.com/ccc-previous-exam-question-11-sep-2026-with-pdf/
