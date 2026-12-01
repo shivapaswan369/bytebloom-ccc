@@ -5,7 +5,7 @@ A bilingual (Hindi + English) CCC practice prototype with a pastel, student-frie
 ## Current prototype
 - Homepage with separate Previous Papers, Chapter Practice, Repeated Concepts, and Leaderboard areas.
 - All 10 CCC Revision 4 syllabus chapters available from the start.
-- 290 bilingual practice questions: 50 starter questions, 40 paraphrased September 2026 memory-based recall concepts, and 200 original syllabus-based questions in `question-bank.js`.
+- 340 bilingual practice questions: 50 starter questions, 40 paraphrased September 2026 memory-based recall concepts, and 250 original syllabus-based questions in `question-bank.js`.
 - Chapter practice filters by Normal / Medium / Hard and displays real available counts; one-question-at-a-time flow with answer explanations. Correct-answer positions are balanced across the starter, recall, and 200-question syllabus bank.
 - A 100-question, 90-minute timed mock is enabled (MCQ-only; True/False items are not yet in the bank).
 - Profile name + avatar picker.
@@ -13,8 +13,8 @@ A bilingual (Hindi + English) CCC practice prototype with a pastel, student-frie
 - Responsive design for phone and desktop.
 
 ## Important limitations (not yet production)
-- Question bank remains incomplete: 290 questions total, currently 27–33 per chapter; every chapter is still below the 50-question minimum and 100-question target.
-- Difficulty coverage is still below the minimum: 11 Normal, 8 Hard, and 8–14 Medium per chapter (memory-based recall items are Medium).
+- Question bank remains incomplete: 340 questions total, currently 29–38 per chapter; every chapter is still below the 50-question minimum and 100-question target.
+- Difficulty coverage is still below the minimum: 11–12 Normal, 8–15 Hard, and 9–14 Medium per chapter (memory-based recall items are Medium).
 - Starter questions are syllabus-based, not official NIELIT paper text.
 - Previous-paper sets are partial research cards. Two third-party September 2026 recall collections (11 Sep and 15 Sep) have been paraphrased into 40 sample questions; these are not official papers or complete exam sets.
 - Repeated-question area currently means common/recurrent concepts; no verified cross-paper frequency counts are claimed.
