@@ -119,6 +119,14 @@ jobs:
           assert.ok(contest.sourceLabel.includes('Official syllabus practice'));
           assert.ok(/not (an )?official exam question/i.test(contest.sourceLabel)||/not official.*PYQ/i.test(contest.sourceLabel),'contest source label must clearly disclaim official PYQ status');
           assert.ok(contest.sourceNotes.length>0);
+          require('./question-bank.js');
+          const appHtml=require('node:fs').readFileSync('index.html','utf8');
+          const inline=appHtml.match(/<script>([\\s\\S]*?)<\\/script>/)?.[1]||'';
+          const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+          const sourcePrompts=new Set(window.BYTEBLOOM_EXTRA_QUESTIONS.map(q=>normalize(q.en)));
+          const starterPrompts=[...inline.matchAll(/add\\((\\d+),'[^']*','([^']*)',\\[/g)].map(m=>m[2]);
+          const recallPrompts=[...inline.matchAll(/addPaper\\('([^']+)',\\s*(\\d+),'[^']*','([^']*)',\\[/g)].map(m=>m[3]);
+          starterPrompts.concat(recallPrompts).forEach(p=>sourcePrompts.add(normalize(p)));
           const expectedChapters=Array.from({length:10},()=>0), difficultyCounts={}, ids=new Set(), prompts=new Set();
           for(const q of contest.questions){
             assert.ok(q.id&&!ids.has(q.id),'duplicate/missing ID');ids.add(q.id);
@@ -130,8 +138,9 @@ jobs:
             assert.ok(['Easy','Moderate','Exam-level'].includes(q.difficulty),q.en);
             expectedChapters[q.chapter]++;
             difficultyCounts[q.difficulty]=(difficultyCounts[q.difficulty]||0)+1;
-            const key=q.en.toLowerCase().replace(/[^a-z0-9]/g,'');
+            const key=normalize(q.en);
             assert.ok(!prompts.has(key),'duplicate prompt: '+q.en);prompts.add(key);
+            assert.ok(!sourcePrompts.has(key),'contest cross-bank duplicate: '+q.en);
           }
           assert.ok(Math.max(...expectedChapters)-Math.min(...expectedChapters)<=1,'chapter distribution should be balanced');
           const dcounts=Object.values(difficultyCounts);
