@@ -121,11 +121,11 @@ jobs:
           assert.ok(contest.sourceNotes.length>0);
           require('./question-bank.js');
           const appHtml=require('node:fs').readFileSync('index.html','utf8');
-          const inline=appHtml.match(/<script>([\\s\\S]*?)<\\/script>/)?.[1]||'';
+          const inline=appHtml.match(/<script>([\s\S]*?)<\/script>/)?.[1]||'';
           const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
           const sourcePrompts=new Set(window.BYTEBLOOM_EXTRA_QUESTIONS.map(q=>normalize(q.en)));
-          const starterPrompts=[...inline.matchAll(/add\\((\\d+),'[^']*','([^']*)',\\[/g)].map(m=>m[2]);
-          const recallPrompts=[...inline.matchAll(/addPaper\\('([^']+)',\\s*(\\d+),'[^']*','([^']*)',\\[/g)].map(m=>m[3]);
+          const starterPrompts=[...inline.matchAll(/add\((\d+),'[^']*','([^']*)',\[/g)].map(m=>m[2]);
+          const recallPrompts=[...inline.matchAll(/addPaper\('([^']+)',\s*(\d+),'[^']*','([^']*)',\[/g)].map(m=>m[3]);
           starterPrompts.concat(recallPrompts).forEach(p=>sourcePrompts.add(normalize(p)));
           const expectedChapters=Array.from({length:10},()=>0), difficultyCounts={}, ids=new Set(), prompts=new Set();
           for(const q of contest.questions){
