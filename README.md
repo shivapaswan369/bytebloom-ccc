@@ -1,39 +1,42 @@
 # ByteBloom CCC — Study Garden
 
-A bilingual (Hindi + English) CCC practice prototype with a pastel, student-friendly interface.
+A bilingual (Hindi + English) CCC practice website with chapter-wise practice, previous-paper recall samples, a daily challenge and mock tests.
 
-## Current prototype
-- Homepage with separate Previous Papers, Chapter Practice, Repeated Concepts, and Leaderboard areas.
-- All 10 CCC Revision 4 syllabus chapters available from the start.
-- 340 bilingual practice questions: 50 starter questions, 40 paraphrased September 2026 memory-based recall concepts, and 250 original syllabus-based questions in `question-bank.js`.
-- Chapter practice filters by Normal / Medium / Hard and displays real available counts; one-question-at-a-time flow with answer explanations. Correct-answer positions are balanced across the starter, recall, and 200-question syllabus bank.
-- A 100-question, 90-minute timed mock is enabled (MCQ-only; True/False items are not yet in the bank).
-- Profile name + avatar picker.
-- Local browser progress and local leaderboard demonstration.
-- Responsive design for phone and desktop.
+## Current question bank — 2 December 2026
+- **392 practice questions:** 50 starter syllabus-practice questions, 40 paraphrased third-party September 2026 memory-based recall concepts, and 302 original syllabus-based questions in `question-bank.js`.
+- Chapter practice offers separate **Normal / Medium / Hard / All** filters and displays actual available counts. Questions include bilingual explanations.
+- Current chapter totals range from **37 to 43**; all 10 chapters remain below the 50-question minimum baseline.
+- A date-specific **25-question Daily CCC Challenge** is available for 2 December 2026 (30 minutes, no negative marking). It contains original syllabus practice, not official NIELIT questions or PYQs.
+- A **100-question, 90-minute timed MCQ mock** is available. It is not a complete simulation of the NIELIT format because True/False items are not yet included.
+- Profile name, avatar, progress and leaderboard are stored locally in the browser. There are no shared accounts or cloud-synchronised scores.
 
-## Important limitations (not yet production)
-- Question bank remains incomplete: 340 questions total, currently 29–38 per chapter; every chapter is still below the 50-question minimum and 100-question target.
-- Difficulty coverage is still below the minimum: 11–12 Normal, 8–15 Hard, and 9–14 Medium per chapter (memory-based recall items are Medium).
-- Starter questions are syllabus-based, not official NIELIT paper text.
-- Previous-paper sets are partial research cards. Two third-party September 2026 recall collections (11 Sep and 15 Sep) have been paraphrased into 40 sample questions; these are not official papers or complete exam sets.
-- Repeated-question area currently means common/recurrent concepts; no verified cross-paper frequency counts are claimed.
-- Score/progress is local to one browser. Shared leaderboard, account login, and cross-device sync are NOT implemented.
-- Timed 100-question practice is available, but it is MCQ-only and not a fully faithful exam format until True/False items and broader reviewed coverage are added.
+## Chapter-wise coverage
+Counts include starter questions, memory-based recall samples and original syllabus-based questions.
 
-## Official research sources
-1. NIELIT CCC Revised Syllabus Revision 4, implemented 01 October 2023: https://nielit.gov.in/sites/default/files/headquarter/pdf/20231006_CCC_Revised_Syllabus.pdf
-2. NIELIT CCC exam candidate instructions: https://www.nielit.gov.in/sites/default/files/InstructionsCCC.pdf
-3. NIELIT public Old Question Papers archive: https://www.nielit.in/content/old-question-papers-0 — checked entries show O/A/B/C-level papers; this does not verify public CCC previous papers.
+| Chapter | Total | Normal | Medium | Hard |
+|---|---:|---:|---:|---:|
+| 1. Introduction to Computer | 39 | 13 | 13 | 13 |
+| 2. Introduction to Operating System | 38 | 12 | 11 | 15 |
+| 3. Word Processing | 38 | 12 | 11 | 15 |
+| 4. Spreadsheet | 41 | 13 | 15 | 13 |
+| 5. Presentation | 37 | 12 | 10 | 15 |
+| 6. Introduction to Internet and WWW | 43 | 13 | 17 | 13 |
+| 7. Email, Social Networking and e-Governance | 38 | 12 | 11 | 15 |
+| 8. Digital Financial Services | 38 | 12 | 11 | 15 |
+| 9. Overview of Cyber Security | 40 | 13 | 14 | 13 |
+| 10. Future Skills and Artificial Intelligence | 40 | 15 | 12 | 13 |
+| **Total** | **392** | **127** | **125** | **140** |
 
-## Exam pattern verified from NIELIT instructions
-- 100 objective questions / 100 marks
-- 90 minutes
-- MCQ and True/False question types
-- No negative marking
-- Questions randomly selected from a fixed question bank
+The minimum baseline is 50 questions per chapter (15 Normal, 20 Medium, 15 Hard), or 500 total. The current bank is **108 questions short** of that balanced baseline. The long-term target is 100 per chapter (40 Normal, 35 Medium, 25 Hard).
 
-## Syllabus chapters (Revision 4)
+## Source and labelling policy
+- Original questions are labelled **Original syllabus-based practice**. They are not represented as official NIELIT paper text.
+- The 40 September 2026 samples are labelled **Memory-based recall · third-party · paraphrased**. They are not official or complete exam papers.
+- No question is labelled an official PYQ without a credible primary source confirming it.
+- Repeated-concept practice does not claim verified cross-paper frequency counts.
+
+## Official syllabus and exam pattern
+The site follows the 10 chapters in NIELIT CCC Revision 4:
 1. Introduction to Computer
 2. Introduction to Operating System
 3. Word Processing
@@ -42,27 +45,32 @@ A bilingual (Hindi + English) CCC practice prototype with a pastel, student-frie
 6. Introduction to Internet and WWW
 7. Email, Social Networking and e-Governance
 8. Digital Financial Services
-9. Overview of Future Skills and Cyber Security
-10. Introduction to Artificial Intelligence
+9. Overview of Cyber Security
+10. Overview of Future Skills and Artificial Intelligence
 
-## Security plan before public/shared use
-The static prototype must not be presented as secure multi-user production. Production should use a trusted auth provider and database with:
-- password hashing handled by auth provider (never store raw passwords)
-- public profile limited to username/avatar
-- private per-user attempts and progress
-- Row-Level Security (RLS) for database access
-- server-side score validation / controlled score writes
-- rate limits, input validation, abuse controls
-- no service-role keys in browser code
-- minimal retention and a cleanup policy
-- HTTPS and backups
+NIELIT candidate instructions specify 100 objective questions/marks, 90 minutes, MCQ and True/False types, two sections of 50 and no negative marking. The current mock is MCQ-only and must not be mistaken for a complete format simulation.
+
+Official references:
+1. NIELIT CCC Revised Syllabus Revision 4: https://www.nielit.gov.in/sites/default/files/headquarter/pdf/20231006_CCC_Revised_Syllabus.pdf
+2. NIELIT CCC candidate instructions: https://www.nielit.gov.in/sites/default/files/InstructionsCCC.pdf
+3. NIELIT Virtual Academy CCC course: https://lms.nielit.gov.in/course/view.php?id=21
+
+## September 2026 recall sources
+- 11 September recall page: https://cccwifistudy.com/ccc-previous-exam-question-11-sep-2026-with-pdf/
+- 15 September recall page: https://cccwifistudy.com/ccc-previous-paper-15-september-2026-ccc-exam-question-answer-with-pdf/
+These are third-party memory-based compilations. The site paraphrases selected concepts and does not reproduce full papers or claim official status.
+
+## Prototype limitations and security
+This is a static client-side prototype, not a production multi-user exam platform:
+- Browser localStorage can be edited; scores and progress are not server-verified.
+- There is no login, cloud sync, shared leaderboard, server-side score validation or rate limiting.
+- Daily contest timer and scoring run in the browser and are not tamper-proof.
+- The 100-question mock currently contains MCQs only; True/False items remain to be added.
+- External Google Fonts are loaded from Google Fonts.
+
+Before production use, add a trusted authentication provider, database with row-level security, server-side score validation, rate limiting, backups and a clear retention policy. Never expose service-role secrets in browser code.
 
 ## Deployment
-This repository is the deployed project source for the project site: `https://shivapaswan369.github.io/bytebloom-ccc/`. GitHub Pages must publish from the repository's configured branch/root. Confirm deployment status in **Settings → Pages** and the Actions tab after each commit.
-
-## Current implementation status
-- Chapter practice now validates requested question counts against the number actually available in that chapter.
-- Local-storage reads now recover from malformed/corrupted JSON instead of crashing on load.
-- Quiz question shuffling uses Fisher–Yates rather than a biased random-sort method.
-- Profile usernames are sanitized before saving.
-- Still not implemented: real accounts/login, server-side student activity tracking, shared leaderboard, secure cloud progress, or True/False mock items. The daily-contest UI is implemented, but as checked on 30 November the loaded contest data is dated 29 November; today's scheduled contest update is still pending.
+Project site: https://shivapaswan369.github.io/bytebloom-ccc/
+Repository: https://github.com/shivapaswan369/bytebloom-ccc
+Check GitHub Pages deployment and validation status in the Actions tab after each change.
