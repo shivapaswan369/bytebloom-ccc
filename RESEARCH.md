@@ -51,7 +51,7 @@ All chapters remain below the 50-question minimum. To reach the minimum distribu
 | 8 | 3 | 9 | 0 | 12 |
 | 9 | 2 | 6 | 2 | 10 |
 | 10 | 0 | 8 | 2 | 10 |
-| **Total** | **23** | **75** | **12** | **108** |
+| **Total** | **23** | **75** | **10** | **108** |
 
 The long-term target is 1,000 questions (100 per chapter: 40 Normal, 35 Medium, 25 Hard); 608 additional questions remain to reach it.
 
