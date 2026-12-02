@@ -41,10 +41,10 @@ jobs:
           global.window = global;
           require('./question-bank.js');
           const qs = window.BYTEBLOOM_EXTRA_QUESTIONS;
-          assert.ok(qs.length >= 150, 'expected at least 150 syllabus-practice questions');
+          assert.ok(qs.length >= 300, 'expected at least 300 syllabus-practice questions');
           const chapters = Array.from({length: 10}, (_, i) => qs.filter(q => q.chapter === i));
           chapters.forEach((items, i) => {
-            assert.ok(items.length >= 20 && items.length <= 30, 'chapter '+(i+1)+' must have 20-30 questions while expansion is prioritized');
+            assert.ok(items.length >= 30 && items.length <= 32, 'chapter '+(i+1)+' must have 30-32 questions while expansion is prioritized');
             assert.equal(items.filter(q => q.difficulty === 'Normal').length >= 6, true);
             assert.equal(items.filter(q => q.difficulty === 'Medium').length >= 6, true);
             assert.equal(items.filter(q => q.difficulty === 'Hard').length >= 8, true);
