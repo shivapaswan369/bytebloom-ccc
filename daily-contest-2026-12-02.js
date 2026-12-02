@@ -456,17 +456,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 9,
       "difficulty": "Exam-level",
-      "hi": "Reinforcement Learning में agent को अपने actions के बारे में feedback कैसे मिलता है?",
-      "en": "How does an agent receive feedback about its actions in reinforcement learning?",
+      "hi": "Augmented Reality (AR) का Virtual Reality (VR) से मुख्य अंतर क्या है?",
+      "en": "What is the main difference between Augmented Reality (AR) and Virtual Reality (VR)?",
       "opts": [
-        "Through rewards or penalties / Rewards या penalties से",
-        "Only printed manual / केवल printed manual",
-        "Fixed labels for every image / हर image के fixed labels",
-        "Spreadsheet formula / Spreadsheet formula"
+        "AR adds digital elements to the real-world view / AR वास्तविक दुनिया के view में digital elements जोड़ता है",
+        "AR works only with audio / AR केवल audio पर काम करता है",
+        "VR only overlays text on a camera image / VR केवल camera image पर text overlay करता है",
+        "Both terms mean the same thing / दोनों का अर्थ एक ही है"
       ],
       "correct": 0,
-      "expHi": "Action के परिणाम के आधार पर reward या penalty मिलती है।",
-      "expEn": "The agent receives a reward or penalty based on the action's outcome.",
+      "expHi": "AR वास्तविक दुनिया के view पर digital objects या information जोड़ता है; VR user को simulated environment में ले जाता है।",
+      "expEn": "AR overlays digital objects or information on the real-world view; VR places the user in a simulated environment.",
       "id": "BB-20261202-25",
       "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
     }
