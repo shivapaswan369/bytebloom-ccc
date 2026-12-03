@@ -74,7 +74,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 1,
-      "difficulty": "Easy",
+      "difficulty": "Exam-level",
       "hi": "Ubuntu में किसी file का नाम बदलने के लिए सामान्यतः कौन-सा विकल्प चुनते हैं?",
       "en": "Which common option renames a file in Ubuntu?",
       "opts": [
@@ -278,23 +278,6 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 5,
-      "difficulty": "Moderate",
-      "hi": "DNS का मुख्य काम क्या है?",
-      "en": "What is the main job of DNS?",
-      "opts": [
-        "Convert domain names to IP addresses / domain names को IP addresses में बदलना",
-        "Compress images / images compress करना",
-        "Block all spam / सभी spam रोकना",
-        "Store browser history / browser history रखना"
-      ],
-      "correct": 0,
-      "expHi": "DNS domain name को संबंधित network address में resolve करता है।",
-      "expEn": "DNS resolves a domain name to its associated network address.",
-      "id": "BB-20261203-16",
-      "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
-    },
-    {
-      "chapter": 5,
       "difficulty": "Exam-level",
       "hi": "Browser में private browsing mode सामान्यतः क्या नहीं छिपाता?",
       "en": "What does private browsing mode generally not hide?",
@@ -329,7 +312,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 6,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "DigiLocker में जारी किया गया document किस रूप में उपलब्ध हो सकता है?",
       "en": "In what form can a document issued in DigiLocker be available?",
       "opts": [
@@ -346,7 +329,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 7,
-      "difficulty": "Easy",
+      "difficulty": "Exam-level",
       "hi": "UPI PIN किसे बताना चाहिए?",
       "en": "To whom should you disclose your UPI PIN?",
       "opts": [
