@@ -28,7 +28,7 @@ Counts include starter questions, memory-based recall samples and original sylla
 | 10. Future Skills and Artificial Intelligence | 45 | 16 | 14 | 15 |
 | **Total** | **442** | **142** | **145** | **155** |
 
-The minimum baseline is 50 questions per chapter (15 Normal, 20 Medium, 15 Hard), or 500 total. The current bank is **58 questions short** of that balanced baseline. The long-term target is 100 per chapter (40 Normal, 35 Medium, 25 Hard).
+The minimum baseline is 50 questions per chapter (15 Normal, 20 Medium, 15 Hard), or 500 total. The site has 442 questions, 58 below 500 overall. Because several chapters exceed the Hard minimum while Medium is underfilled, **63 additional questions** are needed to satisfy every chapter's minimum difficulty counts (15 Normal, 20 Medium, 15 Hard). The long-term target is 100 per chapter (40 Normal, 35 Medium, 25 Hard).
 
 ## Source and labelling policy
 - Original questions are labelled **Original syllabus-based practice**. They are not represented as official NIELIT paper text.
