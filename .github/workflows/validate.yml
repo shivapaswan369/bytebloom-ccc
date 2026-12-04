@@ -127,7 +127,7 @@ jobs:
           const starterPrompts=[...inline.matchAll(/add\((\d+),'[^']*','([^']*)',\[/g)].map(m=>m[2]);
           const recallPrompts=[...inline.matchAll(/addPaper\('([^']+)',\s*(\d+),'[^']*','([^']*)',\[/g)].map(m=>m[3]);
           starterPrompts.concat(recallPrompts).forEach(p=>sourcePrompts.add(normalize(p)));
-          const expectedChapters=Array.from({length:10},()=>0), difficultyCounts={}, ids=new Set(), prompts=new Set();
+          const expectedChapters=Array.from({length:10},()=>0), difficultyCounts={}, ids=new Set(), prompts=new Set(), contestAnswerCounts=[0,0,0,0];
           for(const q of contest.questions){
             assert.ok(q.id&&!ids.has(q.id),'duplicate/missing ID');ids.add(q.id);
             assert.ok(q.chapter>=0&&q.chapter<10);
@@ -137,6 +137,7 @@ jobs:
             assert.ok(q.hi&&q.en&&q.expHi&&q.expEn,q.en);
             assert.ok(['Easy','Moderate','Exam-level'].includes(q.difficulty),q.en);
             expectedChapters[q.chapter]++;
+            contestAnswerCounts[q.correct]++;
             difficultyCounts[q.difficulty]=(difficultyCounts[q.difficulty]||0)+1;
             const key=normalize(q.en);
             assert.ok(!prompts.has(key),'duplicate prompt: '+q.en);prompts.add(key);
@@ -145,6 +146,7 @@ jobs:
           assert.ok(Math.max(...expectedChapters)-Math.min(...expectedChapters)<=1,'chapter distribution should be balanced');
           const dcounts=Object.values(difficultyCounts);
           assert.ok(Math.max(...dcounts)-Math.min(...dcounts)<=1,'contest difficulty distribution should be balanced');
+          assert.ok(Math.max(...contestAnswerCounts)-Math.min(...contestAnswerCounts)<=1,'daily contest correct-answer positions should be balanced');
           console.log('Validated loaded contest: date/file consistency, 25/50 items, all chapters, balanced difficulty, unique IDs/prompts, options, keys, explanations and source labels.');
           NODE
       - name: Validate SEO and sitemap/robots consistency
