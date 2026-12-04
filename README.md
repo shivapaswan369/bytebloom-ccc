@@ -2,11 +2,11 @@
 
 A bilingual (Hindi + English) CCC practice website with chapter-wise practice, previous-paper recall samples, a daily challenge and mock tests.
 
-## Current question bank — 2 December 2026
-- **392 practice questions:** 50 starter syllabus-practice questions, 40 paraphrased third-party September 2026 memory-based recall concepts, and 302 original syllabus-based questions in `question-bank.js`.
+## Current question bank — 4 December 2026
+- **442 practice questions:** 50 starter syllabus-practice questions, 40 paraphrased third-party September 2026 memory-based recall concepts, and 352 original syllabus-based questions in `question-bank.js`.
 - Chapter practice offers separate **Normal / Medium / Hard / All** filters and displays actual available counts. Questions include bilingual explanations.
-- Current chapter totals range from **37 to 43**; all 10 chapters remain below the 50-question minimum baseline.
-- A date-specific **25-question Daily CCC Challenge** is available for 2 December 2026 (30 minutes, no negative marking). It contains original syllabus practice, not official NIELIT questions or PYQs.
+- Current chapter totals range from **42 to 48**; all 10 chapters remain below the 50-question minimum baseline.
+- A date-specific **25-question Daily CCC Challenge** is available for 4 December 2026 (30 minutes, no negative marking). It contains original syllabus practice, not official NIELIT questions or PYQs.
 - A **100-question, 90-minute timed MCQ mock** is available. It is not a complete simulation of the NIELIT format because True/False items are not yet included.
 - Profile name, avatar, progress and leaderboard are stored locally in the browser. There are no shared accounts or cloud-synchronised scores.
 
@@ -15,19 +15,19 @@ Counts include starter questions, memory-based recall samples and original sylla
 
 | Chapter | Total | Normal | Medium | Hard |
 |---|---:|---:|---:|---:|
-| 1. Introduction to Computer | 39 | 13 | 13 | 13 |
-| 2. Introduction to Operating System | 38 | 12 | 11 | 15 |
-| 3. Word Processing | 38 | 12 | 11 | 15 |
-| 4. Spreadsheet | 41 | 13 | 15 | 13 |
-| 5. Presentation | 37 | 12 | 10 | 15 |
-| 6. Introduction to Internet and WWW | 43 | 13 | 17 | 13 |
-| 7. Email, Social Networking and e-Governance | 38 | 12 | 11 | 15 |
-| 8. Digital Financial Services | 38 | 12 | 11 | 15 |
-| 9. Overview of Cyber Security | 40 | 13 | 14 | 13 |
-| 10. Future Skills and Artificial Intelligence | 40 | 15 | 12 | 13 |
-| **Total** | **392** | **127** | **125** | **140** |
+| 1. Introduction to Computer | 44 | 14 | 15 | 15 |
+| 2. Introduction to Operating System | 43 | 14 | 13 | 16 |
+| 3. Word Processing | 43 | 14 | 13 | 16 |
+| 4. Spreadsheet | 46 | 14 | 17 | 15 |
+| 5. Presentation | 42 | 14 | 12 | 16 |
+| 6. Introduction to Internet and WWW | 48 | 14 | 19 | 15 |
+| 7. Email, Social Networking and e-Governance | 43 | 14 | 13 | 16 |
+| 8. Digital Financial Services | 43 | 14 | 13 | 16 |
+| 9. Overview of Cyber Security | 45 | 14 | 16 | 15 |
+| 10. Future Skills and Artificial Intelligence | 45 | 16 | 14 | 15 |
+| **Total** | **442** | **142** | **145** | **155** |
 
-The minimum baseline is 50 questions per chapter (15 Normal, 20 Medium, 15 Hard), or 500 total. The current bank is **108 questions short** of that balanced baseline. The long-term target is 100 per chapter (40 Normal, 35 Medium, 25 Hard).
+The minimum baseline is 50 questions per chapter (15 Normal, 20 Medium, 15 Hard), or 500 total. The current bank is **58 questions short** of that balanced baseline. The long-term target is 100 per chapter (40 Normal, 35 Medium, 25 Hard).
 
 ## Source and labelling policy
 - Original questions are labelled **Original syllabus-based practice**. They are not represented as official NIELIT paper text.
