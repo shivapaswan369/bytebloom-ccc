@@ -44,7 +44,7 @@ jobs:
           assert.ok(qs.length >= 300, 'expected at least 300 syllabus-practice questions');
           const chapters = Array.from({length: 10}, (_, i) => qs.filter(q => q.chapter === i));
           chapters.forEach((items, i) => {
-            assert.ok(items.length >= 30 && items.length <= 32, 'chapter '+(i+1)+' must have 30-32 questions while expansion is prioritized');
+            assert.ok(items.length >= 35 && items.length <= 37, 'chapter '+(i+1)+' must have 35-37 questions after the 4 December expansion');
             assert.equal(items.filter(q => q.difficulty === 'Normal').length >= 6, true);
             assert.equal(items.filter(q => q.difficulty === 'Medium').length >= 6, true);
             assert.equal(items.filter(q => q.difficulty === 'Hard').length >= 8, true);
