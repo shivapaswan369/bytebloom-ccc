@@ -7,6 +7,7 @@ A bilingual (Hindi + English) CCC practice website with chapter-wise practice, p
 - Chapter practice offers separate **Normal / Medium / Hard / All** filters and displays actual available counts. Questions include bilingual explanations.
 - Current chapter totals range from **42 to 48**; all 10 chapters remain below the 50-question minimum baseline.
 - A date-specific **25-question Daily CCC Challenge** is available for 4 December 2026 (30 minutes, no negative marking). It contains original syllabus practice, not official NIELIT questions or PYQs.
+- The 4 December challenge covers all 10 chapters (2–3 questions each), with 8 Easy, 8 Moderate and 9 Exam-level questions; correct-answer positions are balanced 7/6/6/6.
 - A **100-question, 90-minute timed MCQ mock** is available. It is not a complete simulation of the NIELIT format because True/False items are not yet included.
 - Profile name, avatar, progress and leaderboard are stored locally in the browser. There are no shared accounts or cloud-synchronised scores.
 
