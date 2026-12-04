@@ -68,12 +68,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "किस device का उपयोग printed barcode पढ़ने के लिए होता है?",
       "en": "Which device is used to read a printed barcode?",
       "opts": [
-        "Plotter / Plotter",
         "Barcode scanner / Barcode scanner",
+        "Plotter / Plotter",
         "Joystick / Joystick",
         "Webcam / Webcam"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "Barcode scanner printed code को पढ़कर data input करता है।",
       "expEn": "A barcode scanner reads the printed code and inputs its data.",
       "id": "BB-20261204-02",
@@ -103,11 +103,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What is the File Explorer address bar used for?",
       "opts": [
         "CPU temperature बदलना / Changing CPU temperature",
-        "Folder path देखना या location खोलना / Viewing a folder path or opening a location",
         "Screen lock करना / Locking the screen",
+        "Folder path देखना या location खोलना / Viewing a folder path or opening a location",
         "Printer ink देखना / Checking printer ink"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "Address bar वर्तमान path दिखाता है और दूसरी location पर जाने देता है।",
       "expEn": "The address bar shows the current path and lets you navigate to another location.",
       "id": "BB-20261204-05",
@@ -119,12 +119,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "किसी program के Not Responding होने पर Task Manager से End Task करने का संभावित परिणाम क्या है?",
       "en": "What can happen when you use End Task for a Not Responding program in Task Manager?",
       "opts": [
-        "Unsaved changes खो सकते हैं / Unsaved changes may be lost",
+        "Monitor automatically calibrate होता है / Monitor is calibrated automatically",
         "सभी system files update हो जाती हैं / All system files are updated",
         "Wi-Fi password reset होता है / Wi-Fi password resets",
-        "Monitor automatically calibrate होता है / Monitor is calibrated automatically"
+        "Unsaved changes खो सकते हैं / Unsaved changes may be lost"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Force close करने पर program का unsaved work खो सकता है।",
       "expEn": "Force-closing a program can lose its unsaved work.",
       "id": "BB-20261204-06",
@@ -153,12 +153,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "यदि heading को Table of Contents में दिखाना है, तो क्या करना सबसे उपयुक्त है?",
       "en": "What is most appropriate if a heading should appear in a Table of Contents?",
       "opts": [
-        "उसे heading paragraph style देना / Applying a heading paragraph style",
         "उसे bold manually करना / Manually making it bold",
+        "उसे heading paragraph style देना / Applying a heading paragraph style",
         "उसका colour बदलना / Changing its colour",
         "उसे screenshot बनाना / Taking a screenshot of it"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "TOC सामान्यतः document के heading styles से entries बनाता है।",
       "expEn": "A table of contents commonly builds entries from document heading styles.",
       "id": "BB-20261204-09",
@@ -170,12 +170,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Calc में A1 से A5 तक जोड़ने के लिए कौन-सा function उपयोग होगा?",
       "en": "Which function adds the values from A1 through A5 in Calc?",
       "opts": [
-        "SUM",
-        "COUNTBLANK",
         "LEFT",
+        "COUNTBLANK",
+        "SUM",
         "ROUNDUP"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "SUM range के numeric values जोड़ता है।",
       "expEn": "SUM adds the numeric values in a range.",
       "id": "BB-20261204-10",
@@ -187,12 +187,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Calc में COUNT और COUNTA में मुख्य अंतर क्या है?",
       "en": "What is the main difference between COUNT and COUNTA in Calc?",
       "opts": [
-        "COUNT numeric cells गिनता है; COUNTA non-empty cells / COUNT counts numeric cells; COUNTA counts non-empty cells",
+        "दोनों केवल dates गिनते हैं / Both count only dates",
         "COUNT text colour गिनता है / COUNT counts text colours",
         "COUNTA केवल blank cells गिनता है / COUNTA counts only blank cells",
-        "दोनों केवल dates गिनते हैं / Both count only dates"
+        "COUNT numeric cells गिनता है; COUNTA non-empty cells / COUNT counts numeric cells; COUNTA counts non-empty cells"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "COUNT numbers वाले cells गिनता है; COUNTA सभी non-empty cells गिनता है।",
       "expEn": "COUNT counts cells containing numbers; COUNTA counts all non-empty cells.",
       "id": "BB-20261204-12",
@@ -221,12 +221,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Presenter Console का मुख्य उपयोग क्या है?",
       "en": "What is the main use of Presenter Console?",
       "opts": [
-        "Presenter को notes और अगली slide देखने देना / Letting the presenter view notes and the next slide",
         "Spreadsheet formulas edit करना / Editing spreadsheet formulas",
+        "Presenter को notes और अगली slide देखने देना / Letting the presenter view notes and the next slide",
         "Email filter बनाना / Creating an email filter",
         "Image resolution compress करना / Compressing image resolution"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Presenter Console presenter को current slide, next slide और notes दिखा सकता है।",
       "expEn": "Presenter Console can show the current slide, next slide and notes to the presenter.",
       "id": "BB-20261204-14",
@@ -238,12 +238,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Search engine में quotation marks के साथ phrase डालने से सामान्यतः क्या मिलता है?",
       "en": "What do quotation marks around a phrase usually do in a search engine?",
       "opts": [
-        "Exact phrase खोजने में मदद / Help search for the exact phrase",
-        "Computer restart करना / Restart the computer",
         "Search history delete करना / Delete search history",
+        "Computer restart करना / Restart the computer",
+        "Exact phrase खोजने में मदद / Help search for the exact phrase",
         "Website encrypt करना / Encrypt a website"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "Quotation marks exact phrase matching को प्राथमिकता देते हैं।",
       "expEn": "Quotation marks help prioritise exact-phrase matching.",
       "id": "BB-20261204-16",
@@ -255,12 +255,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Browser में bookmark किसलिए उपयोग होता है?",
       "en": "What is a browser bookmark used for?",
       "opts": [
-        "किसी webpage को बाद में जल्दी खोलने के लिए save करना / Saving a webpage for quick access later",
+        "Email attachment भेजना / Sending an email attachment",
         "Computer virus scan करना / Scanning for computer viruses",
         "Internet provider बदलना / Changing the internet provider",
-        "Email attachment भेजना / Sending an email attachment"
+        "किसी webpage को बाद में जल्दी खोलने के लिए save करना / Saving a webpage for quick access later"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Bookmark webpage का address save करता है ताकि बाद में उसे खोला जा सके।",
       "expEn": "A bookmark saves a webpage address for later access.",
       "id": "BB-20261204-17",
@@ -289,12 +289,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Email में attachment का संकेत सामान्यतः किस icon से दिखता है?",
       "en": "Which icon commonly indicates an email attachment?",
       "opts": [
-        "Paperclip / Paperclip",
         "Magnifying glass / Magnifying glass",
+        "Paperclip / Paperclip",
         "Bell / Bell",
         "Lock screen / Lock screen"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Paperclip icon आमतौर पर attached file को दर्शाता है।",
       "expEn": "A paperclip icon commonly indicates an attached file.",
       "id": "BB-20261204-19",
@@ -306,12 +306,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Email में Reply All कब उपयोग करना चाहिए?",
       "en": "When should Reply All be used in email?",
       "opts": [
-        "जब उत्तर सभी listed recipients के लिए जरूरी हो / When the response is relevant to all listed recipients",
-        "हर email में / For every email",
         "जब केवल sender को जवाब देना हो / When only the sender needs a reply",
+        "हर email में / For every email",
+        "जब उत्तर सभी listed recipients के लिए जरूरी हो / When the response is relevant to all listed recipients",
         "जब attachment delete करना हो / When deleting an attachment"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "Reply All केवल तभी उपयोग करें जब सभी recipients को उत्तर की आवश्यकता हो।",
       "expEn": "Use Reply All only when every recipient needs the response.",
       "id": "BB-20261204-20",
@@ -323,12 +323,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Digital signature का मुख्य उद्देश्य क्या है?",
       "en": "What is the main purpose of a digital signature?",
       "opts": [
-        "Authenticity और integrity का प्रमाण देना / Providing evidence of authenticity and integrity",
+        "Password को public करना / Making a password public",
         "File size हमेशा घटाना / Always reducing file size",
         "Internet speed बढ़ाना / Increasing internet speed",
-        "Password को public करना / Making a password public"
+        "Authenticity और integrity का प्रमाण देना / Providing evidence of authenticity and integrity"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Digital signature signer की पहचान और message integrity जाँचने में मदद करती है।",
       "expEn": "A digital signature helps verify the signer's identity and message integrity.",
       "id": "BB-20261204-21",
@@ -357,12 +357,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "ATM पर cash निकालते समय PIN डालने के लिए सबसे सुरक्षित तरीका क्या है?",
       "en": "What is the safest way to enter a PIN while withdrawing cash at an ATM?",
       "opts": [
-        "Keypad को हाथ से shield करना / Shielding the keypad with your hand",
         "PIN जोर से बोलना / Saying the PIN aloud",
+        "Keypad को हाथ से shield करना / Shielding the keypad with your hand",
         "PIN को receipt पर लिखना / Writing the PIN on the receipt",
         "किसी अनजान व्यक्ति से मदद लेकर PIN बताना / Telling the PIN to a stranger for help"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Keypad shield करने से आसपास के लोग PIN देखने से बच सकते हैं।",
       "expEn": "Shielding the keypad helps prevent bystanders from seeing the PIN.",
       "id": "BB-20261204-23",
@@ -374,12 +374,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Bank statement में अनजान debit दिखे तो क्या करना चाहिए?",
       "en": "What should you do if your bank statement shows an unfamiliar debit?",
       "opts": [
-        "तुरंत bank के official channel से report करना / Report it promptly through the bank's official channel",
-        "उसे ignore करना / Ignore it",
         "Statement online post करना / Posting the statement online",
+        "उसे ignore करना / Ignore it",
+        "तुरंत bank के official channel से report करना / Report it promptly through the bank's official channel",
         "OTP किसी caller को देना / Giving an OTP to a caller"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "अनधिकृत debit को शीघ्र official bank channel पर report करना चाहिए।",
       "expEn": "An unauthorised debit should be reported promptly through an official bank channel.",
       "id": "BB-20261204-24",
@@ -391,12 +391,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Firewall का सामान्य उद्देश्य क्या है?",
       "en": "What is the general purpose of a firewall?",
       "opts": [
-        "Network traffic को rules के आधार पर filter करना / Filtering network traffic based on rules",
+        "Battery charge करना / Charging a battery",
         "Text documents edit करना / Editing text documents",
         "Images print करना / Printing images",
-        "Battery charge करना / Charging a battery"
+        "Network traffic को rules के आधार पर filter करना / Filtering network traffic based on rules"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Firewall defined rules के अनुसार network traffic को allow या block करता है।",
       "expEn": "A firewall allows or blocks network traffic according to defined rules.",
       "id": "BB-20261204-25",
@@ -425,12 +425,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Least privilege principle का क्या अर्थ है?",
       "en": "What does the principle of least privilege mean?",
       "opts": [
-        "User को केवल काम के लिए आवश्यक permissions देना / Giving a user only the permissions needed for the task",
         "हर user को administrator बनाना / Making every user an administrator",
+        "User को केवल काम के लिए आवश्यक permissions देना / Giving a user only the permissions needed for the task",
         "सभी accounts साझा करना / Sharing all accounts",
         "सभी security logs हटाना / Deleting all security logs"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Least privilege अनावश्यक access सीमित करके नुकसान की संभावना घटाता है।",
       "expEn": "Least privilege limits unnecessary access and reduces potential damage.",
       "id": "BB-20261204-27",
@@ -442,12 +442,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "3D printing सामान्यतः किस प्रकार की manufacturing है?",
       "en": "What type of manufacturing is 3D printing generally considered?",
       "opts": [
-        "Additive manufacturing / Additive manufacturing",
-        "Subtractive printing only / केवल subtractive printing",
         "Optical storage / Optical storage",
+        "Subtractive printing only / केवल subtractive printing",
+        "Additive manufacturing / Additive manufacturing",
         "Email transmission / Email transmission"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "3D printing material को layer-by-layer जोड़कर object बनाती है।",
       "expEn": "3D printing builds an object by adding material layer by layer.",
       "id": "BB-20261204-28",
@@ -459,12 +459,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "AI में overfitting का सामान्य संकेत क्या है?",
       "en": "What is a common sign of overfitting in AI?",
       "opts": [
-        "Training performance बहुत अच्छा लेकिन unseen data पर कमजोर / Very strong training performance but weak performance on unseen data",
+        "Dataset में कोई row न होना / No rows in the dataset",
         "Training और test दोनों में समान सुधार / Equal improvement on training and test data",
         "Model का नाम छोटा होना / A shorter model name",
-        "Dataset में कोई row न होना / No rows in the dataset"
+        "Training performance बहुत अच्छा लेकिन unseen data पर कमजोर / Very strong training performance but weak performance on unseen data"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Overfitting में model training examples याद कर सकता है और नए data पर खराब generalize करता है।",
       "expEn": "An overfit model may memorise training examples and generalise poorly to new data.",
       "id": "BB-20261204-29",
