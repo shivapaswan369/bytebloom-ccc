@@ -252,8 +252,8 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 5,
       "difficulty": "Moderate",
-      "hi": "Browser में bookmark किसलिए उपयोग होता है?",
-      "en": "What is a browser bookmark used for?",
+      "hi": "Browser में किसी page का address बाद में खोलने के लिए कौन-सी सुविधा save करती है?",
+      "en": "Which browser feature stores a page address for later visits?",
       "opts": [
         "Email attachment भेजना / Sending an email attachment",
         "Computer virus scan करना / Scanning for computer viruses",
@@ -303,8 +303,8 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 6,
       "difficulty": "Moderate",
-      "hi": "Email में Reply All कब उपयोग करना चाहिए?",
-      "en": "When should Reply All be used in email?",
+      "hi": "Group email में Reply All का उपयोग किस स्थिति में उचित है?",
+      "en": "In what situation is Reply All appropriate for a group email?",
       "opts": [
         "जब केवल sender को जवाब देना हो / When only the sender needs a reply",
         "हर email में / For every email",
