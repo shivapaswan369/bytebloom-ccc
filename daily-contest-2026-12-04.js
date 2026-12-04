@@ -22,23 +22,23 @@ window.BYTEBLOOM_DAILY_CONTEST = {
   "chapters": [
     {
       "chapter": 1,
-      "count": 3
+      "count": 2
     },
     {
       "chapter": 2,
-      "count": 3
+      "count": 2
     },
     {
       "chapter": 3,
-      "count": 3
+      "count": 2
     },
     {
       "chapter": 4,
-      "count": 3
+      "count": 2
     },
     {
       "chapter": 5,
-      "count": 3
+      "count": 2
     },
     {
       "chapter": 6,
@@ -62,23 +62,6 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     }
   ],
   "questions": [
-    {
-      "chapter": 0,
-      "difficulty": "Easy",
-      "hi": "कंप्यूटर में BIOS/UEFI settings कहाँ सुरक्षित रहती हैं?",
-      "en": "Where are BIOS/UEFI settings commonly retained?",
-      "opts": [
-        "Firmware settings memory / Firmware settings memory",
-        "Recycle Bin / Recycle Bin",
-        "Browser cache / Browser cache",
-        "Printer queue / Printer queue"
-      ],
-      "correct": 0,
-      "expHi": "Firmware settings सामान्यतः non-volatile memory में रखी जाती हैं।",
-      "expEn": "Firmware settings are generally retained in non-volatile memory.",
-      "id": "BB-20261204-01",
-      "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
-    },
     {
       "chapter": 0,
       "difficulty": "Moderate",
@@ -111,23 +94,6 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Cache hit पर data तेज cache से मिल जाता है, इसलिए औसत access time घट सकता है।",
       "expEn": "A cache hit supplies data quickly, which can reduce average access time.",
       "id": "BB-20261204-03",
-      "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
-    },
-    {
-      "chapter": 1,
-      "difficulty": "Easy",
-      "hi": "Windows में खुली windows के बीच switch करने का सामान्य shortcut क्या है?",
-      "en": "What is a common Windows shortcut to switch between open windows?",
-      "opts": [
-        "Alt + Tab",
-        "Ctrl + B",
-        "Windows + E",
-        "F12"
-      ],
-      "correct": 0,
-      "expHi": "Alt + Tab खुले applications के बीच switch करता है।",
-      "expEn": "Alt + Tab switches between open applications.",
-      "id": "BB-20261204-04",
       "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
     },
     {
@@ -183,23 +149,6 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 2,
-      "difficulty": "Moderate",
-      "hi": "Writer में page break लगाने से क्या होता है?",
-      "en": "What happens when you insert a page break in Writer?",
-      "opts": [
-        "अगला content नई page से शुरू होता है / The following content starts on a new page",
-        "सभी text delete हो जाते हैं / All text is deleted",
-        "Document PDF बन जाता है / The document becomes a PDF",
-        "Spelling जाँच बंद हो जाती है / Spell checking stops"
-      ],
-      "correct": 0,
-      "expHi": "Page break अगले content को अगली page से शुरू कराता है।",
-      "expEn": "A page break starts the following content on the next page.",
-      "id": "BB-20261204-08",
-      "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
-    },
-    {
-      "chapter": 2,
       "difficulty": "Exam-level",
       "hi": "यदि heading को Table of Contents में दिखाना है, तो क्या करना सबसे उपयुक्त है?",
       "en": "What is most appropriate if a heading should appear in a Table of Contents?",
@@ -230,23 +179,6 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "SUM range के numeric values जोड़ता है।",
       "expEn": "SUM adds the numeric values in a range.",
       "id": "BB-20261204-10",
-      "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
-    },
-    {
-      "chapter": 3,
-      "difficulty": "Moderate",
-      "hi": "Spreadsheet में Freeze Rows/Columns का उपयोग किसलिए होता है?",
-      "en": "What is Freeze Rows/Columns used for in a spreadsheet?",
-      "opts": [
-        "Scroll करते समय headings को visible रखना / Keeping headings visible while scrolling",
-        "सभी formulas हटाना / Removing all formulas",
-        "Workbook encrypt करना / Encrypting the workbook",
-        "Chart को image बनाना / Turning a chart into an image"
-      ],
-      "correct": 0,
-      "expHi": "Freeze panes चुनी हुई rows या columns को scroll के दौरान स्थिर रखता है।",
-      "expEn": "Freeze panes keeps selected rows or columns visible while scrolling.",
-      "id": "BB-20261204-11",
       "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
     },
     {
@@ -298,23 +230,6 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Presenter Console presenter को current slide, next slide और notes दिखा सकता है।",
       "expEn": "Presenter Console can show the current slide, next slide and notes to the presenter.",
       "id": "BB-20261204-14",
-      "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
-    },
-    {
-      "chapter": 4,
-      "difficulty": "Exam-level",
-      "hi": "Presentation में contrast पर्याप्त रखने का accessibility लाभ क्या है?",
-      "en": "What accessibility benefit comes from maintaining sufficient contrast in a presentation?",
-      "opts": [
-        "Text और background अलग पहचानना आसान होता है / It makes text easier to distinguish from the background",
-        "File अपने-आप translate होती है / The file is translated automatically",
-        "Slide count घटता है / Slide count decreases",
-        "Animation speed बढ़ती है / Animation speed increases"
-      ],
-      "correct": 0,
-      "expHi": "अच्छा contrast कम दृष्टि वाले users सहित सभी के लिए readability बढ़ाता है।",
-      "expEn": "Good contrast improves readability, including for users with low vision.",
-      "id": "BB-20261204-15",
       "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
     },
     {
