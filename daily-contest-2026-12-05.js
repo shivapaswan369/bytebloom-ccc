@@ -438,17 +438,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 9,
       "difficulty": "Easy",
-      "hi": "IoT का पूरा नाम क्या है?",
-      "en": "What does IoT stand for?",
+      "hi": "वास्तविक वस्तु या प्रक्रिया की virtual replica को क्या कहा जाता है?",
+      "en": "What is a virtual replica of a real-world object or process called?",
       "opts": [
-        "Internet of Things",
-        "Input of Technology",
-        "Integration of Tools",
-        "Interface over Transfer"
+        "Digital twin",
+        "Compiler",
+        "Firewall",
+        "Spreadsheet"
       ],
       "correct": 0,
-      "expHi": "IoT connected physical devices और sensors के network को दर्शाता है।",
-      "expEn": "IoT refers to networks of connected physical devices and sensors.",
+      "expHi": "Digital twin वास्तविक asset या प्रक्रिया का virtual model होता है, जिसे monitoring और analysis में उपयोग किया जा सकता है।",
+      "expEn": "A digital twin is a virtual model of a real asset or process that can support monitoring and analysis.",
       "id": "BB-20261205-23",
       "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
     },
