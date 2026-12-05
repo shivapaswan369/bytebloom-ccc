@@ -63,7 +63,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
   "questions": [
     {
       "chapter": 0,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "कंप्यूटर में डेटा की सबसे छोटी इकाई कौन-सी है?",
       "en": "What is the smallest unit of data in a computer?",
       "opts": [
@@ -101,12 +101,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "किसी storage device की 1 TB क्षमता का decimal अर्थ क्या है?",
       "en": "What is the decimal meaning of a 1 TB storage capacity?",
       "opts": [
-        "1,000 GB",
+        "8,000 GB",
         "1,024 GB",
         "100 GB",
-        "8,000 GB"
+        "1,000 GB"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Decimal SI परिभाषा में 1 TB = 1,000 GB होता है; binary units अलग हैं।",
       "expEn": "Under decimal SI units, 1 TB equals 1,000 GB; binary units are different.",
       "id": "BB-20261205-03",
@@ -114,16 +114,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 1,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "कई files को एक साथ व्यवस्थित रखने के लिए क्या बनाया जाता है?",
       "en": "What is created to organize multiple files together?",
       "opts": [
         "Driver",
-        "Folder",
+        "Taskbar",
         "Shortcut key",
-        "Taskbar"
+        "Folder"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Folder संबंधित files और subfolders को व्यवस्थित रखता है।",
       "expEn": "A folder organizes related files and subfolders.",
       "id": "BB-20261205-04",
@@ -137,10 +137,10 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "opts": [
         "Ctrl+Delete",
         "Alt+Delete",
-        "Shift+Delete",
-        "Windows+Delete"
+        "Windows+Delete",
+        "Shift+Delete"
       ],
-      "correct": 2,
+      "correct": 3,
       "expHi": "Shift+Delete सामान्यतः file को Recycle Bin bypass करके हटाता है।",
       "expEn": "Shift+Delete normally bypasses the Recycle Bin.",
       "id": "BB-20261205-05",
@@ -152,12 +152,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Writer में किसी शब्द को खोजने के लिए सामान्य shortcut क्या है?",
       "en": "What is the common shortcut to find a word in Writer?",
       "opts": [
-        "Ctrl+F",
+        "Ctrl+M",
         "Ctrl+P",
         "Ctrl+L",
-        "Ctrl+M"
+        "Ctrl+F"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Ctrl+F Find सुविधा खोलता है।",
       "expEn": "Ctrl+F opens the Find feature.",
       "id": "BB-20261205-06",
@@ -170,11 +170,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What is the main purpose of a recipient list in Mail Merge?",
       "opts": [
         "Page margins तय करना / Set page margins",
-        "हर प्रति में बदलने वाला व्यक्तिगत डेटा देना / Supply variable personal data for each copy",
+        "Images compress करना / Compress images",
         "Spell check चलाना / Run spell check",
-        "Images compress करना / Compress images"
+        "हर प्रति में बदलने वाला व्यक्तिगत डेटा देना / Supply variable personal data for each copy"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Recipient list में नाम, पता जैसे fields होते हैं जो हर पत्र में बदलते हैं।",
       "expEn": "The recipient list holds fields such as names and addresses that vary per letter.",
       "id": "BB-20261205-07",
@@ -188,10 +188,10 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "opts": [
         "#",
         "@",
-        "=",
-        "&"
+        "&",
+        "="
       ],
-      "correct": 2,
+      "correct": 3,
       "expHi": "Spreadsheet formulas सामान्यतः equal sign से शुरू होते हैं।",
       "expEn": "Spreadsheet formulas normally begin with an equals sign.",
       "id": "BB-20261205-08",
@@ -233,7 +233,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 4,
-      "difficulty": "Easy",
+      "difficulty": "Exam-level",
       "hi": "Presentation में audience को slides की छोटी printed copies देने को क्या कहते हैं?",
       "en": "What are small printed copies of slides for the audience called?",
       "opts": [
