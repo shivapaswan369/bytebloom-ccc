@@ -233,16 +233,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 4,
-      "difficulty": "Exam-level",
+      "difficulty": "Easy",
       "hi": "Presentation में audience को slides की छोटी printed copies देने को क्या कहते हैं?",
       "en": "What are small printed copies of slides for the audience called?",
       "opts": [
-        "Handouts",
-        "Footnotes",
         "Records",
+        "Footnotes",
+        "Handouts",
         "Queries"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "Handouts audience के लिए slides के printed pages होते हैं।",
       "expEn": "Handouts are printed slide pages prepared for the audience.",
       "id": "BB-20261205-11",
