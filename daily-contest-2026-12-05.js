@@ -81,13 +81,13 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 0,
       "difficulty": "Moderate",
-      "hi": "एक byte में सामान्यतः कितने bits होते हैं?",
-      "en": "How many bits are in one byte?",
+      "hi": "दशमलव 10 का 4-bit binary रूप क्या है?",
+      "en": "What is the 4-bit binary representation of decimal 10?",
       "opts": [
-        "4",
-        "16",
-        "8",
-        "32"
+        "1100",
+        "1001",
+        "1010",
+        "1110"
       ],
       "correct": 2,
       "expHi": "एक byte में 8 bits होते हैं।",
