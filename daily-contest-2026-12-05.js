@@ -90,7 +90,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
         "1110"
       ],
       "correct": 2,
-      "expHi": "एक byte में 8 bits होते हैं।",
+      "expHi": "4-bit binary 1010 का decimal मान 8 + 0 + 2 + 0 = 10 होता है।",
       "expEn": "The 4-bit binary value 1010 equals 8 + 0 + 2 + 0 = decimal 10.",
       "id": "BB-20261205-02",
       "sourceLabel": "Official syllabus practice · original questions (not official NIELIT exam questions or PYQs)"
