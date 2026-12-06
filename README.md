@@ -2,7 +2,7 @@
 
 A bilingual (Hindi + English) CCC practice website with chapter-wise practice, previous-paper recall samples, a daily challenge and mock tests.
 
-## Current question bank — 6 December 2026
+## Current question bank — 4 December 2026 · latest challenge — 5 December 2026
 - **442 practice questions:** 50 starter syllabus-practice questions, 40 paraphrased third-party September 2026 memory-based recall concepts, and 352 original syllabus-based questions in `question-bank.js`.
 - Chapter practice offers separate **Normal / Medium / Hard / All** filters and displays actual available counts. Questions include bilingual explanations.
 - Current chapter totals range from **42 to 48**; all 10 chapters remain below the 50-question minimum baseline.
