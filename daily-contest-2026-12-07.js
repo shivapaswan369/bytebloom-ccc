@@ -56,7 +56,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 9,
-      "count": 2
+      "count": 3
     }
   ],
   "questions": [
@@ -259,7 +259,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
         "Track Changes"
       ],
       "correct": 0,
-      "expHi": "Slide Master مشترک layout और formatting کو متعدد slides پر लागू کرتا ہے۔",
+      "expHi": "Slide Master समान layout और formatting को कई slides पर लागू करने में मदद करता है।",
       "id": "BB-20261207-12",
       "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
     },
@@ -367,7 +367,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 7,
-      "difficulty": "Easy",
+      "difficulty": "Exam-level",
       "hi": "UPI PIN किसे बताना चाहिए?",
       "en": "To whom should you disclose your UPI PIN?",
       "opts": [
@@ -384,24 +384,24 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 7,
-      "difficulty": "Moderate",
-      "hi": "UPI में पैसे प्राप्त करने के लिए सामान्यतः क्या करना पड़ता है?",
-      "en": "What is generally required to receive money through UPI?",
+      "difficulty": "Exam-level",
+      "hi": "किसी अनजान व्यक्ति से ₹500 की UPI collect request आए तो सुरक्षित कदम क्या है?",
+      "en": "What is the safe action when an unknown person sends a UPI collect request for ₹500?",
       "opts": [
-        "अपने UPI PIN से collect request approve करना / Approve a collect request with your UPI PIN",
-        "किसी अनजान QR पर PIN डालना / Enter the PIN on an unknown QR",
-        "प्राप्तकर्ता को OTP बताना / Tell the recipient an OTP",
-        "अपने खाते का password भेजना / Send the account password"
+        "अनुरोध अस्वीकार करें और जरूरत हो तो स्वतंत्र रूप से जाँचें / Decline it and verify independently if needed",
+        "भेजने वाले को जाँचने के लिए UPI PIN डालें / Enter your UPI PIN to check the sender",
+        "अपना OTP साझा करें / Share your OTP",
+        "कॉलर द्वारा भेजा गया दूसरा QR scan करें / Scan another QR sent by the caller"
       ],
       "correct": 0,
-      "expHi": "पैसा प्राप्त करने के लिए UPI PIN डालने की जरूरत नहीं होती; PIN डालना debit/authorization कर सकता है।",
-      "expEn": "Receiving money does not require entering a UPI PIN; entering it can authorize a debit.",
+      "expHi": "अनजान collect request स्वीकार न करें। UPI PIN डालना भुगतान को authorize कर सकता है।",
+      "expEn": "Do not approve an unknown collect request. Entering your UPI PIN can authorize a payment.",
       "id": "BB-20261207-20",
       "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 8,
-      "difficulty": "Easy",
+      "difficulty": "Exam-level",
       "hi": "Phishing संदेश का सामान्य संकेत क्या है?",
       "en": "What is a common sign of a phishing message?",
       "opts": [
@@ -465,6 +465,23 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "अलग test data से पता चलता है कि model नए examples पर कितना generalize करता है।",
       "expEn": "Separate test data shows how well a model generalizes to new examples.",
       "id": "BB-20261207-24",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 9,
+      "difficulty": "Exam-level",
+      "hi": "यदि AI training data में किसी समूह के उदाहरण बहुत कम हों, तो model में कौन-सा जोखिम बढ़ सकता है?",
+      "en": "If an AI training dataset contains very few examples from one group, which risk may increase?",
+      "opts": [
+        "Screen resolution बदलना / Changing screen resolution",
+        "Group के लिए कम सटीक या पक्षपाती परिणाम / Less accurate or biased results for that group",
+        "Keyboard input बंद होना / Disabling keyboard input",
+        "File extension अपने-आप बदलना / Automatically changing file extensions"
+      ],
+      "correct": 1,
+      "expHi": "कम प्रतिनिधित्व वाले समूह के लिए model कम generalize कर सकता है और biased परिणाम दे सकता है।",
+      "expEn": "The model may generalize poorly for an underrepresented group and produce biased results.",
+      "id": "BB-20261207-25",
       "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
     }
   ]
