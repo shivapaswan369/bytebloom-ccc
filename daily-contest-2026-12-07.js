@@ -199,17 +199,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 3,
       "difficulty": "Easy",
-      "hi": "Calc में formula किस चिन्ह से शुरू होता है?",
-      "en": "Which symbol starts a formula in Calc?",
+      "hi": "Calc में किसी range में numeric cells की संख्या गिनने के लिए कौन-सा function उपयोग होता है?",
+      "en": "Which Calc function counts the numeric cells in a range?",
       "opts": [
-        "=",
-        "#",
-        "@",
-        "&"
+        "COUNT(range)",
+        "COUNTA(range)",
+        "SUM(range)",
+        "LEN(range)"
       ],
       "correct": 0,
-      "expHi": "Spreadsheet formula सामान्यतः बराबर के चिन्ह से शुरू होता है।",
-      "expEn": "A spreadsheet formula normally begins with an equals sign.",
+      "expHi": "COUNT function range में numeric values वाले cells गिनता है; COUNTA सभी non-empty cells गिनता है।",
+      "expEn": "COUNT counts cells containing numeric values in a range; COUNTA counts all non-empty cells.",
       "id": "BB-20261207-09",
       "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
