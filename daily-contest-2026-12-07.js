@@ -11,7 +11,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
   "questionCount": 25,
   "pointsPerCorrect": 1,
   "negativeMarks": 0,
-  "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs",
+  "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs",
   "sourceNotes": [
     "NIELIT CCC Revision 4 syllabus: https://www.nielit.gov.in/sites/default/files/headquarter/pdf/20231006_CCC_Revised_Syllabus.pdf",
     "NIELIT CCC candidate instructions: https://www.nielit.gov.in/sites/default/files/InstructionsCCC.pdf"
@@ -75,7 +75,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Firmware डिवाइस के हार्डवेयर को नियंत्रित करने वाले स्थायी निर्देश देता है।",
       "expEn": "Firmware provides persistent instructions that control device hardware.",
       "id": "BB-20261207-01",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 0,
@@ -92,7 +92,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "गलत input source या ढीली video cable से display नहीं दिख सकता।",
       "expEn": "A wrong input source or loose video cable can prevent a display.",
       "id": "BB-20261207-02",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 0,
@@ -109,7 +109,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "3,072 ÷ 1,024 = 3 KB।",
       "expEn": "3,072 divided by 1,024 equals 3 KB.",
       "id": "BB-20261207-03",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 1,
@@ -126,7 +126,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Alt+Tab खुले applications के बीच switch करता है।",
       "expEn": "Alt+Tab switches between open applications.",
       "id": "BB-20261207-04",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 1,
@@ -143,7 +143,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Read permission देखने/खोलने देती है, पर बदलाव की अनुमति नहीं देती।",
       "expEn": "Read permission allows viewing and opening without allowing changes.",
       "id": "BB-20261207-05",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 2,
@@ -160,7 +160,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Justified alignment text को दोनों margins के साथ align करता है।",
       "expEn": "Justified alignment aligns text with both margins.",
       "id": "BB-20261207-06",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 2,
@@ -177,7 +177,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Page Break अगला content नए पेज पर शुरू करता है।",
       "expEn": "A page break starts the following content on a new page.",
       "id": "BB-20261207-07",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 2,
@@ -194,7 +194,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Recipient list में नाम/पते जैसे fields होते हैं जो हर merged copy में बदलते हैं।",
       "expEn": "The recipient list supplies fields such as names and addresses that vary in each merged copy.",
       "id": "BB-20261207-08",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 3,
@@ -211,7 +211,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Spreadsheet formula सामान्यतः बराबर के चिन्ह से शुरू होता है।",
       "expEn": "A spreadsheet formula normally begins with an equals sign.",
       "id": "BB-20261207-09",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 3,
@@ -228,7 +228,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "$B$2 column और row दोनों को absolute बनाता है।",
       "expEn": "$B$2 makes both the column and row absolute.",
       "id": "BB-20261207-10",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 3,
@@ -245,7 +245,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "CSV का सामान्य अर्थ comma-separated values है; कुछ locales में delimiter अलग हो सकता है।",
       "expEn": "CSV commonly means comma-separated values, though delimiters can vary by locale.",
       "id": "BB-20261207-11",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 4,
@@ -261,7 +261,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "correct": 3,
       "expHi": "Slide Master समान layout और formatting को कई slides पर लागू करने में मदद करता है।",
       "id": "BB-20261207-12",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs",
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs",
       "expEn": "Slide Master applies shared layouts and formatting across multiple slides."
     },
     {
@@ -279,7 +279,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Shift+F5 current slide से slideshow शुरू करता है; F5 शुरुआत से चलाता है।",
       "expEn": "Shift+F5 starts from the current slide; F5 starts from the beginning.",
       "id": "BB-20261207-13",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 5,
@@ -296,7 +296,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "DNS domain names को संबंधित IP addresses से resolve करता है।",
       "expEn": "DNS resolves domain names to their associated IP addresses.",
       "id": "BB-20261207-14",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 5,
@@ -313,7 +313,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "TLS certificate server की पहचान और secure connection setup में मदद करता है।",
       "expEn": "A TLS certificate helps authenticate the server and establish a secure connection.",
       "id": "BB-20261207-15",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 5,
@@ -330,7 +330,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Cache में रखी अस्थायी web resources की copies हटती हैं; इससे browsing data के अन्य प्रकार जरूरी नहीं हटें।",
       "expEn": "Temporary cached copies of web resources are removed; other browsing data is not necessarily deleted.",
       "id": "BB-20261207-16",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 6,
@@ -347,7 +347,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "BCC recipients को दूसरे BCC recipients के email addresses नहीं दिखाता।",
       "expEn": "BCC does not reveal the email addresses of other BCC recipients.",
       "id": "BB-20261207-17",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 6,
@@ -364,7 +364,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "DigiLocker issuer से प्राप्त digital documents उपलब्ध करा सकता है।",
       "expEn": "DigiLocker can provide digital documents fetched from their issuers.",
       "id": "BB-20261207-18",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 7,
@@ -381,7 +381,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "UPI PIN payment authorize करने के लिए है; इसे किसी के साथ साझा नहीं करना चाहिए।",
       "expEn": "A UPI PIN authorizes payments and should not be shared.",
       "id": "BB-20261207-19",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 7,
@@ -398,7 +398,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "अनजान collect request स्वीकार न करें। UPI PIN डालना भुगतान को authorize कर सकता है।",
       "expEn": "Do not approve an unknown collect request. Entering your UPI PIN can authorize a payment.",
       "id": "BB-20261207-20",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 8,
@@ -415,7 +415,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Phishing अक्सर डर या urgency पैदा करके नकली link पर credentials मांगता है।",
       "expEn": "Phishing often creates fear or urgency to steal credentials through a fake link.",
       "id": "BB-20261207-21",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 8,
@@ -432,7 +432,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "3-2-1 में data की तीन copies, दो प्रकार के media और एक off-site copy रखी जाती है।",
       "expEn": "The 3-2-1 rule keeps three data copies, on two media types, with one off-site.",
       "id": "BB-20261207-22",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 9,
@@ -449,7 +449,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "IoT का अर्थ Internet of Things है।",
       "expEn": "IoT stands for Internet of Things.",
       "id": "BB-20261207-23",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 9,
@@ -466,7 +466,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "अलग test data से पता चलता है कि model नए examples पर कितना generalize करता है।",
       "expEn": "Separate test data shows how well a model generalizes to new examples.",
       "id": "BB-20261207-24",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
     {
       "chapter": 9,
@@ -483,7 +483,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "कम प्रतिनिधित्व वाले समूह के लिए model कम generalize कर सकता है और biased परिणाम दे सकता है।",
       "expEn": "The model may generalize poorly for an underrepresented group and produce biased results.",
       "id": "BB-20261207-25",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     }
   ]
 };
