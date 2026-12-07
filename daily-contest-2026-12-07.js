@@ -437,17 +437,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 9,
       "difficulty": "Easy",
-      "hi": "IoT का पूरा नाम क्या है?",
-      "en": "What does IoT stand for?",
+      "hi": "नए smart bulb को सुरक्षित करने के लिए कौन-सा शुरुआती कदम उचित है?",
+      "en": "Which initial step helps secure a newly installed smart bulb?",
       "opts": [
-        "Input of Technology",
-        "Interface on Telephone",
-        "Internet of Things",
-        "Information of Text"
+        "Firmware updates बंद करना / Disabling firmware updates",
+        "हर device पर वही password रखना / Reusing the same password on every device",
+        "Default password बदलना / Changing the default password",
+        "Device admin page public करना / Making the device admin page public"
       ],
       "correct": 2,
-      "expHi": "IoT का अर्थ Internet of Things है।",
-      "expEn": "IoT stands for Internet of Things.",
+      "expHi": "Default password बदलकर मजबूत unique password रखें और firmware updates चालू रखें।",
+      "expEn": "Replace the default password with a strong unique one and keep firmware updates enabled.",
       "id": "BB-20261207-23",
       "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
