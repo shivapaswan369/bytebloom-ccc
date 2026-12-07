@@ -1,0 +1,471 @@
+/* ByteBloom Daily Contest data — 7 December 2026
+ * 25 original bilingual syllabus-practice MCQs. Not official NIELIT exam questions or PYQs.
+ */
+window.BYTEBLOOM_DAILY_CONTEST = {
+  "id": "2026-12-07",
+  "date": "7 December 2026",
+  "title": "ByteBloom Daily CCC Challenge",
+  "subtitle": "Fresh bilingual practice across all 10 CCC chapters · 8 Easy · 8 Moderate · 9 Exam-level.",
+  "durationSeconds": 1800,
+  "durationLabel": "30 minutes",
+  "questionCount": 25,
+  "pointsPerCorrect": 1,
+  "negativeMarks": 0,
+  "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs",
+  "sourceNotes": [
+    "NIELIT CCC Revision 4 syllabus: https://www.nielit.gov.in/sites/default/files/headquarter/pdf/20231006_CCC_Revised_Syllabus.pdf",
+    "NIELIT CCC candidate instructions: https://www.nielit.gov.in/sites/default/files/InstructionsCCC.pdf"
+  ],
+  "syllabusUrl": "https://www.nielit.gov.in/sites/default/files/headquarter/pdf/20231006_CCC_Revised_Syllabus.pdf",
+  "chapters": [
+    {
+      "chapter": 0,
+      "count": 3
+    },
+    {
+      "chapter": 1,
+      "count": 2
+    },
+    {
+      "chapter": 2,
+      "count": 3
+    },
+    {
+      "chapter": 3,
+      "count": 3
+    },
+    {
+      "chapter": 4,
+      "count": 2
+    },
+    {
+      "chapter": 5,
+      "count": 3
+    },
+    {
+      "chapter": 6,
+      "count": 2
+    },
+    {
+      "chapter": 7,
+      "count": 2
+    },
+    {
+      "chapter": 8,
+      "count": 2
+    },
+    {
+      "chapter": 9,
+      "count": 2
+    }
+  ],
+  "questions": [
+    {
+      "chapter": 0,
+      "difficulty": "Easy",
+      "hi": "कंप्यूटर में firmware का सामान्य उद्देश्य क्या है?",
+      "en": "What is the usual purpose of firmware?",
+      "opts": [
+        "वेब पेज खोलना / Opening web pages",
+        "हार्डवेयर को निम्न-स्तरीय नियंत्रण देना / Providing low-level control for hardware",
+        "ईमेल भेजना / Sending email",
+        "फाइल compress करना / Compressing files"
+      ],
+      "correct": 1,
+      "expHi": "Firmware डिवाइस के हार्डवेयर को नियंत्रित करने वाले स्थायी निर्देश देता है।",
+      "expEn": "Firmware provides persistent instructions that control device hardware.",
+      "id": "BB-20261207-01",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 0,
+      "difficulty": "Moderate",
+      "hi": "यदि monitor पर चित्र नहीं आता लेकिन कंप्यूटर चालू है, तो सबसे पहले कौन-सी सरल जाँच उपयोगी है?",
+      "en": "If the computer is on but the monitor shows no picture, which simple check is useful first?",
+      "opts": [
+        "Monitor का input source और cable connection जाँचना / Check the monitor input source and cable connection",
+        "सभी फाइल delete करना / Delete all files",
+        "BIOS password बदलना / Change the BIOS password",
+        "Printer driver हटाना / Remove the printer driver"
+      ],
+      "correct": 0,
+      "expHi": "गलत input source या ढीली video cable से display नहीं दिख सकता।",
+      "expEn": "A wrong input source or loose video cable can prevent a display.",
+      "id": "BB-20261207-02",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 0,
+      "difficulty": "Exam-level",
+      "hi": "एक file का आकार 3,072 bytes है। Decimal KB के बजाय 1 KB = 1,024 bytes मानें तो आकार कितना होगा?",
+      "en": "A file is 3,072 bytes. Using 1 KB = 1,024 bytes, what is its size?",
+      "opts": [
+        "2 KB",
+        "3 KB",
+        "4 KB",
+        "3.5 KB"
+      ],
+      "correct": 1,
+      "expHi": "3,072 ÷ 1,024 = 3 KB।",
+      "expEn": "3,072 divided by 1,024 equals 3 KB.",
+      "id": "BB-20261207-03",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 1,
+      "difficulty": "Easy",
+      "hi": "Windows में खुले application के बीच switch करने का सामान्य shortcut क्या है?",
+      "en": "Which common shortcut switches between open applications in Windows?",
+      "opts": [
+        "Alt+Tab",
+        "Ctrl+P",
+        "Shift+F5",
+        "Ctrl+Enter"
+      ],
+      "correct": 0,
+      "expHi": "Alt+Tab खुले applications के बीच switch करता है।",
+      "expEn": "Alt+Tab switches between open applications.",
+      "id": "BB-20261207-04",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 1,
+      "difficulty": "Moderate",
+      "hi": "किसी folder को केवल पढ़ने योग्य साझा करना हो तो कौन-सी permission दें?",
+      "en": "Which permission should be granted when a folder must be shared as read-only?",
+      "opts": [
+        "Full control",
+        "Modify",
+        "Read",
+        "Owner"
+      ],
+      "correct": 2,
+      "expHi": "Read permission देखने/खोलने देती है, पर बदलाव की अनुमति नहीं देती।",
+      "expEn": "Read permission allows viewing and opening without allowing changes.",
+      "id": "BB-20261207-05",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 2,
+      "difficulty": "Easy",
+      "hi": "Writer में paragraph के दोनों किनारों को सीधा करने वाला alignment कौन-सा है?",
+      "en": "Which Writer alignment makes both paragraph edges even?",
+      "opts": [
+        "Left",
+        "Right",
+        "Center",
+        "Justified"
+      ],
+      "correct": 3,
+      "expHi": "Justified alignment text को दोनों margins के साथ align करता है।",
+      "expEn": "Justified alignment aligns text with both margins.",
+      "id": "BB-20261207-06",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 2,
+      "difficulty": "Moderate",
+      "hi": "किसी लंबे document में अलग-अलग chapters को नए पेज से शुरू करना हो तो क्या उपयोग करें?",
+      "en": "What should be used to start each chapter of a long document on a new page?",
+      "opts": [
+        "Repeated spaces",
+        "Page Break",
+        "Text highlight",
+        "Word Count"
+      ],
+      "correct": 1,
+      "expHi": "Page Break अगला content नए पेज पर शुरू करता है।",
+      "expEn": "A page break starts the following content on a new page.",
+      "id": "BB-20261207-07",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 2,
+      "difficulty": "Exam-level",
+      "hi": "Mail Merge में recipient list का मुख्य काम क्या है?",
+      "en": "What is the main role of a recipient list in Mail Merge?",
+      "opts": [
+        "हर copy का page colour तय करना / Set the page colour of every copy",
+        "एक document को PDF में बदलना / Convert a document to PDF",
+        "हर recipient के लिए अलग data भरना / Supply individual data for each recipient",
+        "Spelling errors हटाना / Remove spelling errors"
+      ],
+      "correct": 2,
+      "expHi": "Recipient list में नाम/पते जैसे fields होते हैं जो हर merged copy में बदलते हैं।",
+      "expEn": "The recipient list supplies fields such as names and addresses that vary in each merged copy.",
+      "id": "BB-20261207-08",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 3,
+      "difficulty": "Easy",
+      "hi": "Calc में formula किस चिन्ह से शुरू होता है?",
+      "en": "Which symbol starts a formula in Calc?",
+      "opts": [
+        "=",
+        "#",
+        "@",
+        "&"
+      ],
+      "correct": 0,
+      "expHi": "Spreadsheet formula सामान्यतः बराबर के चिन्ह से शुरू होता है।",
+      "expEn": "A spreadsheet formula normally begins with an equals sign.",
+      "id": "BB-20261207-09",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 3,
+      "difficulty": "Moderate",
+      "hi": "किसी formula को नीचे copy करते समय cell B2 को स्थिर रखना हो तो सही reference क्या है?",
+      "en": "Which reference keeps cell B2 fixed when a formula is copied downward?",
+      "opts": [
+        "B2",
+        "$B$2",
+        "B$",
+        "$2B"
+      ],
+      "correct": 1,
+      "expHi": "$B$2 column और row दोनों को absolute बनाता है।",
+      "expEn": "$B$2 makes both the column and row absolute.",
+      "id": "BB-20261207-10",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 3,
+      "difficulty": "Exam-level",
+      "hi": "CSV file में सामान्यतः records के fields किससे अलग किए जाते हैं?",
+      "en": "What commonly separates fields in a CSV file?",
+      "opts": [
+        "Slashes",
+        "Colons",
+        "Commas",
+        "Asterisks"
+      ],
+      "correct": 2,
+      "expHi": "CSV का सामान्य अर्थ comma-separated values है; कुछ locales में delimiter अलग हो सकता है।",
+      "expEn": "CSV commonly means comma-separated values, though delimiters can vary by locale.",
+      "id": "BB-20261207-11",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 4,
+      "difficulty": "Easy",
+      "hi": "Presentation में सभी slides पर समान design लागू करने के लिए कौन-सी सुविधा उपयोगी है?",
+      "en": "Which feature helps apply a consistent design across presentation slides?",
+      "opts": [
+        "Slide Master",
+        "Spell Check",
+        "Mail Merge",
+        "Track Changes"
+      ],
+      "correct": 0,
+      "expHi": "Slide Master مشترک layout और formatting کو متعدد slides پر लागू کرتا ہے۔",
+      "id": "BB-20261207-12",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 4,
+      "difficulty": "Moderate",
+      "hi": "Slide Show को वर्तमान slide से शुरू करने के लिए PowerPoint में सामान्य shortcut क्या है?",
+      "en": "Which common PowerPoint shortcut starts the slide show from the current slide?",
+      "opts": [
+        "F5",
+        "Shift+F5",
+        "Ctrl+M",
+        "Alt+F4"
+      ],
+      "correct": 1,
+      "expHi": "Shift+F5 current slide से slideshow शुरू करता है; F5 शुरुआत से चलाता है।",
+      "expEn": "Shift+F5 starts from the current slide; F5 starts from the beginning.",
+      "id": "BB-20261207-13",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 5,
+      "difficulty": "Easy",
+      "hi": "वेब पते में domain name को IP address में बदलने वाली सेवा कौन-सी है?",
+      "en": "Which service translates a domain name into an IP address?",
+      "opts": [
+        "FTP",
+        "SMTP",
+        "DNS",
+        "PDF"
+      ],
+      "correct": 2,
+      "expHi": "DNS domain names को संबंधित IP addresses से resolve करता है।",
+      "expEn": "DNS resolves domain names to their associated IP addresses.",
+      "id": "BB-20261207-14",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 5,
+      "difficulty": "Moderate",
+      "hi": "HTTPS में certificate मुख्यतः किसकी पहचान सत्यापित करने में मदद करता है?",
+      "en": "What does a certificate in HTTPS mainly help verify?",
+      "opts": [
+        "Website/server identity",
+        "User's typing speed",
+        "Computer's battery health",
+        "File size"
+      ],
+      "correct": 0,
+      "expHi": "TLS certificate server की पहचान और secure connection setup में मदद करता है।",
+      "expEn": "A TLS certificate helps authenticate the server and establish a secure connection.",
+      "id": "BB-20261207-15",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 5,
+      "difficulty": "Exam-level",
+      "hi": "Browser cache साफ करने पर सामान्यतः क्या हटता है?",
+      "en": "What is generally removed when browser cache is cleared?",
+      "opts": [
+        "Saved files from Downloads",
+        "Temporary copies of web resources",
+        "All email accounts",
+        "Operating system files"
+      ],
+      "correct": 1,
+      "expHi": "Cache में रखी अस्थायी web resources की copies हटती हैं; इससे browsing data के अन्य प्रकार जरूरी नहीं हटें।",
+      "expEn": "Temporary cached copies of web resources are removed; other browsing data is not necessarily deleted.",
+      "id": "BB-20261207-16",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 6,
+      "difficulty": "Easy",
+      "hi": "Email में BCC field का उपयोग क्यों किया जाता है?",
+      "en": "Why is the BCC field used in email?",
+      "opts": [
+        "सभी recipients को एक-दूसरे के पते दिखाने के लिए / To show every recipient all addresses",
+        "Recipients के पते एक-दूसरे से छिपाने के लिए / To hide recipients' addresses from one another",
+        "Attachment compress करने के लिए / To compress attachments",
+        "Message encrypt करने के लिए / To encrypt the message"
+      ],
+      "correct": 1,
+      "expHi": "BCC recipients को दूसरे BCC recipients के email addresses नहीं दिखाता।",
+      "expEn": "BCC does not reveal the email addresses of other BCC recipients.",
+      "id": "BB-20261207-17",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 6,
+      "difficulty": "Moderate",
+      "hi": "DigiLocker में जारी किए गए दस्तावेज़ का लाभ क्या है?",
+      "en": "What is a benefit of a document issued through DigiLocker?",
+      "opts": [
+        "डिजिटल रूप में उपलब्ध प्रामाणिक दस्तावेज़ / Access to an authentic document in digital form",
+        "हर दस्तावेज़ को public करना / Making every document public",
+        "पासवर्ड की जरूरत खत्म करना / Eliminating passwords",
+        "Internet के बिना हर सेवा चलाना / Making every service work without internet"
+      ],
+      "correct": 0,
+      "expHi": "DigiLocker issuer से प्राप्त digital documents उपलब्ध करा सकता है।",
+      "expEn": "DigiLocker can provide digital documents fetched from their issuers.",
+      "id": "BB-20261207-18",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 7,
+      "difficulty": "Easy",
+      "hi": "UPI PIN किसे बताना चाहिए?",
+      "en": "To whom should you disclose your UPI PIN?",
+      "opts": [
+        "Bank caller को / A bank caller",
+        "Merchant को / A merchant",
+        "किसी को नहीं / Nobody",
+        "Payment screenshot मांगने वाले को / Anyone asking for a payment screenshot"
+      ],
+      "correct": 2,
+      "expHi": "UPI PIN payment authorize करने के लिए है; इसे किसी के साथ साझा नहीं करना चाहिए।",
+      "expEn": "A UPI PIN authorizes payments and should not be shared.",
+      "id": "BB-20261207-19",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 7,
+      "difficulty": "Moderate",
+      "hi": "UPI में पैसे प्राप्त करने के लिए सामान्यतः क्या करना पड़ता है?",
+      "en": "What is generally required to receive money through UPI?",
+      "opts": [
+        "अपने UPI PIN से collect request approve करना / Approve a collect request with your UPI PIN",
+        "किसी अनजान QR पर PIN डालना / Enter the PIN on an unknown QR",
+        "प्राप्तकर्ता को OTP बताना / Tell the recipient an OTP",
+        "अपने खाते का password भेजना / Send the account password"
+      ],
+      "correct": 0,
+      "expHi": "पैसा प्राप्त करने के लिए UPI PIN डालने की जरूरत नहीं होती; PIN डालना debit/authorization कर सकता है।",
+      "expEn": "Receiving money does not require entering a UPI PIN; entering it can authorize a debit.",
+      "id": "BB-20261207-20",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 8,
+      "difficulty": "Easy",
+      "hi": "Phishing संदेश का सामान्य संकेत क्या है?",
+      "en": "What is a common sign of a phishing message?",
+      "opts": [
+        "अचानक urgency और संदिग्ध login link / Unexpected urgency and a suspicious login link",
+        "पहचानी हुई official app में manual login / Manually logging in through a known official app",
+        "अपना browser update करना / Updating your browser",
+        "Offline document print करना / Printing an offline document"
+      ],
+      "correct": 0,
+      "expHi": "Phishing अक्सर डर या urgency पैदा करके नकली link पर credentials मांगता है।",
+      "expEn": "Phishing often creates fear or urgency to steal credentials through a fake link.",
+      "id": "BB-20261207-21",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 8,
+      "difficulty": "Moderate",
+      "hi": "3-2-1 backup rule का सही अर्थ क्या है?",
+      "en": "What is the correct meaning of the 3-2-1 backup rule?",
+      "opts": [
+        "3 passwords, 2 users, 1 computer",
+        "3 copies, 2 different media, 1 off-site copy",
+        "3 folders, 2 files, 1 printer",
+        "3 updates, 2 scans, 1 restart"
+      ],
+      "correct": 1,
+      "expHi": "3-2-1 में data की तीन copies, दो प्रकार के media और एक off-site copy रखी जाती है।",
+      "expEn": "The 3-2-1 rule keeps three data copies, on two media types, with one off-site.",
+      "id": "BB-20261207-22",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 9,
+      "difficulty": "Easy",
+      "hi": "IoT का पूरा नाम क्या है?",
+      "en": "What does IoT stand for?",
+      "opts": [
+        "Internet of Things",
+        "Input of Technology",
+        "Interface on Telephone",
+        "Information of Text"
+      ],
+      "correct": 0,
+      "expHi": "IoT का अर्थ Internet of Things है।",
+      "expEn": "IoT stands for Internet of Things.",
+      "id": "BB-20261207-23",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    },
+    {
+      "chapter": 9,
+      "difficulty": "Moderate",
+      "hi": "AI में training data और test data अलग रखने का मुख्य कारण क्या है?",
+      "en": "Why are training data and test data kept separate in AI?",
+      "opts": [
+        "Model को केवल एक बार चलाने के लिए / To run the model only once",
+        "Unseen data पर performance का निष्पक्ष आकलन करने के लिए / To assess performance fairly on unseen data",
+        "Dataset का आकार छिपाने के लिए / To hide dataset size",
+        "Labels को हटाने के लिए / To remove labels"
+      ],
+      "correct": 1,
+      "expHi": "अलग test data से पता चलता है कि model नए examples पर कितना generalize करता है।",
+      "expEn": "Separate test data shows how well a model generalizes to new examples.",
+      "id": "BB-20261207-24",
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+    }
+  ]
+};
