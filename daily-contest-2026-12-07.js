@@ -261,7 +261,8 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "correct": 0,
       "expHi": "Slide Master समान layout और formatting को कई slides पर लागू करने में मदद करता है।",
       "id": "BB-20261207-12",
-      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs"
+      "sourceLabel": "Original syllabus-based practice · not official NIELIT exam questions or PYQs",
+      "expEn": "Slide Master applies shared layouts and formatting across multiple slides."
     },
     {
       "chapter": 4,
@@ -418,7 +419,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 8,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "3-2-1 backup rule का सही अर्थ क्या है?",
       "en": "What is the correct meaning of the 3-2-1 backup rule?",
       "opts": [
