@@ -80,8 +80,8 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 0,
       "difficulty": "Easy",
-      "hi": "एक byte में कितने bits होते हैं?",
-      "en": "How many bits are in one byte?",
+      "hi": "Hexadecimal में decimal 15 को कौन-सा digit दर्शाता है?",
+      "en": "Which hexadecimal digit represents decimal 15?",
       "opts": [
         "8",
         "4",
