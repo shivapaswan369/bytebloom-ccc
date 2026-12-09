@@ -114,17 +114,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 1,
       "difficulty": "Easy",
-      "hi": "Windows में चुनी हुई फाइल का नाम बदलने की सामान्य shortcut key कौन-सी है?",
-      "en": "Which common shortcut renames a selected file in Windows?",
+      "hi": "Windows में बंद न हुई फाइल को हटाने से पहले कौन-सा स्थान उसे अस्थायी रूप से रखता है?",
+      "en": "Which Windows location temporarily holds files after they are deleted normally?",
       "opts": [
-        "F2",
-        "F1",
-        "F5",
-        "F12"
+        "Recycle Bin / रीसायकल बिन",
+        "Taskbar / टास्कबार",
+        "Clipboard / क्लिपबोर्ड",
+        "Control Panel / कंट्रोल पैनल"
       ],
       "correct": 0,
-      "expHi": "F2 चुनी हुई फाइल या folder का नाम बदलता है।",
-      "expEn": "F2 renames the selected file or folder.",
+      "expHi": "सामान्य delete के बाद फाइल Recycle Bin में जा सकती है, जहाँ से restore या permanently delete किया जा सकता है।",
+      "expEn": "A normal delete may move a file to the Recycle Bin, where it can be restored or permanently deleted.",
       "id": "BB-20261209-04",
       "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
