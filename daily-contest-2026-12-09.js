@@ -148,17 +148,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 2,
       "difficulty": "Easy",
-      "hi": "Writer में वर्तनी जाँचने के लिए कौन-सा feature है?",
-      "en": "Which Writer feature checks spelling?",
+      "hi": "Writer में edits को record करके accept या reject करने के लिए कौन-सा feature है?",
+      "en": "Which Writer feature records edits so reviewers can accept or reject them?",
       "opts": [
-        "Spell Check / वर्तनी जाँच",
-        "Mail Merge / मेल मर्ज",
         "Track Changes / बदलाव ट्रैक",
-        "Word Count / शब्द गणना"
+        "Word Count / शब्द गणना",
+        "Page Zoom / पेज ज़ूम",
+        "AutoCorrect / स्वतः सुधार"
       ],
       "correct": 0,
-      "expHi": "Spell Check संभावित spelling errors दिखाता है।",
-      "expEn": "Spell Check identifies possible spelling errors.",
+      "expHi": "Track Changes दस्तावेज़ में किए गए edits को review के लिए record करता है।",
+      "expEn": "Track Changes records document edits for later review.",
       "id": "BB-20261209-06",
       "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
@@ -284,17 +284,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 5,
       "difficulty": "Moderate",
-      "hi": "DNS का मुख्य काम क्या है?",
-      "en": "What is the main job of DNS?",
+      "hi": "URL का मुख्य काम क्या है?",
+      "en": "What does a URL identify on the web?",
       "opts": [
-        "Files encrypt करना / Encrypt files",
-        "Email attach करना / Attach email",
-        "Domain name को IP address में resolve करना / Resolve a domain name to an IP address",
-        "Screen record करना / Record screen"
+        "केवल computer का serial number / Only a computer serial number",
+        "किसी resource का web address / The web address of a resource",
+        "Wi-Fi password / वाई-फाई पासवर्ड",
+        "Printer driver / प्रिंटर ड्राइवर"
       ],
-      "correct": 2,
-      "expHi": "DNS domain names के अनुरूप IP addresses खोजता है।",
-      "expEn": "DNS resolves domain names to IP addresses.",
+      "correct": 1,
+      "expHi": "URL web पर किसी resource का पता बताता है।",
+      "expEn": "A URL identifies the address of a resource on the web.",
       "id": "BB-20261209-14",
       "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
@@ -352,17 +352,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 7,
       "difficulty": "Exam-level",
-      "hi": "UPI PIN कब दर्ज करना चाहिए?",
-      "en": "When should you enter a UPI PIN?",
+      "hi": "अनजान व्यक्ति से आया UPI collect request दिखे तो सुरक्षित कदम क्या है?",
+      "en": "What is the safe response to an unexpected UPI collect request from an unknown person?",
       "opts": [
-        "पैसे receive करने के लिए हर बार / Every time to receive money",
-        "अजनबी के कहने पर / When a stranger asks",
-        "Payment authorize करते समय / When authorizing a payment",
-        "SMS पढ़ने के लिए / To read an SMS"
+        "तुरंत PIN डालना / Enter the PIN immediately",
+        "Request को approve करना / Approve the request",
+        "Request decline करना और संदिग्ध व्यक्ति को block/report करना / Decline it and block or report the sender",
+        "OTP साझा करना / Share an OTP"
       ],
       "correct": 2,
-      "expHi": "UPI PIN payment authorize करने के लिए है; पैसे पाने के लिए PIN नहीं देना पड़ता।",
-      "expEn": "A UPI PIN authorizes a payment; receiving money does not require sharing it.",
+      "expHi": "अनजान collect request approve न करें; उसे decline करें और जरूरत पर report करें।",
+      "expEn": "Do not approve an unknown collect request; decline it and report it if needed.",
       "id": "BB-20261209-18",
       "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
@@ -420,17 +420,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 9,
       "difficulty": "Exam-level",
-      "hi": "IoT का पूरा नाम क्या है?",
-      "en": "What does IoT stand for?",
+      "hi": "IoT device में sensor का सामान्य काम क्या है?",
+      "en": "What is the usual role of a sensor in an IoT device?",
       "opts": [
-        "Input of Technology / इनपुट ऑफ टेक्नोलॉजी",
-        "Internal Online Transfer / इंटरनल ऑनलाइन ट्रांसफर",
-        "Interface of Text / इंटरफेस ऑफ टेक्स्ट",
-        "Internet of Things / इंटरनेट ऑफ थिंग्स"
+        "पर्यावरण से माप या संकेत लेना / Capture measurements or signals from the environment",
+        "Bank transfer approve करना / Approve a bank transfer",
+        "Document print करना / Print a document",
+        "Browser history delete करना / Delete browser history"
       ],
-      "correct": 3,
-      "expHi": "IoT internet से जुड़े physical devices के network को कहते हैं।",
-      "expEn": "IoT refers to networks of physical devices connected to the internet.",
+      "correct": 0,
+      "expHi": "Sensor तापमान, गति या प्रकाश जैसे physical signals माप सकता है।",
+      "expEn": "A sensor can measure physical signals such as temperature, motion or light.",
       "id": "BB-20261209-22",
       "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
