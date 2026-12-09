@@ -288,11 +288,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What does a URL identify on the web?",
       "opts": [
         "केवल computer का serial number / Only a computer serial number",
-        "किसी resource का web address / The web address of a resource",
         "Wi-Fi password / वाई-फाई पासवर्ड",
+        "किसी resource का web address / The web address of a resource",
         "Printer driver / प्रिंटर ड्राइवर"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "URL web पर किसी resource का पता बताता है।",
       "expEn": "A URL identifies the address of a resource on the web.",
       "id": "BB-20261209-14",
@@ -423,12 +423,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "IoT device में sensor का सामान्य काम क्या है?",
       "en": "What is the usual role of a sensor in an IoT device?",
       "opts": [
-        "पर्यावरण से माप या संकेत लेना / Capture measurements or signals from the environment",
         "Bank transfer approve करना / Approve a bank transfer",
         "Document print करना / Print a document",
-        "Browser history delete करना / Delete browser history"
+        "Browser history delete करना / Delete browser history",
+        "पर्यावरण से माप या संकेत लेना / Capture measurements or signals from the environment"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Sensor तापमान, गति या प्रकाश जैसे physical signals माप सकता है।",
       "expEn": "A sensor can measure physical signals such as temperature, motion or light.",
       "id": "BB-20261209-22",
