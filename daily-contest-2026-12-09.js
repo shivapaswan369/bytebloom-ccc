@@ -131,17 +131,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 1,
       "difficulty": "Easy",
-      "hi": "Safe Mode किस काम में उपयोगी है?",
-      "en": "When is Safe Mode useful?",
+      "hi": "Windows में किसी app की microphone अनुमति कहाँ जाँची जा सकती है?",
+      "en": "Where can a Windows user review an app’s microphone permission?",
       "opts": [
-        "सीमित drivers के साथ समस्या पहचानने में / Troubleshooting with limited drivers",
-        "Fonts डाउनलोड करने में / Downloading fonts",
-        "वीडियो export करने में / Exporting video",
-        "Disk encrypt करने में / Encrypting a disk"
+        "Privacy settings / प्राइवेसी सेटिंग्स",
+        "Recycle Bin / रीसायकल बिन",
+        "Print queue / प्रिंट कतार",
+        "Screen saver menu / स्क्रीन सेवर मेन्यू"
       ],
       "correct": 0,
-      "expHi": "Safe Mode सीमित आवश्यक components के साथ boot होकर troubleshooting में मदद करता है।",
-      "expEn": "Safe Mode boots with limited components to aid troubleshooting.",
+      "expHi": "Windows की Privacy settings में apps की microphone access अनुमति देखी और नियंत्रित की जा सकती है।",
+      "expEn": "Windows Privacy settings let users review and control app microphone access.",
       "id": "BB-20261209-05",
       "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     },
