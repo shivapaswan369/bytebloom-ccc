@@ -71,11 +71,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Which Windows utility is useful for closing an unresponsive application?",
       "opts": [
         "Disk Cleanup",
-        "Task Manager",
         "Character Map",
-        "Magnifier"
+        "Magnifier",
+        "Task Manager"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Task Manager से unresponsive app चुनकर End task किया जा सकता है।",
       "expEn": "Task Manager lets you select an unresponsive app and choose End task.",
       "id": "BB-20261210-04",
@@ -87,12 +87,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "LibreOffice Writer document का सामान्य native file extension कौन-सा है?",
       "en": "Which is the usual native file extension for a LibreOffice Writer document?",
       "opts": [
+        ".odt",
         ".ods",
         ".odp",
-        ".odt",
         ".odb"
       ],
-      "correct": 2,
+      "correct": 0,
       "expHi": "Writer का सामान्य OpenDocument Text extension .odt है।",
       "expEn": "The usual OpenDocument Text extension for Writer is .odt.",
       "id": "BB-20261210-05",
@@ -104,12 +104,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Windows में file की Properties खोलने का सामान्य तरीका क्या है?",
       "en": "What is a common way to open a file's Properties in Windows?",
       "opts": [
-        "File पर right-click करके Properties चुनना / Right-click the file and choose Properties",
         "File को दो बार rename करना / Rename the file twice",
+        "File पर right-click करके Properties चुनना / Right-click the file and choose Properties",
         "Taskbar पर volume खोलना / Open volume from the taskbar",
         "Recycle Bin खाली करना / Empty the Recycle Bin"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Context menu में Properties file का type, location, size और अन्य details दिखाता है।",
       "expEn": "The Properties command in the context menu shows a file's type, location, size and other details.",
       "id": "BB-20261210-06",
@@ -139,11 +139,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What does Ctrl+H commonly open in Writer?",
       "opts": [
         "Print Preview",
-        "Find and Replace",
         "Save As",
-        "Page Zoom"
+        "Page Zoom",
+        "Find and Replace"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Find and Replace से document में text खोजकर दूसरे text से बदला जा सकता है।",
       "expEn": "Find and Replace searches for text in a document and substitutes other text.",
       "id": "BB-20261210-08",
@@ -155,12 +155,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Writer की table में दो adjacent cells को एक cell बनाने के लिए कौन-सी क्रिया चुनेंगे?",
       "en": "Which action combines two adjacent cells into one cell in a Writer table?",
       "opts": [
+        "Merge Cells",
         "Split Cells",
         "Distribute Rows",
-        "Merge Cells",
         "Repeat Header"
       ],
-      "correct": 2,
+      "correct": 0,
       "expHi": "Merge Cells चुने हुए adjacent cells को एक cell में जोड़ता है।",
       "expEn": "Merge Cells combines the selected adjacent cells into one cell.",
       "id": "BB-20261210-09",
@@ -172,12 +172,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Calc में data को A से Z क्रम में लगाने के लिए कौन-सी सुविधा उपयोग होगी?",
       "en": "Which Calc feature arranges text data from A to Z?",
       "opts": [
-        "Sort Ascending",
         "Freeze Rows",
+        "Sort Ascending",
         "Goal Seek",
         "Protect Sheet"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Sort Ascending text को alphabetical ascending order में व्यवस्थित करता है।",
       "expEn": "Sort Ascending arranges text in alphabetical ascending order.",
       "id": "BB-20261210-10",
@@ -190,11 +190,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What would you use in Calc to keep the top row visible while scrolling?",
       "opts": [
         "AutoCorrect",
-        "Freeze Rows",
         "Data Validation",
+        "Freeze Rows",
         "Find All"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "Freeze Rows चुनी हुई शीर्ष rows को scroll के दौरान स्थिर रखता है।",
       "expEn": "Freeze Rows keeps selected top rows visible while scrolling.",
       "id": "BB-20261210-11",
@@ -208,10 +208,10 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "opts": [
         "COUNT",
         "COUNTA",
-        "COUNTBLANK",
-        "SUM"
+        "SUM",
+        "COUNTBLANK"
       ],
-      "correct": 2,
+      "correct": 3,
       "expHi": "COUNTBLANK दिए गए range में खाली cells की संख्या लौटाता है।",
       "expEn": "COUNTBLANK returns the number of empty cells in a specified range.",
       "id": "BB-20261210-12",
@@ -275,11 +275,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What is commonly used around a phrase to search for that exact phrase in a search engine?",
       "opts": [
         "Square brackets [ ]",
-        "Quotation marks \" \"",
         "Curly braces { }",
-        "Angle brackets < >"
+        "Angle brackets < >",
+        "Quotation marks \" \""
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Quotation marks exact phrase search में मदद करते हैं।",
       "expEn": "Quotation marks help search for an exact phrase.",
       "id": "BB-20261210-16",
@@ -291,12 +291,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "जब आप अपने computer से website पर photo भेजते हैं, तो यह प्रक्रिया क्या कहलाती है?",
       "en": "What is the process called when you send a photo from your computer to a website?",
       "opts": [
+        "Uploading",
         "Downloading",
         "Browsing",
-        "Uploading",
         "Streaming"
       ],
-      "correct": 2,
+      "correct": 0,
       "expHi": "अपने device से remote server पर file भेजना uploading कहलाता है।",
       "expEn": "Sending a file from your device to a remote server is uploading.",
       "id": "BB-20261210-17",
@@ -308,12 +308,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Email signature का सामान्य उपयोग क्या है?",
       "en": "What is the common purpose of an email signature?",
       "opts": [
-        "हर message के अंत में नाम और contact details जोड़ना / Add a name and contact details at the end of messages",
         "Email को automatically translate करना / Automatically translate email",
+        "हर message के अंत में नाम और contact details जोड़ना / Add a name and contact details at the end of messages",
         "Attachment को virus-free प्रमाणित करना / Certify an attachment as virus-free",
         "Inbox को archive करना / Archive the inbox"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Signature email के अंत में पहचान या contact information जोड़ता है।",
       "expEn": "A signature adds identification or contact information at the end of an email.",
       "id": "BB-20261210-18",
@@ -342,12 +342,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "AEPS transaction में customer की पहचान के लिए सामान्यतः किसका उपयोग होता है?",
       "en": "What is commonly used to identify a customer in an AEPS transaction?",
       "opts": [
-        "Aadhaar number with biometric authentication",
         "Vehicle registration only",
         "Email password only",
-        "Social media username"
+        "Social media username",
+        "Aadhaar number with biometric authentication"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "AEPS Aadhaar-enabled banking service है जिसमें biometric authentication उपयोग हो सकता है।",
       "expEn": "AEPS is an Aadhaar-enabled banking service that can use biometric authentication.",
       "id": "BB-20261210-20",
@@ -359,12 +359,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Digital payment की शिकायत करते समय transaction reference number क्यों उपयोगी है?",
       "en": "Why is a transaction reference number useful when reporting a digital-payment problem?",
       "opts": [
-        "यह phone का model बताता है / It identifies the phone model",
         "यह संबंधित transaction को trace करने में मदद करता है / It helps identify and trace the relevant transaction",
+        "यह phone का model बताता है / It identifies the phone model",
         "यह UPI PIN बदल देता है / It changes the UPI PIN",
         "यह bank account बंद करता है / It closes the bank account"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "Reference number support team को सही transaction खोजने में मदद करता है।",
       "expEn": "A reference number helps the support team locate the specific transaction.",
       "id": "BB-20261210-21",
@@ -377,11 +377,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What is the main job of a firewall?",
       "opts": [
         "Screen brightness बढ़ाना / Increase screen brightness",
-        "Files को rename करना / Rename files",
         "Network traffic को rules के अनुसार allow या block करना / Allow or block network traffic according to rules",
+        "Files को rename करना / Rename files",
         "Keyboard language बदलना / Change keyboard language"
       ],
-      "correct": 2,
+      "correct": 1,
       "expHi": "Firewall network traffic को configured security rules के आधार पर filter करता है।",
       "expEn": "A firewall filters network traffic according to configured security rules.",
       "id": "BB-20261210-22",
@@ -394,11 +394,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Which is an example of a second factor in two-factor authentication?",
       "opts": [
         "वही password दोबारा लिखना / Entering the same password again",
-        "अलग device पर authenticator code / An authenticator code on a separate device",
         "Username को uppercase करना / Changing the username to uppercase",
+        "अलग device पर authenticator code / An authenticator code on a separate device",
         "Browser zoom बदलना / Changing browser zoom"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "Authenticator code possession factor का उदाहरण हो सकता है; यह password से अलग factor है।",
       "expEn": "An authenticator code can be a possession factor, distinct from the password.",
       "id": "BB-20261210-23",
@@ -412,10 +412,10 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "opts": [
         "एक local keyboard driver / A local keyboard driver",
         "बिना network वाला calculator / An offline calculator",
-        "Browser से उपयोग की जाने वाली hosted email service / A hosted email service accessed through a browser",
-        "एक physical USB cable / A physical USB cable"
+        "एक physical USB cable / A physical USB cable",
+        "Browser से उपयोग की जाने वाली hosted email service / A hosted email service accessed through a browser"
       ],
-      "correct": 2,
+      "correct": 3,
       "expHi": "SaaS में provider hosted software को internet के माध्यम से उपयोग करने देता है।",
       "expEn": "With SaaS, a provider makes hosted software available over the internet.",
       "id": "BB-20261210-24",
@@ -427,12 +427,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "AI system के training data में किसी क्षेत्र या समूह का पर्याप्त प्रतिनिधित्व न हो, तो क्या जोखिम बढ़ता है?",
       "en": "What risk increases when an AI system's training data poorly represents a region or group?",
       "opts": [
+        "कुछ समूहों के लिए कम सटीक या पक्षपाती परिणाम / Less accurate or biased results for some groups",
         "Model का file extension बदलना / Changing the model's file extension",
         "Keyboard की latency बढ़ना / Increasing keyboard latency",
-        "Printer का paper jam / Causing a printer paper jam",
-        "कुछ समूहों के लिए कम सटीक या पक्षपाती परिणाम / Less accurate or biased results for some groups"
+        "Printer का paper jam / Causing a printer paper jam"
       ],
-      "correct": 3,
+      "correct": 0,
       "expHi": "अपर्याप्त प्रतिनिधित्व model की accuracy और fairness को प्रभावित कर सकता है।",
       "expEn": "Poor representation can affect a model's accuracy and fairness.",
       "id": "BB-20261210-25",
