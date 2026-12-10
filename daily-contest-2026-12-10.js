@@ -438,5 +438,52 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "id": "BB-20261210-25",
       "sourceLabel": "Official syllabus practice · original bilingual questions; not official NIELIT exam questions or PYQs"
     }
+  ],
+  "sourceNotes": [
+    "NIELIT CCC Revision 4 syllabus: https://www.nielit.gov.in/sites/default/files/headquarter/pdf/20231006_CCC_Revised_Syllabus.pdf",
+    "NIELIT CCC candidate instructions: https://www.nielit.gov.in/sites/default/files/InstructionsCCC.pdf"
+  ],
+  "syllabusUrl": "https://www.nielit.gov.in/sites/default/files/headquarter/pdf/20231006_CCC_Revised_Syllabus.pdf",
+  "chapters": [
+    {
+      "chapter": 0,
+      "count": 3
+    },
+    {
+      "chapter": 1,
+      "count": 3
+    },
+    {
+      "chapter": 2,
+      "count": 3
+    },
+    {
+      "chapter": 3,
+      "count": 3
+    },
+    {
+      "chapter": 4,
+      "count": 3
+    },
+    {
+      "chapter": 5,
+      "count": 2
+    },
+    {
+      "chapter": 6,
+      "count": 2
+    },
+    {
+      "chapter": 7,
+      "count": 2
+    },
+    {
+      "chapter": 8,
+      "count": 2
+    },
+    {
+      "chapter": 9,
+      "count": 2
+    }
   ]
 };
