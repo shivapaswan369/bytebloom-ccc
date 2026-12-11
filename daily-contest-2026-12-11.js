@@ -5,7 +5,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
   "id": "2026-12-11",
   "date": "11 December 2026",
   "title": "ByteBloom Daily CCC Challenge",
-  "subtitle": "Fresh bilingual practice across all 10 CCC chapters · 9 Normal · 10 Medium · 6 Hard.",
+  "subtitle": "Fresh bilingual practice across all 10 CCC chapters · 11 Normal · 8 Medium · 6 Hard.",
   "durationSeconds": 1800,
   "durationLabel": "30 minutes",
   "questionCount": 25,
@@ -229,7 +229,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
         "60"
       ],
       "expHi": 2,
-      "expEn": "12 को 5 से भाग देने पर शेष 2? Wait: 12 = 5×2 + 2; result 2.",
+      "expEn": "12 को 5 से भाग देने पर शेष 2 होता है: 12 = 5×2 + 2।",
       "id": "BB-20261211-12",
       "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
     },
