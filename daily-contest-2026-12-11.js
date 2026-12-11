@@ -11,7 +11,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
   "questionCount": 25,
   "pointsPerCorrect": 1,
   "negativeMarks": 0,
-  "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ",
+  "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ",
   "chapters": [
     0,
     1,
@@ -35,16 +35,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "कंप्यूटर में डेटा को स्थायी रूप से रखने के लिए कौन-सा storage उपयुक्त है?",
       "en": "Which storage is suitable for keeping data persistently?",
       "opts": [
-        "RAM",
-        "CPU cache",
         "SSD",
+        "CPU cache",
+        "RAM",
         "Register"
       ],
-      "correct": 2,
+      "correct": 0,
       "expHi": "SSD non-volatile storage है; power off होने पर भी data बना रहता है।",
       "expEn": "Normal",
       "id": "BB-20261211-01",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 0,
@@ -61,7 +61,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Processor clock frequency सामान्यतः GHz या MHz में बताई जाती है।",
       "expEn": "Normal",
       "id": "BB-20261211-02",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 0,
@@ -69,16 +69,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "यदि binary संख्या 1101 है, तो उसका decimal मान क्या है?",
       "en": "What is the decimal value of binary 1101?",
       "opts": [
-        "11",
-        "12",
         "13",
+        "12",
+        "11",
         "14"
       ],
-      "correct": 2,
+      "correct": 0,
       "expHi": "1101₂ = 8 + 4 + 0 + 1 = 13।",
       "expEn": "Medium",
       "id": "BB-20261211-03",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 1,
@@ -86,16 +86,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Windows में किसी file को बिना Recycle Bin में भेजे स्थायी रूप से delete करने का सामान्य shortcut क्या है?",
       "en": "Which common Windows shortcut permanently deletes a selected file without sending it to Recycle Bin?",
       "opts": [
-        "Ctrl+D",
         "Shift+Delete",
+        "Ctrl+D",
         "Alt+F4",
         "Ctrl+Z"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "Shift+Delete सामान्यतः Recycle Bin bypass करके delete करता है।",
       "expEn": "Normal",
       "id": "BB-20261211-04",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 1,
@@ -103,16 +103,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "किस सुविधा से एक ही computer पर अलग-अलग user accounts की settings अलग रखी जा सकती हैं?",
       "en": "Which feature keeps settings separate for different users on one computer?",
       "opts": [
-        "Disk defragmentation",
         "User accounts",
+        "Disk defragmentation",
         "Clipboard history",
         "Screen resolution"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "अलग user accounts की अपनी profile और settings हो सकती हैं।",
       "expEn": "Medium",
       "id": "BB-20261211-05",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 1,
@@ -120,16 +120,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "64-bit operating system का एक सामान्य लाभ क्या है?",
       "en": "What is a common advantage of a 64-bit operating system?",
       "opts": [
-        "It removes all malware",
         "It can address substantially more memory than a 32-bit OS",
+        "It removes all malware",
         "It makes every app faster",
         "It eliminates the need for drivers"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "64-bit OS सामान्यतः 32-bit OS से अधिक memory address कर सकता है, hardware/edition limits के अधीन।",
       "expEn": "Hard",
       "id": "BB-20261211-06",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 2,
@@ -146,7 +146,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Spell Check संभावित spelling errors पहचानने में मदद करता है।",
       "expEn": "Normal",
       "id": "BB-20261211-07",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 2,
@@ -163,7 +163,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Track Changes edits record करता है ताकि उन्हें review, accept या reject किया जा सके।",
       "expEn": "Medium",
       "id": "BB-20261211-08",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 2,
@@ -180,7 +180,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Alt text screen-reader users को image का अर्थ समझने में मदद करता है।",
       "expEn": "Hard",
       "id": "BB-20261211-09",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 3,
@@ -197,7 +197,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Row और column का intersection cell कहलाता है।",
       "expEn": "Normal",
       "id": "BB-20261211-10",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 3,
@@ -206,15 +206,15 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Which Calc function counts empty cells in a range?",
       "opts": [
         "COUNT",
-        "COUNTA",
         "COUNTBLANK",
+        "COUNTA",
         "SUM"
       ],
-      "correct": 2,
+      "correct": 1,
       "expHi": "COUNTBLANK चुनी गई range के blank cells गिनता है।",
       "expEn": "Medium",
       "id": "BB-20261211-11",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 3,
@@ -222,16 +222,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "यदि A1 में 12 और A2 में 5 है, तो =MOD(A1;A2) का परिणाम क्या होगा?",
       "en": "If A1 contains 12 and A2 contains 5, what does =MOD(A1;A2) return?",
       "opts": [
-        "2",
         "2.4",
+        "2",
         "3",
         "60"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "12 को 5 से भाग देने पर शेष 2 होता है: 12 = 5×2 + 2।",
       "expEn": "MOD returns the remainder: 12 divided by 5 leaves 2.",
       "id": "BB-20261211-12",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 4,
@@ -248,7 +248,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Slides मुख्य विचारों को संक्षिप्त दृश्य रूप में प्रस्तुत करती हैं।",
       "expEn": "Normal",
       "id": "BB-20261211-13",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 4,
@@ -256,16 +256,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Impress में किसी slide को बाकी presentation से अलग क्रम में दिखाने के लिए कौन-सा view उपयोगी है?",
       "en": "Which Impress view is useful for rearranging slides in a presentation?",
       "opts": [
-        "Slide Sorter",
-        "Formula View",
         "Web Layout",
+        "Formula View",
+        "Slide Sorter",
         "Print Preview"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "Slide Sorter में thumbnails के माध्यम से slides का क्रम बदला जा सकता है।",
       "expEn": "Medium",
       "id": "BB-20261211-14",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 4,
@@ -274,15 +274,15 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Why should contrast and font size be considered in a presentation?",
       "opts": [
         "To increase file size",
-        "To improve readability and accessibility",
         "To encrypt slides",
+        "To improve readability and accessibility",
         "To change slide timing automatically"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "उचित contrast और readable font audience को content समझने में मदद करते हैं।",
       "expEn": "Hard",
       "id": "BB-20261211-15",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 5,
@@ -290,16 +290,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "वेबसाइट के नाम को IP address में बदलने में कौन-सी सेवा मदद करती है?",
       "en": "Which service helps translate a website name into an IP address?",
       "opts": [
-        "DNS",
-        "FTP",
         "SMTP",
+        "FTP",
+        "DNS",
         "USB"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "DNS domain name को संबंधित IP address में resolve करता है।",
       "expEn": "Normal",
       "id": "BB-20261211-16",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 5,
@@ -316,7 +316,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "expHi": "Private mode सामान्यतः उस session की local history/cookies को स्थायी रूप से save नहीं करता; यह पूर्ण anonymity नहीं देता।",
       "expEn": "Medium",
       "id": "BB-20261211-17",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 5,
@@ -325,15 +325,15 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What is the safer next step when a browser shows an HTTPS certificate warning?",
       "opts": [
         "Ignore it and enter passwords",
-        "Check the URL and avoid sensitive actions until the certificate issue is resolved",
         "Disable browser security",
+        "Check the URL and avoid sensitive actions until the certificate issue is resolved",
         "Install a random certificate"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "Certificate warning में identity/connection भरोसेमंद न हो सकती है; sensitive data न डालें।",
       "expEn": "Hard",
       "id": "BB-20261211-18",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 6,
@@ -341,16 +341,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Email में subject line का उपयोग किसलिए होता है?",
       "en": "What is the subject line in an email used for?",
       "opts": [
-        "Message का संक्षिप्त विषय बताने के लिए / Briefly describe the message topic",
-        "Attachment encrypt करने के लिए / Encrypt an attachment",
         "Sender का password रखने के लिए / Store sender password",
+        "Attachment encrypt करने के लिए / Encrypt an attachment",
+        "Message का संक्षिप्त विषय बताने के लिए / Briefly describe the message topic",
         "Email delete करने के लिए / Delete email"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "Subject recipient को email का विषय जल्दी समझने देता है।",
       "expEn": "Normal",
       "id": "BB-20261211-19",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 6,
@@ -359,15 +359,15 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "When is using Reply All in email appropriate?",
       "opts": [
         "Whenever any email arrives",
-        "Only when every original recipient needs the response",
+        "To send an attachment privately",
         "To hide recipients",
-        "To send an attachment privately"
+        "Only when every original recipient needs the response"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Reply All तभी करें जब सभी recipients को जवाब की आवश्यकता हो।",
       "expEn": "Hard",
       "id": "BB-20261211-21",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 7,
@@ -376,15 +376,15 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "When should a UPI PIN be entered during a payment?",
       "opts": [
         "To receive any money",
-        "Only to authorize an outgoing payment or other explicitly authorized debit",
+        "To check account balance on any website",
         "Whenever a caller asks",
-        "To check account balance on any website"
+        "Only to authorize an outgoing payment or other explicitly authorized debit"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "UPI PIN debit/payment authorize करने के लिए है; पैसे receive करने के लिए PIN नहीं देना पड़ता।",
       "expEn": "Normal",
       "id": "BB-20261211-22",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 7,
@@ -392,16 +392,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "NEFT transfer का उपयोग किसके बीच होता है?",
       "en": "NEFT is used for transfers between what?",
       "opts": [
-        "Two bank accounts",
+        "Two printers",
         "Two Bluetooth devices",
         "Two email inboxes",
-        "Two printers"
+        "Two bank accounts"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "NEFT भारतीय बैंकिंग प्रणाली में bank accounts के बीच electronic funds transfer करता है।",
       "expEn": "Medium",
       "id": "BB-20261211-23",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 8,
@@ -409,16 +409,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "किस प्रकार का malware files को encrypt करके पैसे मांग सकता है?",
       "en": "Which type of malware may encrypt files and demand payment?",
       "opts": [
-        "Ransomware",
+        "Firewall",
         "Adware",
         "Cookie",
-        "Firewall"
+        "Ransomware"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Ransomware files या systems को lock/encrypt करके ransom मांग सकता है।",
       "expEn": "Normal",
       "id": "BB-20261211-24",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 8,
@@ -427,15 +427,15 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Which can be an example of a second factor in MFA?",
       "opts": [
         "A second copy of the same password",
-        "A time-based one-time code from an authenticator app",
+        "A browser bookmark",
         "A longer username",
-        "A browser bookmark"
+        "A time-based one-time code from an authenticator app"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Authenticator app का time-based code password से अलग verification factor देता है।",
       "expEn": "Medium",
       "id": "BB-20261211-25",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 9,
@@ -443,16 +443,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Cloud computing में resources सामान्यतः कहाँ से उपलब्ध होते हैं?",
       "en": "Where are resources in cloud computing generally provided from?",
       "opts": [
-        "Remote data centres over a network",
+        "A computer's BIOS chip",
         "Only a local keyboard",
         "A printer cartridge",
-        "A computer's BIOS chip"
+        "Remote data centres over a network"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Cloud services network के माध्यम से remote infrastructure से मिलती हैं।",
       "expEn": "Normal",
       "id": "BB-20261211-26",
-      "sourceLabel": "Original official-syllabus practice · bilingual · not an official NIELIT paper or PYQ"
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     }
   ]
 };
