@@ -423,17 +423,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 8,
       "difficulty": "Medium",
-      "hi": "MFA में दूसरा factor किसका उदाहरण हो सकता है?",
-      "en": "Which can be an example of a second factor in MFA?",
+      "hi": "Edge computing में data processing सामान्यतः कहाँ होती है?",
+      "en": "Where does edge computing generally perform data processing?",
       "opts": [
-        "A second copy of the same password",
-        "A browser bookmark",
-        "A longer username",
-        "A time-based one-time code from an authenticator app"
+        "Only in a distant central data centre",
+        "Only inside a spreadsheet",
+        "Only on a printer",
+        "Near the device or data source"
       ],
       "correct": 3,
-      "expHi": "Authenticator app का time-based code password से अलग verification factor देता है।",
-      "expEn": "Medium",
+      "expHi": "Edge computing data source या device के पास processing करता है, जिससे latency और network traffic कम हो सकता है।",
+      "expEn": "Edge computing processes data near its source or device, which can reduce latency and network traffic.",
       "id": "BB-20261211-25",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
