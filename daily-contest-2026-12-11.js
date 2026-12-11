@@ -42,7 +42,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 0,
       "expHi": "SSD non-volatile storage है; power off होने पर भी data बना रहता है।",
-      "expEn": "Normal",
+      "expEn": "An SSD is non-volatile storage, so it retains data when power is turned off.",
       "id": "BB-20261211-01",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -59,7 +59,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 0,
       "expHi": "Processor clock frequency सामान्यतः GHz या MHz में बताई जाती है।",
-      "expEn": "Normal",
+      "expEn": "Processor clock frequency is commonly measured in megahertz (MHz) or gigahertz (GHz).",
       "id": "BB-20261211-02",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -76,7 +76,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 0,
       "expHi": "1101₂ = 8 + 4 + 0 + 1 = 13।",
-      "expEn": "Medium",
+      "expEn": "Binary 1101 equals 8 + 4 + 0 + 1, which is decimal 13.",
       "id": "BB-20261211-03",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -93,7 +93,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 0,
       "expHi": "Shift+Delete सामान्यतः Recycle Bin bypass करके delete करता है।",
-      "expEn": "Normal",
+      "expEn": "Shift+Delete normally deletes the selected file without sending it to the Recycle Bin.",
       "id": "BB-20261211-04",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -110,7 +110,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 0,
       "expHi": "अलग user accounts की अपनी profile और settings हो सकती हैं।",
-      "expEn": "Medium",
+      "expEn": "Separate user accounts can maintain separate profiles and personal settings.",
       "id": "BB-20261211-05",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -127,7 +127,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 0,
       "expHi": "64-bit OS सामान्यतः 32-bit OS से अधिक memory address कर सकता है, hardware/edition limits के अधीन।",
-      "expEn": "Hard",
+      "expEn": "A 64-bit operating system can generally address more memory than a 32-bit system, subject to hardware and edition limits.",
       "id": "BB-20261211-06",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -144,7 +144,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 0,
       "expHi": "Spell Check संभावित spelling errors पहचानने में मदद करता है।",
-      "expEn": "Normal",
+      "expEn": "Spell Check helps identify possible spelling errors in a document.",
       "id": "BB-20261211-07",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -161,7 +161,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 1,
       "expHi": "Track Changes edits record करता है ताकि उन्हें review, accept या reject किया जा सके।",
-      "expEn": "Medium",
+      "expEn": "Track Changes records edits so reviewers can inspect, accept or reject them.",
       "id": "BB-20261211-08",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -178,7 +178,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 1,
       "expHi": "Alt text screen-reader users को image का अर्थ समझने में मदद करता है।",
-      "expEn": "Hard",
+      "expEn": "Alt text communicates an image's meaning or purpose to screen-reader users.",
       "id": "BB-20261211-09",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -195,7 +195,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 1,
       "expHi": "Row और column का intersection cell कहलाता है।",
-      "expEn": "Normal",
+      "expEn": "A cell is the intersection of a spreadsheet row and column.",
       "id": "BB-20261211-10",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -212,7 +212,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 1,
       "expHi": "COUNTBLANK चुनी गई range के blank cells गिनता है।",
-      "expEn": "Medium",
+      "expEn": "COUNTBLANK returns the number of empty cells in a selected range.",
       "id": "BB-20261211-11",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -229,7 +229,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 1,
       "expHi": "12 को 5 से भाग देने पर शेष 2 होता है: 12 = 5×2 + 2।",
-      "expEn": "MOD returns the remainder: 12 divided by 5 leaves 2.",
+      "expEn": "MOD returns the remainder; 12 divided by 5 leaves a remainder of 2.",
       "id": "BB-20261211-12",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -246,7 +246,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 1,
       "expHi": "Slides मुख्य विचारों को संक्षिप्त दृश्य रूप में प्रस्तुत करती हैं।",
-      "expEn": "Normal",
+      "expEn": "Slides communicate key ideas visually and concisely to an audience.",
       "id": "BB-20261211-13",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -263,7 +263,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 2,
       "expHi": "Slide Sorter में thumbnails के माध्यम से slides का क्रम बदला जा सकता है।",
-      "expEn": "Medium",
+      "expEn": "Slide Sorter displays slide thumbnails and allows their order to be rearranged.",
       "id": "BB-20261211-14",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -280,7 +280,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 2,
       "expHi": "उचित contrast और readable font audience को content समझने में मदद करते हैं।",
-      "expEn": "Hard",
+      "expEn": "Good contrast and readable font sizes make slide content easier to read and more accessible.",
       "id": "BB-20261211-15",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -297,7 +297,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 2,
       "expHi": "DNS domain name को संबंधित IP address में resolve करता है।",
-      "expEn": "Normal",
+      "expEn": "DNS resolves a domain name to its corresponding IP address.",
       "id": "BB-20261211-16",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -314,7 +314,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 2,
       "expHi": "Private mode सामान्यतः उस session की local history/cookies को स्थायी रूप से save नहीं करता; यह पूर्ण anonymity नहीं देता।",
-      "expEn": "Medium",
+      "expEn": "Private browsing limits locally retained session history; it does not make a user completely anonymous.",
       "id": "BB-20261211-17",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -331,7 +331,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 2,
       "expHi": "Certificate warning में identity/connection भरोसेमंद न हो सकती है; sensitive data न डालें।",
-      "expEn": "Hard",
+      "expEn": "A certificate warning may indicate an untrusted connection or identity. Avoid sensitive actions until resolved.",
       "id": "BB-20261211-18",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -348,7 +348,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 2,
       "expHi": "Subject recipient को email का विषय जल्दी समझने देता है।",
-      "expEn": "Normal",
+      "expEn": "The subject line briefly tells recipients what an email is about.",
       "id": "BB-20261211-19",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -365,7 +365,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 3,
       "expHi": "Reply All तभी करें जब सभी recipients को जवाब की आवश्यकता हो।",
-      "expEn": "Hard",
+      "expEn": "Reply All is appropriate only when every original recipient needs the response.",
       "id": "BB-20261211-20",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -382,7 +382,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 3,
       "expHi": "UPI PIN debit/payment authorize करने के लिए है; पैसे receive करने के लिए PIN नहीं देना पड़ता।",
-      "expEn": "Normal",
+      "expEn": "A UPI PIN authorizes a debit or payment; it is not needed to receive money.",
       "id": "BB-20261211-21",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -399,7 +399,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 3,
       "expHi": "NEFT भारतीय बैंकिंग प्रणाली में bank accounts के बीच electronic funds transfer करता है।",
-      "expEn": "Medium",
+      "expEn": "NEFT is an electronic funds transfer system used between bank accounts.",
       "id": "BB-20261211-22",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -416,7 +416,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 3,
       "expHi": "Ransomware files या systems को lock/encrypt करके ransom मांग सकता है।",
-      "expEn": "Normal",
+      "expEn": "Ransomware can lock or encrypt files and demand payment to restore access.",
       "id": "BB-20261211-23",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -433,7 +433,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 3,
       "expHi": "Edge computing data source या device के पास processing करता है, जिससे latency और network traffic कम हो सकता है।",
-      "expEn": "Edge computing processes data near its source or device, which can reduce latency and network traffic.",
+      "expEn": "Edge computing processes data near its source, which can reduce latency and network traffic.",
       "id": "BB-20261211-24",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
@@ -450,7 +450,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       ],
       "correct": 3,
       "expHi": "Actuator control signal को physical action या movement में बदलता है, जैसे motor चलाना।",
-      "expEn": "An actuator converts a control signal into physical action or movement, such as operating a motor.",
+      "expEn": "An actuator converts a control signal into physical movement or action, such as driving a motor.",
       "id": "BB-20261211-25",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     }
