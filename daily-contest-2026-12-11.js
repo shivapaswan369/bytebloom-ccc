@@ -366,7 +366,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "correct": 3,
       "expHi": "Reply All तभी करें जब सभी recipients को जवाब की आवश्यकता हो।",
       "expEn": "Hard",
-      "id": "BB-20261211-21",
+      "id": "BB-20261211-20",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
@@ -383,7 +383,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "correct": 3,
       "expHi": "UPI PIN debit/payment authorize करने के लिए है; पैसे receive करने के लिए PIN नहीं देना पड़ता।",
       "expEn": "Normal",
-      "id": "BB-20261211-22",
+      "id": "BB-20261211-21",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
@@ -400,7 +400,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "correct": 3,
       "expHi": "NEFT भारतीय बैंकिंग प्रणाली में bank accounts के बीच electronic funds transfer करता है।",
       "expEn": "Medium",
-      "id": "BB-20261211-23",
+      "id": "BB-20261211-22",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
@@ -417,7 +417,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "correct": 3,
       "expHi": "Ransomware files या systems को lock/encrypt करके ransom मांग सकता है।",
       "expEn": "Normal",
-      "id": "BB-20261211-24",
+      "id": "BB-20261211-23",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
@@ -434,24 +434,24 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "correct": 3,
       "expHi": "Edge computing data source या device के पास processing करता है, जिससे latency और network traffic कम हो सकता है।",
       "expEn": "Edge computing processes data near its source or device, which can reduce latency and network traffic.",
-      "id": "BB-20261211-25",
+      "id": "BB-20261211-24",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     },
     {
       "chapter": 9,
       "difficulty": "Normal",
-      "hi": "Cloud computing में resources सामान्यतः कहाँ से उपलब्ध होते हैं?",
-      "en": "Where are resources in cloud computing generally provided from?",
+      "hi": "Robot में actuator का मुख्य काम क्या होता है?",
+      "en": "What is the main function of an actuator in a robot?",
       "opts": [
-        "A computer's BIOS chip",
-        "Only a local keyboard",
-        "A printer cartridge",
-        "Remote data centres over a network"
+        "Measure temperature",
+        "Route internet packets",
+        "Store training labels",
+        "Convert a control signal into physical movement"
       ],
       "correct": 3,
-      "expHi": "Cloud services network के माध्यम से remote infrastructure से मिलती हैं।",
-      "expEn": "Normal",
-      "id": "BB-20261211-26",
+      "expHi": "Actuator control signal को physical action या movement में बदलता है, जैसे motor चलाना।",
+      "expEn": "An actuator converts a control signal into physical action or movement, such as operating a motor.",
+      "id": "BB-20261211-25",
       "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
     }
   ]
