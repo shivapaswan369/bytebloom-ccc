@@ -70,11 +70,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "CPU के सबसे निकट कौन-सी memory औसत data-access time कम करने के लिए बनाई जाती है?",
       "opts": [
         "Optical disc",
-        "Cache memory",
         "Pen drive",
+        "Cache memory",
         "Magnetic tape"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "Cache frequently used data/instructions को CPU के पास रखती है।",
       "expEn": "Cache keeps frequently used data and instructions close to the CPU.",
       "id": "BB-20261212-03",
@@ -87,11 +87,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Desktop operating system में taskbar सामान्यतः किस काम में मदद करता है?",
       "opts": [
         "Format a hard disk",
-        "Switch between running applications",
         "Create a spreadsheet formula",
-        "Encrypt every file"
+        "Encrypt every file",
+        "Switch between running applications"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Taskbar खुले applications और pinned shortcuts तक पहुँच देता है।",
       "expEn": "The taskbar provides access to running applications and pinned shortcuts.",
       "id": "BB-20261212-04",
@@ -137,12 +137,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Which Writer feature places repeated information, such as a page number, in the bottom margin area?",
       "en": "Writer में page number जैसी दोहराई जाने वाली जानकारी नीचे के margin में कौन-सी सुविधा रखती है?",
       "opts": [
-        "Footer",
         "Footnote",
         "Caption",
+        "Footer",
         "Comment"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "Footer page के निचले भाग में repeated content रखता है।",
       "expEn": "A footer places recurring content in the bottom area of pages.",
       "id": "BB-20261212-07",
@@ -154,12 +154,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "In a word processor, what is the main purpose of a page break?",
       "en": "Word processor में page break का मुख्य उद्देश्य क्या है?",
       "opts": [
-        "Start following content on a new page",
         "Delete the current paragraph",
         "Change every word to uppercase",
-        "Insert a spreadsheet chart"
+        "Insert a spreadsheet chart",
+        "Start following content on a new page"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Page break आगे के content को अगले page से शुरू कराता है।",
       "expEn": "A page break forces subsequent content to begin on a new page.",
       "id": "BB-20261212-08",
@@ -171,12 +171,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Why are heading styles preferable to manually enlarging and bolding every section title?",
       "en": "हर section title को manually बड़ा और bold करने के बजाय heading styles बेहतर क्यों हैं?",
       "opts": [
-        "They automatically translate text",
         "They create consistent structure and support navigation/accessibility",
+        "They automatically translate text",
         "They prevent all spelling errors",
         "They reduce the document to plain text"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "Heading styles consistent formatting और document navigation/structure देते हैं।",
       "expEn": "Heading styles provide consistent formatting and a navigable document structure.",
       "id": "BB-20261212-09",
@@ -224,10 +224,10 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "opts": [
         "Retry",
         "0",
-        "Pass",
-        "TRUE"
+        "TRUE",
+        "Pass"
       ],
-      "correct": 2,
+      "correct": 3,
       "expHi": "40 condition C2>=40 को पूरा करता है, इसलिए IF का true result Pass है।",
       "expEn": "40 satisfies C2>=40, so IF returns its true-result text, Pass.",
       "id": "BB-20261212-12",
@@ -256,12 +256,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "What is the purpose of a slide layout?",
       "en": "Slide layout का उद्देश्य क्या है?",
       "opts": [
-        "Define the arrangement of placeholders for content",
         "Compress every image automatically",
+        "Define the arrangement of placeholders for content",
         "Set the computer screen resolution",
         "Send slides by email"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Layout title, text और media placeholders की व्यवस्था तय करता है।",
       "expEn": "A layout defines the arrangement of content placeholders on a slide.",
       "id": "BB-20261212-14",
@@ -290,12 +290,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "What does ISP stand for?",
       "en": "ISP का पूरा नाम क्या है?",
       "opts": [
-        "Internet Service Provider",
         "Internal Software Program",
         "Information Storage Protocol",
-        "Internet Safety Password"
+        "Internet Safety Password",
+        "Internet Service Provider"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "ISP इंटरनेट access देने वाली संस्था/कंपनी होती है।",
       "expEn": "An ISP is an organisation that provides internet access.",
       "id": "BB-20261212-16",
@@ -325,11 +325,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Email का कौन-सा field अन्य recipients से addresses छिपाता है?",
       "opts": [
         "To",
-        "Cc",
         "Bcc",
+        "Cc",
         "Subject"
       ],
-      "correct": 2,
+      "correct": 1,
       "expHi": "Bcc recipients के addresses दूसरे recipients को नहीं दिखाता।",
       "expEn": "Bcc hides those recipients' addresses from other recipients.",
       "id": "BB-20261212-18",
@@ -341,12 +341,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Before uploading an identity document to an e-governance portal, what should a user check first?",
       "en": "e-Governance portal पर identity document upload करने से पहले user को सबसे पहले क्या जाँचना चाहिए?",
       "opts": [
-        "That the portal is genuine and the connection/domain is correct",
         "That the page has many advertisements",
         "That the file name contains a password",
+        "That the portal is genuine and the connection/domain is correct",
         "That the browser is in full-screen mode"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "सही official domain और secure connection verify करना जरूरी है।",
       "expEn": "Verify the genuine official domain and secure connection before sharing identity documents.",
       "id": "BB-20261212-19",
@@ -358,12 +358,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "What does OTP commonly stand for in digital payments?",
       "en": "Digital payments में OTP का सामान्य अर्थ क्या है?",
       "opts": [
-        "One-Time Password",
         "Online Transfer Point",
         "Open Transaction Profile",
-        "One-Tap Payment"
+        "One-Tap Payment",
+        "One-Time Password"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "OTP एक बार उपयोग होने वाला authentication code है।",
       "expEn": "An OTP is a one-time authentication code.",
       "id": "BB-20261212-20",
@@ -393,11 +393,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "अज्ञात sender से आए unexpected email attachment पर सबसे सुरक्षित प्रतिक्रिया क्या है?",
       "opts": [
         "Open it immediately",
-        "Forward it to everyone",
         "Do not open it; verify the sender through a trusted channel",
+        "Forward it to everyone",
         "Disable antivirus first"
       ],
-      "correct": 2,
+      "correct": 1,
       "expHi": "अज्ञात attachment malware हो सकता है; खोलने से पहले sender verify करें।",
       "expEn": "An unexpected attachment may contain malware; verify the sender before opening it.",
       "id": "BB-20261212-22",
@@ -409,12 +409,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "What does multi-factor authentication add beyond a password?",
       "en": "Multi-factor authentication password के अतिरिक्त क्या जोड़ता है?",
       "opts": [
-        "A second independent verification factor",
         "A longer username only",
         "Automatic public Wi-Fi",
+        "A second independent verification factor",
         "Unlimited storage"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "MFA अलग factor जैसे authenticator code या security key जोड़ता है।",
       "expEn": "MFA adds another independent factor, such as an authenticator code or security key.",
       "id": "BB-20261212-23",
@@ -426,12 +426,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Which technology connects physical devices so they can exchange data over a network?",
       "en": "कौन-सी technology physical devices को network पर data exchange करने के लिए जोड़ती है?",
       "opts": [
-        "IoT",
         "DTP",
         "OCR",
-        "BIOS"
+        "BIOS",
+        "IoT"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Internet of Things network-connected physical devices का समूह है।",
       "expEn": "The Internet of Things connects physical devices that exchange data over networks.",
       "id": "BB-20261212-24",
