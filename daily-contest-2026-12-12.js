@@ -1,0 +1,458 @@
+/* ByteBloom Daily Contest data — 12 December 2026
+ * 25 original bilingual syllabus-practice MCQs. Not official NIELIT exam questions or PYQs.
+ */
+window.BYTEBLOOM_DAILY_CONTEST = {
+  "id": "2026-12-12",
+  "date": "12 December 2026",
+  "title": "ByteBloom Daily CCC Challenge",
+  "subtitle": "Fresh bilingual practice across all 10 CCC chapters · 11 Normal · 8 Medium · 6 Hard.",
+  "durationSeconds": 1800,
+  "durationLabel": "30 minutes",
+  "questionCount": 25,
+  "pointsPerCorrect": 1,
+  "negativeMarks": 0,
+  "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ",
+  "chapters": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "sourceNotes": [
+    "NIELIT CCC Revision 4 syllabus: https://www.nielit.gov.in/sites/default/files/headquarter/pdf/20231006_CCC_Revised_Syllabus.pdf",
+    "NIELIT candidate instructions: https://www.nielit.gov.in/sites/default/files/InstructionsCCC.pdf"
+  ],
+  "questions": [
+    {
+      "chapter": 0,
+      "difficulty": "Normal",
+      "hi": "Which component temporarily holds data and instructions currently used by the CPU?",
+      "en": "CPU अभी जिस data और instruction का उपयोग कर रहा है, उन्हें अस्थायी रूप से कौन रखता है?",
+      "opts": [
+        "RAM",
+        "SSD",
+        "DVD",
+        "Printer"
+      ],
+      "correct": 0,
+      "expHi": "RAM volatile working memory है; power off होने पर इसका सामान्य data मिट जाता है।",
+      "expEn": "RAM is volatile working memory; its contents are normally lost when power is removed.",
+      "id": "BB-20261212-01",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 0,
+      "difficulty": "Normal",
+      "hi": "Which device converts a paper document into a digital image?",
+      "en": "कौन-सा उपकरण कागज़ी दस्तावेज़ को digital image में बदलता है?",
+      "opts": [
+        "Plotter",
+        "Scanner",
+        "Speaker",
+        "Projector"
+      ],
+      "correct": 1,
+      "expHi": "Scanner कागज़ या फोटो को digital रूप में capture करता है।",
+      "expEn": "A scanner captures paper documents or photographs in digital form.",
+      "id": "BB-20261212-02",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 0,
+      "difficulty": "Medium",
+      "hi": "Which memory is closest to the CPU and is designed to reduce average data-access time?",
+      "en": "CPU के सबसे निकट कौन-सी memory औसत data-access time कम करने के लिए बनाई जाती है?",
+      "opts": [
+        "Optical disc",
+        "Cache memory",
+        "Pen drive",
+        "Magnetic tape"
+      ],
+      "correct": 1,
+      "expHi": "Cache frequently used data/instructions को CPU के पास रखती है।",
+      "expEn": "Cache keeps frequently used data and instructions close to the CPU.",
+      "id": "BB-20261212-03",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 1,
+      "difficulty": "Normal",
+      "hi": "In a desktop operating system, what does the taskbar usually help you do?",
+      "en": "Desktop operating system में taskbar सामान्यतः किस काम में मदद करता है?",
+      "opts": [
+        "Format a hard disk",
+        "Switch between running applications",
+        "Create a spreadsheet formula",
+        "Encrypt every file"
+      ],
+      "correct": 1,
+      "expHi": "Taskbar खुले applications और pinned shortcuts तक पहुँच देता है।",
+      "expEn": "The taskbar provides access to running applications and pinned shortcuts.",
+      "id": "BB-20261212-04",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 1,
+      "difficulty": "Medium",
+      "hi": "A file named report.odt is most commonly associated with which type of application?",
+      "en": "report.odt नाम की file सामान्यतः किस प्रकार के application से जुड़ी होती है?",
+      "opts": [
+        "Word processor",
+        "Audio player",
+        "Database server",
+        "Web browser"
+      ],
+      "correct": 0,
+      "expHi": "ODT OpenDocument Text format है, जिसका उपयोग word processors करते हैं।",
+      "expEn": "ODT is the OpenDocument Text format used by word-processing applications.",
+      "id": "BB-20261212-05",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 1,
+      "difficulty": "Hard",
+      "hi": "Why should a user safely eject a removable drive before unplugging it when writes may be pending?",
+      "en": "यदि removable drive पर लिखने की प्रक्रिया बाकी हो सकती है, तो निकालने से पहले safely eject क्यों करना चाहिए?",
+      "opts": [
+        "To increase its capacity",
+        "To ensure pending writes are completed and the file system is released",
+        "To convert it to read-only permanently",
+        "To remove the operating system"
+      ],
+      "correct": 1,
+      "expHi": "Safe removal pending writes flush कर सकता है और drive को unmount/release करता है।",
+      "expEn": "Safe removal allows pending writes to finish and releases the mounted file system.",
+      "id": "BB-20261212-06",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 2,
+      "difficulty": "Normal",
+      "hi": "Which Writer feature places repeated information, such as a page number, in the bottom margin area?",
+      "en": "Writer में page number जैसी दोहराई जाने वाली जानकारी नीचे के margin में कौन-सी सुविधा रखती है?",
+      "opts": [
+        "Footer",
+        "Footnote",
+        "Caption",
+        "Comment"
+      ],
+      "correct": 0,
+      "expHi": "Footer page के निचले भाग में repeated content रखता है।",
+      "expEn": "A footer places recurring content in the bottom area of pages.",
+      "id": "BB-20261212-07",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 2,
+      "difficulty": "Medium",
+      "hi": "In a word processor, what is the main purpose of a page break?",
+      "en": "Word processor में page break का मुख्य उद्देश्य क्या है?",
+      "opts": [
+        "Start following content on a new page",
+        "Delete the current paragraph",
+        "Change every word to uppercase",
+        "Insert a spreadsheet chart"
+      ],
+      "correct": 0,
+      "expHi": "Page break आगे के content को अगले page से शुरू कराता है।",
+      "expEn": "A page break forces subsequent content to begin on a new page.",
+      "id": "BB-20261212-08",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 2,
+      "difficulty": "Hard",
+      "hi": "Why are heading styles preferable to manually enlarging and bolding every section title?",
+      "en": "हर section title को manually बड़ा और bold करने के बजाय heading styles बेहतर क्यों हैं?",
+      "opts": [
+        "They automatically translate text",
+        "They create consistent structure and support navigation/accessibility",
+        "They prevent all spelling errors",
+        "They reduce the document to plain text"
+      ],
+      "correct": 1,
+      "expHi": "Heading styles consistent formatting और document navigation/structure देते हैं।",
+      "expEn": "Heading styles provide consistent formatting and a navigable document structure.",
+      "id": "BB-20261212-09",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 3,
+      "difficulty": "Normal",
+      "hi": "Which spreadsheet symbol usually begins a formula?",
+      "en": "Spreadsheet में formula सामान्यतः किस चिन्ह से शुरू होता है?",
+      "opts": [
+        "#",
+        "=",
+        "@",
+        "&"
+      ],
+      "correct": 1,
+      "expHi": "Calc और Excel में formulas सामान्यतः equals sign से शुरू होते हैं।",
+      "expEn": "Formulas in Calc and Excel normally begin with an equals sign.",
+      "id": "BB-20261212-10",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 3,
+      "difficulty": "Medium",
+      "hi": "A cell reference written as $B$3 is which type of reference?",
+      "en": "$B$3 के रूप में लिखा cell reference किस प्रकार का है?",
+      "opts": [
+        "Relative",
+        "Mixed",
+        "Absolute",
+        "External"
+      ],
+      "correct": 2,
+      "expHi": "Dollar signs column और row दोनों को lock करते हैं।",
+      "expEn": "Dollar signs lock both the column and the row, making it an absolute reference.",
+      "id": "BB-20261212-11",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 3,
+      "difficulty": "Hard",
+      "hi": "A spreadsheet formula =IF(C2>=40,\"Pass\",\"Retry\") returns what when C2 contains 40?",
+      "en": "यदि C2 में 40 है, तो =IF(C2>=40,\"Pass\",\"Retry\") क्या लौटाएगा?",
+      "opts": [
+        "Retry",
+        "0",
+        "Pass",
+        "TRUE"
+      ],
+      "correct": 2,
+      "expHi": "40 condition C2>=40 को पूरा करता है, इसलिए IF का true result Pass है।",
+      "expEn": "40 satisfies C2>=40, so IF returns its true-result text, Pass.",
+      "id": "BB-20261212-12",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 4,
+      "difficulty": "Normal",
+      "hi": "Which presentation view displays slides as small thumbnails for changing their order?",
+      "en": "Slides का क्रम बदलने के लिए कौन-सा presentation view उन्हें छोटे thumbnails में दिखाता है?",
+      "opts": [
+        "Slide Sorter",
+        "Notes Page",
+        "Outline only",
+        "Reading pane"
+      ],
+      "correct": 0,
+      "expHi": "Slide Sorter thumbnails से slides को reorder करने देता है।",
+      "expEn": "Slide Sorter displays thumbnails and makes rearranging slides easy.",
+      "id": "BB-20261212-13",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 4,
+      "difficulty": "Medium",
+      "hi": "What is the purpose of a slide layout?",
+      "en": "Slide layout का उद्देश्य क्या है?",
+      "opts": [
+        "Define the arrangement of placeholders for content",
+        "Compress every image automatically",
+        "Set the computer screen resolution",
+        "Send slides by email"
+      ],
+      "correct": 0,
+      "expHi": "Layout title, text और media placeholders की व्यवस्था तय करता है।",
+      "expEn": "A layout defines the arrangement of content placeholders on a slide.",
+      "id": "BB-20261212-14",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 4,
+      "difficulty": "Hard",
+      "hi": "Which practice most improves readability when presenting charts to a mixed audience?",
+      "en": "विविध audience के सामने chart की readability सबसे अधिक किस practice से सुधरती है?",
+      "opts": [
+        "Use many 3D effects",
+        "Rely only on colour differences",
+        "Use clear labels, adequate contrast and a concise title",
+        "Remove axis labels"
+      ],
+      "correct": 2,
+      "expHi": "Labels, contrast और स्पष्ट title chart को समझना आसान बनाते हैं।",
+      "expEn": "Clear labels, sufficient contrast and a concise title make charts easier to interpret.",
+      "id": "BB-20261212-15",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 5,
+      "difficulty": "Normal",
+      "hi": "What does ISP stand for?",
+      "en": "ISP का पूरा नाम क्या है?",
+      "opts": [
+        "Internet Service Provider",
+        "Internal Software Program",
+        "Information Storage Protocol",
+        "Internet Safety Password"
+      ],
+      "correct": 0,
+      "expHi": "ISP इंटरनेट access देने वाली संस्था/कंपनी होती है।",
+      "expEn": "An ISP is an organisation that provides internet access.",
+      "id": "BB-20261212-16",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 5,
+      "difficulty": "Medium",
+      "hi": "Which URL part normally identifies the host name of a website?",
+      "en": "URL का कौन-सा भाग सामान्यतः website के host name की पहचान करता है?",
+      "opts": [
+        "The domain/host",
+        "The file extension of a downloaded PDF",
+        "The browser toolbar colour",
+        "The keyboard layout"
+      ],
+      "correct": 0,
+      "expHi": "URL में scheme के बाद host/domain server की पहचान करता है।",
+      "expEn": "The host or domain portion of a URL identifies the website server.",
+      "id": "BB-20261212-17",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 6,
+      "difficulty": "Normal",
+      "hi": "Which email field hides recipients' addresses from other recipients?",
+      "en": "Email का कौन-सा field अन्य recipients से addresses छिपाता है?",
+      "opts": [
+        "To",
+        "Cc",
+        "Bcc",
+        "Subject"
+      ],
+      "correct": 2,
+      "expHi": "Bcc recipients के addresses दूसरे recipients को नहीं दिखाता।",
+      "expEn": "Bcc hides those recipients' addresses from other recipients.",
+      "id": "BB-20261212-18",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 6,
+      "difficulty": "Hard",
+      "hi": "Before uploading an identity document to an e-governance portal, what should a user check first?",
+      "en": "e-Governance portal पर identity document upload करने से पहले user को सबसे पहले क्या जाँचना चाहिए?",
+      "opts": [
+        "That the portal is genuine and the connection/domain is correct",
+        "That the page has many advertisements",
+        "That the file name contains a password",
+        "That the browser is in full-screen mode"
+      ],
+      "correct": 0,
+      "expHi": "सही official domain और secure connection verify करना जरूरी है।",
+      "expEn": "Verify the genuine official domain and secure connection before sharing identity documents.",
+      "id": "BB-20261212-19",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 7,
+      "difficulty": "Normal",
+      "hi": "What does OTP commonly stand for in digital payments?",
+      "en": "Digital payments में OTP का सामान्य अर्थ क्या है?",
+      "opts": [
+        "One-Time Password",
+        "Online Transfer Point",
+        "Open Transaction Profile",
+        "One-Tap Payment"
+      ],
+      "correct": 0,
+      "expHi": "OTP एक बार उपयोग होने वाला authentication code है।",
+      "expEn": "An OTP is a one-time authentication code.",
+      "id": "BB-20261212-20",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 7,
+      "difficulty": "Medium",
+      "hi": "Which payment method uses a merchant's QR code to initiate a digital payment?",
+      "en": "Merchant के QR code से digital payment शुरू करने में कौन-सा तरीका उपयोग होता है?",
+      "opts": [
+        "UPI",
+        "Fax",
+        "FTP",
+        "Bluetooth audio"
+      ],
+      "correct": 0,
+      "expHi": "UPI app से QR scan करके payee details और amount verify कर payment authorize किया जा सकता है।",
+      "expEn": "A UPI app can scan a merchant QR; verify the payee and amount before authorising payment.",
+      "id": "BB-20261212-21",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 8,
+      "difficulty": "Normal",
+      "hi": "What is the safest response to an unexpected email attachment from an unknown sender?",
+      "en": "अज्ञात sender से आए unexpected email attachment पर सबसे सुरक्षित प्रतिक्रिया क्या है?",
+      "opts": [
+        "Open it immediately",
+        "Forward it to everyone",
+        "Do not open it; verify the sender through a trusted channel",
+        "Disable antivirus first"
+      ],
+      "correct": 2,
+      "expHi": "अज्ञात attachment malware हो सकता है; खोलने से पहले sender verify करें।",
+      "expEn": "An unexpected attachment may contain malware; verify the sender before opening it.",
+      "id": "BB-20261212-22",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 8,
+      "difficulty": "Medium",
+      "hi": "What does multi-factor authentication add beyond a password?",
+      "en": "Multi-factor authentication password के अतिरिक्त क्या जोड़ता है?",
+      "opts": [
+        "A second independent verification factor",
+        "A longer username only",
+        "Automatic public Wi-Fi",
+        "Unlimited storage"
+      ],
+      "correct": 0,
+      "expHi": "MFA अलग factor जैसे authenticator code या security key जोड़ता है।",
+      "expEn": "MFA adds another independent factor, such as an authenticator code or security key.",
+      "id": "BB-20261212-23",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 9,
+      "difficulty": "Normal",
+      "hi": "Which technology connects physical devices so they can exchange data over a network?",
+      "en": "कौन-सी technology physical devices को network पर data exchange करने के लिए जोड़ती है?",
+      "opts": [
+        "IoT",
+        "DTP",
+        "OCR",
+        "BIOS"
+      ],
+      "correct": 0,
+      "expHi": "Internet of Things network-connected physical devices का समूह है।",
+      "expEn": "The Internet of Things connects physical devices that exchange data over networks.",
+      "id": "BB-20261212-24",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    },
+    {
+      "chapter": 9,
+      "difficulty": "Hard",
+      "hi": "Why should an AI system be tested on data it did not train on?",
+      "en": "AI system को ऐसे data पर test क्यों करना चाहिए जिस पर उसने training नहीं ली?",
+      "opts": [
+        "To measure how well it generalises to unseen cases",
+        "To make its training data public",
+        "To guarantee zero bias",
+        "To remove the need for evaluation"
+      ],
+      "correct": 0,
+      "expHi": "Unseen test data generalisation का अधिक निष्पक्ष आकलन देता है।",
+      "expEn": "Unseen test data helps measure whether a model generalises beyond its training examples.",
+      "id": "BB-20261212-25",
+      "sourceLabel": "Original syllabus-based practice · bilingual · not an official NIELIT paper or PYQ"
+    }
+  ]
+};
