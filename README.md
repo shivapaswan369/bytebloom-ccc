@@ -20,13 +20,13 @@ Counts include starter questions, memory-based recall samples and original sylla
 | 2. Introduction to Operating System | 43 | 14 | 13 | 16 |
 | 3. Word Processing | 43 | 14 | 13 | 16 |
 | 4. Spreadsheet | 46 | 14 | 17 | 15 |
-| 5. Presentation | 42 | 14 | 12 | 16 |
+| 5. Presentation | 42 | 13 | 12 | 17 |
 | 6. Introduction to Internet and WWW | 48 | 14 | 19 | 15 |
-| 7. Email, Social Networking and e-Governance | 43 | 14 | 13 | 16 |
-| 8. Digital Financial Services | 43 | 14 | 13 | 16 |
+| 7. Email, Social Networking and e-Governance | 43 | 13 | 13 | 17 |
+| 8. Digital Financial Services | 43 | 13 | 13 | 17 |
 | 9. Overview of Cyber Security | 45 | 14 | 16 | 15 |
 | 10. Future Skills and Artificial Intelligence | 45 | 16 | 14 | 15 |
-| **Total** | **442** | **142** | **145** | **155** |
+| **Total** | **442** | **139** | **145** | **158** |
 
 The minimum baseline is 50 questions per chapter (15 Normal, 20 Medium, 15 Hard), or 500 total. The site has 442 questions, 58 below 500 overall. Because several chapters exceed the Hard minimum while Medium is underfilled, **63 additional questions** are needed to satisfy every chapter's minimum difficulty counts (15 Normal, 20 Medium, 15 Hard). The long-term target is 100 per chapter (40 Normal, 35 Medium, 25 Hard).
 
