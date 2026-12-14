@@ -304,17 +304,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 5,
       "difficulty": "Exam-level",
-      "hi": "स्पष्ट email subject line प्राप्तकर्ता को क्या समझने में मदद करती है?",
-      "en": "What does a clear email subject line help the recipient understand?",
+      "hi": "वर्तमान webpage को फिर से load करने की क्रिया क्या कहलाती है?",
+      "en": "What is the action of loading the current webpage again called?",
       "opts": [
-        "The main topic of the message / संदेश का मुख्य विषय",
-        "The sender's password / भेजने वाले का password",
-        "The attachment's file size / attachment का आकार",
-        "The internet connection speed / इंटरनेट की गति"
+        "Refresh / रीफ्रेश",
+        "Bookmark / बुकमार्क",
+        "Download / डाउनलोड",
+        "Upload / अपलोड"
       ],
       "correct": 0,
-      "expHi": "Subject line संदेश का मुख्य विषय बताती है, जिससे प्राप्तकर्ता उसकी प्राथमिकता समझ सकता है।",
-      "expEn": "A subject line summarizes the message topic and helps the recipient judge its relevance.",
+      "expHi": "Refresh browser से वर्तमान page को फिर से request करता है।",
+      "expEn": "Refresh asks the browser to load the current page again.",
       "id": "BB-20261214-17",
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
