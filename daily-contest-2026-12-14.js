@@ -87,11 +87,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Which shortcut copies a selected item in Windows?",
       "opts": [
         "Ctrl+X",
-        "Ctrl+C",
         "Ctrl+V",
-        "Ctrl+Z"
+        "Ctrl+Z",
+        "Ctrl+C"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Ctrl+C चयनित सामग्री copy करता है।",
       "expEn": "Ctrl+C copies the selected content.",
       "id": "BB-20261214-04",
@@ -116,16 +116,16 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 1,
-      "difficulty": "Hard",
+      "difficulty": "Exam-level",
       "hi": "किसी file को Recycle Bin में भेजे बिना delete करने वाला सामान्य shortcut क्या है?",
       "en": "Which common shortcut deletes a selected file without sending it to the Recycle Bin?",
       "opts": [
         "Ctrl+Delete",
-        "Alt+Delete",
         "Shift+Delete",
+        "Alt+Delete",
         "Win+Delete"
       ],
-      "correct": 2,
+      "correct": 1,
       "expHi": "Shift+Delete सामान्यतः सीधे delete करता है; recovery कठिन हो सकती है।",
       "expEn": "Shift+Delete typically bypasses the Recycle Bin.",
       "id": "BB-20261214-06",
@@ -137,12 +137,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Writer में नया document बनाने का shortcut क्या है?",
       "en": "Which shortcut creates a new document in Writer?",
       "opts": [
-        "Ctrl+N",
         "Ctrl+O",
         "Ctrl+P",
+        "Ctrl+N",
         "Ctrl+W"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "Ctrl+N नया document खोलता है।",
       "expEn": "Ctrl+N creates a new document.",
       "id": "BB-20261214-07",
@@ -155,11 +155,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Where is repeating information at the top of Writer pages placed?",
       "opts": [
         "Footer / फुटर",
-        "Header / हैडर",
         "Status bar / स्टेटस बार",
-        "Sidebar / साइडबार"
+        "Sidebar / साइडबार",
+        "Header / हैडर"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Header पेज के ऊपरी भाग में दोहराई जाने वाली सामग्री रखता है।",
       "expEn": "A header holds repeating content at the top of pages.",
       "id": "BB-20261214-08",
@@ -171,12 +171,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "किस सुविधा से document में किए गए edits का record और review किया जा सकता है?",
       "en": "Which feature records and lets you review document edits?",
       "opts": [
-        "Word Count",
         "Track Changes",
+        "Word Count",
         "AutoCorrect",
         "Page Zoom"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "Track Changes edits को mark करता है ताकि उन्हें review या accept/reject किया जा सके।",
       "expEn": "Track Changes marks edits for review and acceptance or rejection.",
       "id": "BB-20261214-09",
@@ -188,12 +188,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Spreadsheet में row और column के मिलने की जगह क्या कहलाती है?",
       "en": "What is the intersection of a row and a column called?",
       "opts": [
-        "Cell / सेल",
         "Workbook / वर्कबुक",
+        "Cell / सेल",
         "Range name / रेंज नाम",
         "Chart / चार्ट"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Row और column के intersection को cell कहते हैं।",
       "expEn": "The intersection of a row and column is a cell.",
       "id": "BB-20261214-10",
@@ -222,12 +222,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "यदि formula में =A1+B1 है और उसे एक row नीचे copy किया जाए, तो सामान्यतः क्या होगा?",
       "en": "If =A1+B1 is copied one row down, what normally happens?",
       "opts": [
-        "यह =A2+B2 बनेगा / It becomes =A2+B2",
         "यह =A1+B1 ही रहेगा / It stays unchanged",
         "यह =A0+B0 बनेगा / It becomes =A0+B0",
-        "Formula मिट जाएगा / Formula is removed"
+        "Formula मिट जाएगा / Formula is removed",
+        "यह =A2+B2 बनेगा / It becomes =A2+B2"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Relative references copy करने पर नई position के अनुसार बदलते हैं।",
       "expEn": "Relative references adjust to the new position when copied.",
       "id": "BB-20261214-12",
@@ -239,12 +239,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Presentation में audience को दिखाने के लिए चलने वाला mode कौन-सा है?",
       "en": "Which mode runs a presentation for the audience?",
       "opts": [
-        "Outline view",
         "Slide Show",
+        "Outline view",
         "Notes view",
         "Sort dialog"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "Slide Show presentation को audience के सामने चलाता है।",
       "expEn": "Slide Show runs the presentation for an audience.",
       "id": "BB-20261214-13",
@@ -256,12 +256,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Presentation में speaker के लिए लिखे निजी संकेत कहाँ रखे जाते हैं?",
       "en": "Where are private prompts for the speaker kept in a presentation?",
       "opts": [
-        "Slide notes / स्लाइड नोट्स",
         "Slide title / स्लाइड शीर्षक",
+        "Slide notes / स्लाइड नोट्स",
         "Transition pane / ट्रांज़िशन पैन",
         "Status bar / स्टेटस बार"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Speaker notes presenter के लिए reminders होते हैं।",
       "expEn": "Speaker notes provide reminders for the presenter.",
       "id": "BB-20261214-14",
@@ -274,11 +274,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Which control changes whether an object appears in front of or behind another?",
       "opts": [
         "Spell check",
-        "Arrange order / Arrange order",
         "Word count",
+        "Arrange order / Arrange order",
         "Slide timing only"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "Arrange/ordering controls objects की stacking order बदलते हैं।",
       "expEn": "Arrange or order controls change the stacking order of objects.",
       "id": "BB-20261214-15",
@@ -290,12 +290,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Web address के शुरुआती protocol भाग को क्या कहते हैं?",
       "en": "What is the protocol part at the start of a web address called?",
       "opts": [
-        "Scheme / स्कीम",
         "Domain suffix only",
         "File extension",
-        "Bookmark title"
+        "Bookmark title",
+        "Scheme / स्कीम"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "URL scheme जैसे https protocol बताता है।",
       "expEn": "A URL scheme such as https identifies the protocol.",
       "id": "BB-20261214-16",
@@ -321,17 +321,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 6,
       "difficulty": "Easy",
-      "hi": "Email में Reply All कब उपयोग करना चाहिए?",
-      "en": "When should Reply All be used in email?",
+      "hi": "स्पष्ट email subject line प्राप्तकर्ता को क्या समझने में मदद करती है?",
+      "en": "What does a clear email subject line help the recipient understand?",
       "opts": [
-        "जब जवाब सभी मूल recipients के लिए जरूरी हो / When the reply is relevant to all original recipients",
-        "हर email में / For every email",
-        "केवल attachment भेजने में / Only for attachments",
-        "Spam हटाने में / To remove spam"
+        "The sender's password / भेजने वाले का password",
+        "The main topic of the message / संदेश का मुख्य विषय",
+        "The attachment's file size / attachment का आकार",
+        "The internet connection speed / इंटरनेट की गति"
       ],
-      "correct": 0,
-      "expHi": "Reply All तभी उपयोग करें जब सभी recipients को जवाब चाहिए।",
-      "expEn": "Use Reply All only when every recipient needs the response.",
+      "correct": 1,
+      "expHi": "Subject line संदेश का मुख्य विषय बताती है, जिससे प्राप्तकर्ता उसकी प्राथमिकता समझ सकता है।",
+      "expEn": "A subject line summarizes the message topic and helps the recipient judge its relevance.",
       "id": "BB-20261214-18",
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
@@ -341,12 +341,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "ई-गवर्नेंस portal पर form submit करने के बाद acknowledgement number क्यों सुरक्षित रखें?",
       "en": "Why keep an acknowledgement number after submitting an e-governance form?",
       "opts": [
-        "आवेदन की स्थिति track करने के लिए / To track the application status",
         "Password साझा करने के लिए / To share a password",
         "Browser बदलने के लिए / To change the browser",
+        "आवेदन की स्थिति track करने के लिए / To track the application status",
         "File compress करने के लिए / To compress a file"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "Acknowledgement number आवेदन की पहचान और tracking में मदद करता है।",
       "expEn": "An acknowledgement number helps identify and track an application.",
       "id": "BB-20261214-19",
@@ -358,12 +358,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "ATM से cash निकालने के बाद सबसे सुरक्षित कदम क्या है?",
       "en": "What is the safest step after withdrawing cash from an ATM?",
       "opts": [
-        "कार्ड और cash लेकर transaction समाप्त करना / Take the card and cash and end the transaction",
         "PIN मशीन पर लिखना / Write the PIN on the machine",
         "कार्ड वहीं छोड़ना / Leave the card",
-        "OTP किसी को बताना / Tell someone the OTP"
+        "OTP किसी को बताना / Tell someone the OTP",
+        "कार्ड और cash लेकर transaction समाप्त करना / Take the card and cash and end the transaction"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "कार्ड, cash और receipt लेकर session समाप्त करें; PIN गोपनीय रखें।",
       "expEn": "Take your card, cash and receipt, end the session and keep the PIN secret.",
       "id": "BB-20261214-20",
@@ -392,12 +392,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Antivirus software का मुख्य उद्देश्य क्या है?",
       "en": "What is the main purpose of antivirus software?",
       "opts": [
-        "Malicious software detect/block करना / Detecting or blocking malicious software",
         "Monitor साफ करना / Cleaning a monitor",
+        "Malicious software detect/block करना / Detecting or blocking malicious software",
         "Internet plan renew करना / Renewing an internet plan",
         "Files print करना / Printing files"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Antivirus malware की पहचान और रोकथाम में मदद करता है।",
       "expEn": "Antivirus software helps detect and block malware.",
       "id": "BB-20261214-22",
@@ -409,12 +409,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Public Wi-Fi पर संवेदनशील account access करते समय कौन-सा व्यवहार बेहतर है?",
       "en": "Which behaviour is safer when accessing a sensitive account on public Wi-Fi?",
       "opts": [
-        "Trusted secure connection और MFA का उपयोग / Use a trusted secure connection and MFA",
         "हर certificate warning ignore करना / Ignore every certificate warning",
         "Password public note में रखना / Store password in a public note",
+        "Trusted secure connection और MFA का उपयोग / Use a trusted secure connection and MFA",
         "Unknown app install करना / Install an unknown app"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "सुरक्षित connection और MFA account risk घटाते हैं; certificate warnings अनदेखी न करें।",
       "expEn": "A secure connection and MFA reduce account risk; do not ignore certificate warnings.",
       "id": "BB-20261214-23",
@@ -426,12 +426,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Machine Learning में model किससे patterns सीखता है?",
       "en": "What does a machine-learning model learn patterns from?",
       "opts": [
-        "Training data / प्रशिक्षण डेटा",
         "Monitor size",
         "Keyboard layout",
-        "Printer ink"
+        "Printer ink",
+        "Training data / प्रशिक्षण डेटा"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Model training data से patterns सीखता है।",
       "expEn": "A model learns patterns from training data.",
       "id": "BB-20261214-24",
