@@ -48,7 +48,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 0,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "कौन-सा device कागज़ पर text छापता है?",
       "en": "Which device prints text on paper?",
       "opts": [
@@ -99,7 +99,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 1,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "कई खुले applications के बीच switch करने का सामान्य shortcut क्या है?",
       "en": "Which common shortcut switches between open applications?",
       "opts": [
@@ -133,7 +133,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 2,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "Writer में नया document बनाने का shortcut क्या है?",
       "en": "Which shortcut creates a new document in Writer?",
       "opts": [
@@ -150,7 +150,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 2,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "Writer में page के ऊपर बार-बार दिखने वाली जानकारी किसमें रखी जाती है?",
       "en": "Where is repeating information at the top of Writer pages placed?",
       "opts": [
@@ -201,7 +201,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 3,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "=MAX(B2:B8) क्या लौटाता है?",
       "en": "What does =MAX(B2:B8) return?",
       "opts": [
@@ -304,17 +304,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 5,
       "difficulty": "Exam-level",
-      "hi": "Browser में bookmark का मुख्य उपयोग क्या है?",
-      "en": "What is the main use of a browser bookmark?",
+      "hi": "स्पष्ट email subject line प्राप्तकर्ता को क्या समझने में मदद करती है?",
+      "en": "What does a clear email subject line help the recipient understand?",
       "opts": [
-        "Saved webpage को बाद में जल्दी खोलना / Quickly reopening a saved webpage",
-        "Internet speed बढ़ाना / Increasing internet speed",
-        "Virus हटाना / Removing viruses",
-        "Password reset करना / Resetting passwords"
+        "The main topic of the message / संदेश का मुख्य विषय",
+        "The sender's password / भेजने वाले का password",
+        "The attachment's file size / attachment का आकार",
+        "The internet connection speed / इंटरनेट की गति"
       ],
       "correct": 0,
-      "expHi": "Bookmark webpage का address save करता है।",
-      "expEn": "A bookmark saves a webpage address for later access.",
+      "expHi": "Subject line संदेश का मुख्य विषय बताती है, जिससे प्राप्तकर्ता उसकी प्राथमिकता समझ सकता है।",
+      "expEn": "A subject line summarizes the message topic and helps the recipient judge its relevance.",
       "id": "BB-20261214-17",
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
