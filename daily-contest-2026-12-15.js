@@ -65,7 +65,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 0,
-      "difficulty": "Moderate",
+      "difficulty": "Easy",
       "hi": "Dual-core CPU में क्या होता है?",
       "en": "What does a dual-core CPU have?",
       "opts": [
@@ -116,7 +116,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 1,
-      "difficulty": "Moderate",
+      "difficulty": "Easy",
       "hi": "Unresponsive app बंद करने के लिए क्या खोलेंगे?",
       "en": "What can you open to close an unresponsive app?",
       "opts": [
@@ -150,7 +150,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 2,
-      "difficulty": "Moderate",
+      "difficulty": "Easy",
       "hi": "हर page पर automatic page number के लिए क्या उपयोग करें?",
       "en": "What inserts automatic page numbers on each page?",
       "opts": [
@@ -167,7 +167,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 2,
-      "difficulty": "Exam-level",
+      "difficulty": "Easy",
       "hi": "सभी matching words बदलने का command?",
       "en": "Which command replaces every matching occurrence?",
       "opts": [
@@ -184,7 +184,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 3,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "Spreadsheet columns को कैसे label किया जाता है?",
       "en": "How are spreadsheet columns labelled?",
       "opts": [
@@ -218,7 +218,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 3,
-      "difficulty": "Exam-level",
+      "difficulty": "Moderate",
       "hi": "A1=12 और A2=3 हो तो =A1/A2 का परिणाम?",
       "en": "If A1=12 and A2=3, what is =A1/A2?",
       "opts": [
@@ -235,7 +235,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 4,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "Slideshow शुरू से चलाने का सामान्य shortcut?",
       "en": "Common shortcut to start a slideshow from the beginning?",
       "opts": [
@@ -269,7 +269,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 4,
-      "difficulty": "Exam-level",
+      "difficulty": "Moderate",
       "hi": "एक slide से दूसरी slide का visual effect?",
       "en": "What is the visual effect between slides called?",
       "opts": [
@@ -286,7 +286,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 5,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "Browser में website address कहाँ डालते हैं?",
       "en": "Where do you enter a website address in a browser?",
       "opts": [
@@ -320,7 +320,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 6,
-      "difficulty": "Easy",
+      "difficulty": "Exam-level",
       "hi": "Email में BCC का उपयोग किसलिए है?",
       "en": "Why is BCC used in email?",
       "opts": [
@@ -337,7 +337,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 6,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "DigiLocker document कैसे verify किया जा सकता है?",
       "en": "How can a DigiLocker document be verified?",
       "opts": [
@@ -354,7 +354,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 7,
-      "difficulty": "Easy",
+      "difficulty": "Exam-level",
       "hi": "UPI PIN सामान्यतः किसलिए डालते हैं?",
       "en": "What is a UPI PIN generally used for?",
       "opts": [
@@ -371,7 +371,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 7,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "भारत में NEFT प्रणाली कौन संचालित करता है?",
       "en": "Who operates NEFT in India?",
       "opts": [
@@ -388,7 +388,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 8,
-      "difficulty": "Easy",
+      "difficulty": "Exam-level",
       "hi": "Unexpected email attachment से पहले सबसे सुरक्षित कदम?",
       "en": "Safest step before opening an unexpected email attachment?",
       "opts": [
@@ -405,7 +405,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 8,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "HTTPS certificate मुख्यतः किसकी पहचान बताता है?",
       "en": "What identity does an HTTPS certificate primarily help authenticate?",
       "opts": [
@@ -422,7 +422,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 9,
-      "difficulty": "Easy",
+      "difficulty": "Exam-level",
       "hi": "Cloud storage का सामान्य लाभ क्या है?",
       "en": "What is a common benefit of cloud storage?",
       "opts": [
@@ -439,7 +439,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 9,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "Biased AI training data से क्या हो सकता है?",
       "en": "What can biased AI training data cause?",
       "opts": [
