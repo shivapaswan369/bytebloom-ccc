@@ -35,12 +35,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "एक nibble में कितने bits होते हैं?",
       "en": "How many bits are in a nibble?",
       "opts": [
-        "2",
         "4",
+        "2",
         "8",
         "16"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "एक nibble में 4 bits होते हैं।",
       "expEn": "A nibble contains 4 bits.",
       "id": "BB-20261216-01",
@@ -52,12 +52,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "कौन-सा उपकरण input और output दोनों कर सकता है?",
       "en": "Which device can perform both input and output?",
       "opts": [
-        "Touchscreen",
         "Plotter",
+        "Touchscreen",
         "Speaker",
         "Barcode label"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Touchscreen display भी करता है और touch input भी लेता है।",
       "expEn": "A touchscreen displays output and accepts touch input.",
       "id": "BB-20261216-02",
@@ -86,12 +86,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Windows में खुले applications के बीच switch करने का shortcut?",
       "en": "Which shortcut switches between open applications in Windows?",
       "opts": [
-        "Alt+Tab",
+        "Ctrl+F",
         "Ctrl+P",
         "Win+L",
-        "Ctrl+F"
+        "Alt+Tab"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "Alt+Tab खुले applications के बीच switch करता है।",
       "expEn": "Alt+Tab switches between open applications.",
       "id": "BB-20261216-04",
@@ -103,12 +103,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "किस विकल्प से computer lock किया जा सकता है?",
       "en": "Which shortcut locks a Windows computer?",
       "opts": [
-        "Win+D",
         "Win+L",
+        "Win+D",
         "Win+E",
         "Alt+F4"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "Win+L session को lock करता है।",
       "expEn": "Win+L locks the session.",
       "id": "BB-20261216-05",
@@ -120,12 +120,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Writer में text को underline करने का shortcut?",
       "en": "Which shortcut underlines selected text in Writer?",
       "opts": [
-        "Ctrl+U",
         "Ctrl+I",
+        "Ctrl+U",
         "Ctrl+E",
         "Ctrl+M"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Ctrl+U selected text को underline करता है।",
       "expEn": "Ctrl+U underlines selected text.",
       "id": "BB-20261216-06",
@@ -138,11 +138,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Where is recipient information generally stored in Mail Merge?",
       "opts": [
         "Status bar",
-        "Data source",
         "Ruler",
+        "Data source",
         "Clipboard"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "Data source में recipients के records होते हैं।",
       "expEn": "The data source contains recipient records.",
       "id": "BB-20261216-07",
@@ -156,10 +156,10 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "opts": [
         "Row only",
         "Column only",
-        "Column letter and row number",
-        "Sheet colour"
+        "Sheet colour",
+        "Column letter and row number"
       ],
-      "correct": 2,
+      "correct": 3,
       "expHi": "Cell address में column letter और row number होते हैं।",
       "expEn": "A cell address combines a column letter and row number.",
       "id": "BB-20261216-08",
@@ -171,12 +171,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Calc में formula किस चिन्ह से शुरू होता है?",
       "en": "Which symbol begins a Calc formula?",
       "opts": [
-        "#",
         "=",
+        "#",
         "@",
         "&"
       ],
-      "correct": 1,
+      "correct": 0,
       "expHi": "Calc formula सामान्यतः equals sign से शुरू होता है।",
       "expEn": "A Calc formula normally begins with an equals sign.",
       "id": "BB-20261216-09",
@@ -205,12 +205,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "वेब पते में domain name को IP address में बदलने में कौन मदद करता है?",
       "en": "What helps translate a domain name into an IP address?",
       "opts": [
-        "DNS",
-        "USB",
         "SMTP",
+        "USB",
+        "DNS",
         "PDF"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "DNS domain name का IP address resolve करता है।",
       "expEn": "DNS resolves a domain name to an IP address.",
       "id": "BB-20261216-11",
@@ -223,11 +223,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What is a common reason to clear browser cache?",
       "opts": [
         "Increase monitor size",
-        "Remove stale stored page resources",
+        "Encrypt the hard disk",
         "Change IP ownership",
-        "Encrypt the hard disk"
+        "Remove stale stored page resources"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "पुरानी cached files page display या loading समस्याएँ पैदा कर सकती हैं।",
       "expEn": "Stale cached files can cause page display or loading problems.",
       "id": "BB-20261216-12",
@@ -274,11 +274,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "When should you enter a UPI PIN?",
       "opts": [
         "To receive any money",
-        "To authorize a payment",
         "To check a public profile",
+        "To authorize a payment",
         "To read an SMS"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "UPI PIN payment/debit authorize करता है, पैसा receive करने के लिए नहीं।",
       "expEn": "A UPI PIN authorizes a payment or debit, not receiving money.",
       "id": "BB-20261216-15",
@@ -292,10 +292,10 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "opts": [
         "Approve quickly",
         "Enter PIN to reject",
-        "Verify independently and decline if unrecognized",
-        "Share OTP with sender"
+        "Share OTP with sender",
+        "Verify independently and decline if unrecognized"
       ],
-      "correct": 2,
+      "correct": 3,
       "expHi": "अनजान request को approve न करें; जरूरत हो तो official channel से verify करें।",
       "expEn": "Do not approve an unknown request; verify independently if needed.",
       "id": "BB-20261216-16",
@@ -342,11 +342,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What does IoT stand for?",
       "opts": [
         "Input of Technology",
-        "Internet of Things",
         "Interface over Text",
+        "Internet of Things",
         "Integration of Tools"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "IoT का अर्थ Internet of Things है।",
       "expEn": "IoT stands for Internet of Things.",
       "id": "BB-20261216-19",
@@ -358,12 +358,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "AI model को अलग test dataset पर जाँचना क्यों चाहिए?",
       "en": "Why should an AI model be evaluated on a separate test dataset?",
       "opts": [
-        "To estimate performance on unseen data",
+        "To avoid collecting data",
         "To make training labels public",
         "To eliminate all errors",
-        "To avoid collecting data"
+        "To estimate performance on unseen data"
       ],
-      "correct": 0,
+      "correct": 3,
       "expHi": "अलग test data unseen examples पर generalization का अनुमान देती है।",
       "expEn": "Separate test data estimates generalization to unseen examples.",
       "id": "BB-20261216-20",
@@ -375,12 +375,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Binary 1101 का decimal मान क्या है?",
       "en": "What is the decimal value of binary 1101?",
       "opts": [
-        "11",
-        "12",
         "13",
+        "12",
+        "11",
         "14"
       ],
-      "correct": 2,
+      "correct": 0,
       "expHi": "1101₂ = 8+4+0+1 = 13।",
       "expEn": "1101₂ equals 8+4+0+1, which is 13.",
       "id": "BB-20261216-21",
@@ -392,12 +392,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Windows में file extension क्या बताता है?",
       "en": "What does a file extension generally indicate?",
       "opts": [
-        "File type or format",
         "File owner password",
+        "File type or format",
         "Monitor resolution",
         "Folder colour"
       ],
-      "correct": 0,
+      "correct": 1,
       "expHi": "Extension सामान्यतः file type या format बताता है।",
       "expEn": "An extension generally indicates the file type or format.",
       "id": "BB-20261216-22",
@@ -409,12 +409,12 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "hi": "Writer में page break का मुख्य काम क्या है?",
       "en": "What is the main purpose of a page break in Writer?",
       "opts": [
-        "Start content on a new page",
-        "Delete a paragraph",
         "Change spelling language only",
+        "Delete a paragraph",
+        "Start content on a new page",
         "Insert a chart"
       ],
-      "correct": 0,
+      "correct": 2,
       "expHi": "Page break अगला content नए page से शुरू करता है।",
       "expEn": "A page break starts following content on a new page.",
       "id": "BB-20261216-23",
@@ -427,11 +427,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What type of reference is $A$1 in Calc?",
       "opts": [
         "Relative",
-        "Absolute",
+        "Named range",
         "Mixed row only",
-        "Named range"
+        "Absolute"
       ],
-      "correct": 1,
+      "correct": 3,
       "expHi": "Column और row दोनों lock हैं, इसलिए यह absolute reference है।",
       "expEn": "Both column and row are fixed, so it is an absolute reference.",
       "id": "BB-20261216-24",
