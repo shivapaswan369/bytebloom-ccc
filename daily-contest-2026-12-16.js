@@ -184,7 +184,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 4,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "Presentation में सभी slides को छोटे रूप में एक साथ देखने के लिए कौन-सा view है?",
       "en": "Which view shows slide thumbnails together?",
       "opts": [
@@ -201,7 +201,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 5,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "वेब पते में domain name को IP address में बदलने में कौन मदद करता है?",
       "en": "What helps translate a domain name into an IP address?",
       "opts": [
@@ -235,7 +235,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 6,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "Email में BCC का उपयोग किसलिए होता है?",
       "en": "What is BCC used for in email?",
       "opts": [
@@ -269,7 +269,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 7,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "UPI PIN कब डालना चाहिए?",
       "en": "When should you enter a UPI PIN?",
       "opts": [
@@ -303,7 +303,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 8,
-      "difficulty": "Easy",
+      "difficulty": "Moderate",
       "hi": "Phishing का मुख्य उद्देश्य क्या होता है?",
       "en": "What is the main purpose of phishing?",
       "opts": [
@@ -320,7 +320,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 8,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "Software update कहाँ से लेना सबसे सुरक्षित है?",
       "en": "Where is it safest to obtain a software update?",
       "opts": [
@@ -337,7 +337,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 9,
-      "difficulty": "Easy",
+      "difficulty": "Exam-level",
       "hi": "IoT का पूरा नाम क्या है?",
       "en": "What does IoT stand for?",
       "opts": [
@@ -354,7 +354,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 9,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "AI model को अलग test dataset पर जाँचना क्यों चाहिए?",
       "en": "Why should an AI model be evaluated on a separate test dataset?",
       "opts": [
@@ -371,7 +371,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 0,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "Binary 1101 का decimal मान क्या है?",
       "en": "What is the decimal value of binary 1101?",
       "opts": [
@@ -388,7 +388,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 1,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "Windows में file extension क्या बताता है?",
       "en": "What does a file extension generally indicate?",
       "opts": [
@@ -405,7 +405,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 2,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "Writer में page break का मुख्य काम क्या है?",
       "en": "What is the main purpose of a page break in Writer?",
       "opts": [
@@ -422,7 +422,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 3,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "Calc में $A$1 किस प्रकार का reference है?",
       "en": "What type of reference is $A$1 in Calc?",
       "opts": [
@@ -439,7 +439,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     },
     {
       "chapter": 4,
-      "difficulty": "Moderate",
+      "difficulty": "Exam-level",
       "hi": "Slide Master में बदलाव करने का लाभ क्या है?",
       "en": "What is the benefit of editing a Slide Master?",
       "opts": [
