@@ -274,11 +274,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "What should you do after a UPI debit shows pending and the beneficiary has not received funds?",
       "opts": [
         "तुरंत बार-बार payment करें",
-        "App में status जाँचें और bank/PSP के निर्देश follow करें",
         "UPI PIN किसी को भेजें",
+        "App में status जाँचें और bank/PSP के निर्देश follow करें",
         "Transaction message delete करें"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "पहले transaction status जाँचें; बिना status देखे दोबारा भुगतान न करें।",
       "expEn": "Check the transaction status first; do not repeat payment blindly.",
       "id": "BB-20261216-15",
@@ -342,11 +342,11 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "en": "Which IoT component measures a physical condition such as temperature?",
       "opts": [
         "Actuator",
-        "Sensor",
         "Router",
+        "Sensor",
         "Display cable"
       ],
-      "correct": 1,
+      "correct": 2,
       "expHi": "Sensor physical condition मापकर data देता है।",
       "expEn": "A sensor measures a physical condition and supplies data.",
       "id": "BB-20261216-19",
