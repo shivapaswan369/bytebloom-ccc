@@ -47,7 +47,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 0,
+      "chapter": 1,
       "difficulty": "Easy",
       "hi": "कौन-सा उपकरण input और output दोनों कर सकता है?",
       "en": "Which device can perform both input and output?",
@@ -64,7 +64,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 0,
+      "chapter": 2,
       "difficulty": "Easy",
       "hi": "कंप्यूटर में अस्थायी कार्य-स्थान किसे कहते हैं?",
       "en": "Which component acts as temporary working memory?",
@@ -81,7 +81,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 1,
+      "chapter": 3,
       "difficulty": "Easy",
       "hi": "Windows में खुले applications के बीच switch करने का shortcut?",
       "en": "Which shortcut switches between open applications in Windows?",
@@ -98,7 +98,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 1,
+      "chapter": 4,
       "difficulty": "Easy",
       "hi": "किस विकल्प से computer lock किया जा सकता है?",
       "en": "Which shortcut locks a Windows computer?",
@@ -115,7 +115,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 2,
+      "chapter": 5,
       "difficulty": "Easy",
       "hi": "Writer में text को underline करने का shortcut?",
       "en": "Which shortcut underlines selected text in Writer?",
@@ -132,7 +132,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 2,
+      "chapter": 6,
       "difficulty": "Easy",
       "hi": "Mail Merge में recipients की जानकारी सामान्यतः कहाँ होती है?",
       "en": "Where is recipient information generally stored in Mail Merge?",
@@ -149,7 +149,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 3,
+      "chapter": 7,
       "difficulty": "Easy",
       "hi": "Calc में cell address किससे बनता है?",
       "en": "What forms a Calc cell address?",
@@ -166,7 +166,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 3,
+      "chapter": 8,
       "difficulty": "Easy",
       "hi": "Calc में formula किस चिन्ह से शुरू होता है?",
       "en": "Which symbol begins a Calc formula?",
@@ -183,7 +183,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 4,
+      "chapter": 9,
       "difficulty": "Moderate",
       "hi": "Presentation में सभी slides को छोटे रूप में एक साथ देखने के लिए कौन-सा view है?",
       "en": "Which view shows slide thumbnails together?",
@@ -200,7 +200,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 5,
+      "chapter": 0,
       "difficulty": "Moderate",
       "hi": "वेब पते में domain name को IP address में बदलने में कौन मदद करता है?",
       "en": "What helps translate a domain name into an IP address?",
@@ -217,7 +217,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 5,
+      "chapter": 1,
       "difficulty": "Moderate",
       "hi": "Browser cache साफ करने का एक सामान्य कारण क्या है?",
       "en": "What is a common reason to clear browser cache?",
@@ -234,24 +234,24 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 6,
+      "chapter": 2,
       "difficulty": "Moderate",
-      "hi": "Email में BCC का उपयोग किसलिए होता है?",
-      "en": "What is BCC used for in email?",
+      "hi": "Email में CC field का उपयोग किसलिए होता है?",
+      "en": "Which email field sends a visible copy to additional recipients?",
       "opts": [
-        "Hide recipients from other recipients",
-        "Attach large files",
-        "Encrypt the subject",
-        "Schedule a meeting"
+        "Visible copy to additional recipients",
+        "Hide the sender",
+        "Encrypt an attachment",
+        "Block replies"
       ],
       "correct": 0,
-      "expHi": "BCC recipients के addresses दूसरे recipients से छिपाता है।",
-      "expEn": "BCC hides recipients' addresses from other recipients.",
+      "expHi": "CC में जोड़े गए recipients अन्य recipients को दिखाई देते हैं।",
+      "expEn": "Recipients added in CC are visible to other recipients.",
       "id": "BB-20261216-13",
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 6,
+      "chapter": 3,
       "difficulty": "Moderate",
       "hi": "DigiLocker में document verify करने का भरोसेमंद तरीका क्या है?",
       "en": "What is a reliable way to verify a DigiLocker document?",
@@ -268,24 +268,24 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 7,
+      "chapter": 4,
       "difficulty": "Moderate",
-      "hi": "UPI PIN कब डालना चाहिए?",
-      "en": "When should you enter a UPI PIN?",
+      "hi": "UPI debit pending दिखे और beneficiary को पैसा न मिले तो क्या करें?",
+      "en": "What should you do after a UPI debit shows pending and the beneficiary has not received funds?",
       "opts": [
-        "To receive any money",
-        "To check a public profile",
-        "To authorize a payment",
-        "To read an SMS"
+        "तुरंत बार-बार payment करें",
+        "App में status जाँचें और bank/PSP के निर्देश follow करें",
+        "UPI PIN किसी को भेजें",
+        "Transaction message delete करें"
       ],
-      "correct": 2,
-      "expHi": "UPI PIN payment/debit authorize करता है, पैसा receive करने के लिए नहीं।",
-      "expEn": "A UPI PIN authorizes a payment or debit, not receiving money.",
+      "correct": 1,
+      "expHi": "पहले transaction status जाँचें; बिना status देखे दोबारा भुगतान न करें।",
+      "expEn": "Check the transaction status first; do not repeat payment blindly.",
       "id": "BB-20261216-15",
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 7,
+      "chapter": 5,
       "difficulty": "Moderate",
       "hi": "UPI collect request अनजान व्यक्ति से आए तो क्या करें?",
       "en": "What should you do with an unexpected UPI collect request?",
@@ -302,7 +302,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 8,
+      "chapter": 6,
       "difficulty": "Moderate",
       "hi": "Phishing का मुख्य उद्देश्य क्या होता है?",
       "en": "What is the main purpose of phishing?",
@@ -319,7 +319,7 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 8,
+      "chapter": 7,
       "difficulty": "Exam-level",
       "hi": "Software update कहाँ से लेना सबसे सुरक्षित है?",
       "en": "Where is it safest to obtain a software update?",
@@ -336,19 +336,19 @@ window.BYTEBLOOM_DAILY_CONTEST = {
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
     {
-      "chapter": 9,
+      "chapter": 8,
       "difficulty": "Exam-level",
-      "hi": "IoT का पूरा नाम क्या है?",
-      "en": "What does IoT stand for?",
+      "hi": "IoT setup में temperature जैसी physical condition कौन मापता है?",
+      "en": "Which IoT component measures a physical condition such as temperature?",
       "opts": [
-        "Input of Technology",
-        "Interface over Text",
-        "Internet of Things",
-        "Integration of Tools"
+        "Actuator",
+        "Sensor",
+        "Router",
+        "Display cable"
       ],
-      "correct": 2,
-      "expHi": "IoT का अर्थ Internet of Things है।",
-      "expEn": "IoT stands for Internet of Things.",
+      "correct": 1,
+      "expHi": "Sensor physical condition मापकर data देता है।",
+      "expEn": "A sensor measures a physical condition and supplies data.",
       "id": "BB-20261216-19",
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
