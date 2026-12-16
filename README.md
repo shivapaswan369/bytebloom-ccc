@@ -75,3 +75,7 @@ Before production use, add a trusted authentication provider, database with row-
 Project site: https://shivapaswan369.github.io/bytebloom-ccc/
 Repository: https://github.com/shivapaswan369/bytebloom-ccc
 Check GitHub Pages deployment and validation status in the Actions tab after each change.
+## Latest maintenance — 16 December 2026
+- Added `daily-contest-2026-12-16.js`: 25 original bilingual questions across all 10 chapters, balanced 9 Easy / 8 Moderate / 8 Exam-level, with balanced answer positions.
+- Exact English-prompt comparison against the main question bank, 50 starter questions and 40 recall prompts found no duplicates.
+- The daily challenge is original syllabus-based practice, not an official NIELIT paper or PYQ.
