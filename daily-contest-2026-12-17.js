@@ -389,17 +389,17 @@ window.BYTEBLOOM_DAILY_CONTEST = {
     {
       "chapter": 4,
       "difficulty": "Exam-level",
-      "hi": "हर slide पर logo समान जगह रखने का तरीका?",
-      "en": "Keep a logo in the same place on every slide?",
+      "hi": "Presenter notes का मुख्य उद्देश्य क्या है?",
+      "en": "What is the main purpose of presenter notes?",
       "opts": [
-        "Paste separately",
-        "Use Slide Master",
-        "Convert to image",
-        "Put in notes"
+        "Speaker reminders not shown as slide content",
+        "Put reminders for the presenter",
+        "Change slide background",
+        "Store audience poll results"
       ],
       "correct": 1,
-      "expHi": "Slide Master consistent placement देता है।",
-      "expEn": "Slide Master keeps placement consistent.",
+      "expHi": "Presenter notes speaker को अतिरिक्त reminders देते हैं।",
+      "expEn": "Presenter notes provide extra reminders for the speaker.",
       "id": "BB-20261217-22",
       "sourceLabel": "Official syllabus practice · original bilingual questions · not official NIELIT exam questions or PYQs"
     },
