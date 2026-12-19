@@ -2,7 +2,7 @@
 
 A bilingual (Hindi + English) CCC practice website with chapter-wise practice, previous-paper recall samples, a daily challenge and mock tests.
 
-## Current question bank — 17 December 2026 · latest challenge — 18 December 2026
+## Current question bank — 19 December 2026 · latest challenge — 19 December 2026
 - **451 practice questions:** 50 starter syllabus-practice questions, 40 paraphrased third-party September 2026 memory-based recall concepts, and 361 original syllabus-based questions in `question-bank.js`.
 - Chapter practice offers separate **Normal / Medium / Hard / All** filters and displays actual available counts. Questions include bilingual explanations.
 - Current chapter totals range from **43 to 49**; all 10 chapters remain below the 50-question minimum baseline.
@@ -27,7 +27,7 @@ Counts include starter questions, memory-based recall samples and original sylla
 | 10. Future Skills and Artificial Intelligence | 45 | 16 | 14 | 15 |
 | **Total** | **451** | **139** | **154** | **158** |
 
-The minimum baseline is 50 questions per chapter (15 Normal, 20 Medium, 15 Hard), or 500 total. The site has 442 questions, 49 below 500 overall. Because several chapters exceed the Hard minimum while Medium is underfilled, **58 additional questions** are needed to satisfy every chapter's minimum difficulty counts (15 Normal, 20 Medium, 15 Hard). The long-term target is 100 per chapter (40 Normal, 35 Medium, 25 Hard).
+The minimum baseline is 50 questions per chapter (15 Normal, 20 Medium, 15 Hard), or 500 total. The site has 451 questions, 49 below 500 overall. Because several chapters exceed the Hard minimum while Medium is underfilled, **58 additional questions** are needed to satisfy every chapter's minimum difficulty counts (15 Normal, 20 Medium, 15 Hard). The long-term target is 100 per chapter (40 Normal, 35 Medium, 25 Hard).
 
 ## Source and labelling policy
 - Original questions are labelled **Original syllabus-based practice**. They are not represented as official NIELIT paper text.
@@ -74,9 +74,11 @@ Before production use, add a trusted authentication provider, database with row-
 Project site: https://shivapaswan369.github.io/bytebloom-ccc/
 Repository: https://github.com/shivapaswan369/bytebloom-ccc
 Check GitHub Pages deployment and validation status in the Actions tab after each change.
-## Latest maintenance — 18 December 2026
+## Latest maintenance — 19 December 2026
 - Added nine original bilingual **Medium** questions to `question-bank.js`, one in each of Chapters 1–9. The main bank now contains 451 questions: 361 original bank questions, 50 starter questions and 40 third-party September recall concepts.
-- Added `daily-contest-2026-12-18.js`: 25 original bilingual syllabus-practice questions across all 10 chapters, balanced 9 Easy / 8 Moderate / 8 Exam-level.
+- Added `daily-contest-2026-12-19.js`: 25 original bilingual syllabus-practice questions across all 10 chapters, balanced 9 Easy / 8 Moderate / 8 Exam-level.
 - Fixed a navigation defect: the Daily Contest section was nested inside Previous Papers, so navigating directly to Contest could leave its parent hidden. The two sections are now siblings.
-- Updated the homepage to load the 18 December challenge. The challenge remains original syllabus-based practice, not an official NIELIT paper or PYQ.
+- Updated the homepage to load the 19 December challenge. The challenge remains original syllabus-based practice, not an official NIELIT paper or PYQ.
 - Final GitHub validation status is tracked in Actions; live deployment and full browser interaction tests remain unconfirmed.
+
+- Added the 19 December daily challenge with 25 original bilingual questions (9 Easy, 8 Moderate, 8 Exam-level); difficulty distribution and homepage script reference were checked before completion.
