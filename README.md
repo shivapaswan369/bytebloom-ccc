@@ -2,11 +2,11 @@
 
 A bilingual (Hindi + English) CCC practice website with chapter-wise practice, previous-paper recall samples, a daily challenge and mock tests.
 
-## Current question bank — 19 December 2026 · latest challenge — 19 December 2026
+## Current question bank — 20 December 2026 · latest challenge — 20 December 2026
 - **451 practice questions:** 50 starter syllabus-practice questions, 40 paraphrased third-party September 2026 memory-based recall concepts, and 361 original syllabus-based questions in `question-bank.js`.
 - Chapter practice offers separate **Normal / Medium / Hard / All** filters and displays actual available counts. Questions include bilingual explanations.
 - Current chapter totals range from **43 to 49**; all 10 chapters remain below the 50-question minimum baseline.
-- A date-specific **25-question Daily CCC Challenge** is available for 18 December 2026 (30 minutes, no negative marking). It contains original syllabus practice, not official NIELIT questions or PYQs.
+- A date-specific **25-question Daily CCC Challenge** is available for 20 December 2026 (30 minutes, no negative marking). It contains original syllabus practice, not official NIELIT questions or PYQs.
 - A **100-question, 90-minute timed MCQ mock** is available. It is not a complete simulation of the NIELIT format because True/False items are not yet included.
 - Profile name, avatar, progress and leaderboard are stored locally in the browser. There are no shared accounts or cloud-synchronised scores.
 
@@ -74,7 +74,7 @@ Before production use, add a trusted authentication provider, database with row-
 Project site: https://shivapaswan369.github.io/bytebloom-ccc/
 Repository: https://github.com/shivapaswan369/bytebloom-ccc
 Check GitHub Pages deployment and validation status in the Actions tab after each change.
-## Latest maintenance — 19 December 2026
+## Latest maintenance — 20 December 2026
 - Added nine original bilingual **Medium** questions to `question-bank.js`, one in each of Chapters 1–9. The main bank now contains 451 questions: 361 original bank questions, 50 starter questions and 40 third-party September recall concepts.
 - Added `daily-contest-2026-12-19.js`: 25 original bilingual syllabus-practice questions across all 10 chapters, balanced 9 Easy / 8 Moderate / 8 Exam-level.
 - Fixed a navigation defect: the Daily Contest section was nested inside Previous Papers, so navigating directly to Contest could leave its parent hidden. The two sections are now siblings.
